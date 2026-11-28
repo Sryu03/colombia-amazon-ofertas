@@ -1,5 +1,631 @@
 [
   {
+    "asin": "B0HGMYQH27",
+    "title": "Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro",
+    "timestamp": "2026-11-28T22:53:23.854110+00:00",
+    "timestamp_colombia": "2026-11-28T17:53:23.854110-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0HGMYQH27",
+      "title": "Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 59.99,
+      "list_price_usd": 109.99,
+      "avg_90d_usd": 109.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.34,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71zpb36F+5L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 109.99,
+      "discount_pct": 45.5,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 45.5,
+      "price_vs_90d_badge": "📉 45.5% más barato que su promedio de 90 días ($109.99 USD)",
+      "trm_cop": 3498.46,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 59.99,
+      "price_cop": 209873,
+      "price_cop_formatted": "$209.873 COP",
+      "total_landed_cop": 209873,
+      "total_landed_cop_formatted": "$209.873 COP",
+      "savings_usd": 50.0,
+      "savings_cop": 174923,
+      "savings_cop_formatted": "$174.923 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0HGMYQH27?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HGMYQH27",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-11-28T22:50:20.316066+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-46% OFF)</b>\n📦 <b>Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro</b>\n\n💵 <b>Precio Hoy:</b> <b>$59.99 USD</b> (<i>~$209.873 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$109.99 USD</s> → Hoy <b>-46% OFF</b> · <b>Ahorras $50.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71zpb36F+5L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-46% OFF)</b>\n📦 <b>Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro</b>\n\n💵 <b>Precio Hoy:</b> <b>$59.99 USD</b> (<i>~$209.873 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$109.99 USD</s> → Hoy <b>-46% OFF</b> · <b>Ahorras $50.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($59.99 USD)",
+                "url": "https://www.amazon.com/dp/B0HGMYQH27?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HGMYQH27"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 350,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1795906408,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAV5rC1toRs8prGDTheYRfEa2zm0x7wACRQ5rG5DuWESURloSzWvmiwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADRQ5rG5DuWER4",
+              "file_size": 1675,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAV5rC1toRs8prGDTheYRfEa2zm0x7wACRQ5rG5DuWESURloSzWvmiwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADRQ5rG5DuWERy",
+              "file_size": 22814,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAV5rC1toRs8prGDTheYRfEa2zm0x7wACRQ5rG5DuWESURloSzWvmiwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADRQ5rG5DuWER9",
+              "file_size": 89806,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAV5rC1toRs8prGDTheYRfEa2zm0x7wACRQ5rG5DuWESURloSzWvmiwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADRQ5rG5DuWER-",
+              "file_size": 132438,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-46% OFF)\n📦 Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro\n\n💵 Precio Hoy: $59.99 USD (~$209.873 COP · TRM $3.498)\n📉 Más barato que antes: Antes $109.99 USD → Hoy -46% OFF · Ahorras $50.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 83,
+              "type": "bold"
+            },
+            {
+              "offset": 139,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 151,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 163,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 194,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 222,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 240,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 251,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 274,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 456,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 542,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 736,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 751,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 764,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($59.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0HGMYQH27?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HGMYQH27"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0HGMYQH27",
+        "title": "Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro",
+        "photo_url": "https://m.media-amazon.com/images/I/71zpb36F+5L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-46% OFF)</b>\n📦 <b>Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro</b>\n\n💵 <b>Precio Hoy:</b> <b>$59.99 USD</b> (<i>~$209.873 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$109.99 USD</s> → Hoy <b>-46% OFF</b> · <b>Ahorras $50.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($59.99 USD)",
+                "url": "https://www.amazon.com/dp/B0HGMYQH27?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HGMYQH27"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0HGMYQH27?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HGMYQH27",
+        "deal_snapshot": {
+          "asin": "B0HGMYQH27",
+          "title": "Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro",
+          "price_usd": 59.99,
+          "reference_price_usd": 109.99,
+          "discount_pct": 46,
+          "price_cop": 209873,
+          "trm_cop": 3498.46,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0HGMYQH27",
+      "title": "Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro",
+      "photo_url": "https://m.media-amazon.com/images/I/71zpb36F+5L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-46% OFF)</b>\n📦 <b>Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro</b>\n\n💵 <b>Precio Hoy:</b> <b>$59.99 USD</b> (<i>~$209.873 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$109.99 USD</s> → Hoy <b>-46% OFF</b> · <b>Ahorras $50.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($59.99 USD)",
+              "url": "https://www.amazon.com/dp/B0HGMYQH27?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HGMYQH27"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0HGMYQH27?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HGMYQH27",
+      "deal_snapshot": {
+        "asin": "B0HGMYQH27",
+        "title": "Keurig K-Express - Cafetera de cápsulas K-Cup de una sola porción, color gris claro",
+        "price_usd": 59.99,
+        "reference_price_usd": 109.99,
+        "discount_pct": 46,
+        "price_cop": 209873,
+        "trm_cop": 3498.46,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0HPRZ7RW3",
+    "title": "4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida",
+    "timestamp": "2026-11-28T22:53:21.656476+00:00",
+    "timestamp_colombia": "2026-11-28T17:53:21.656476-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0HPRZ7RW3",
+      "title": "4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 89.99,
+      "list_price_usd": 399.9,
+      "avg_90d_usd": 399.9,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.84,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71ztbkowFYL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 399.9,
+      "discount_pct": 77.5,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 77.5,
+      "price_vs_90d_badge": "📉 77.5% más barato que su promedio de 90 días ($399.90 USD)",
+      "trm_cop": 3498.46,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 89.99,
+      "price_cop": 314826,
+      "price_cop_formatted": "$314.826 COP",
+      "total_landed_cop": 314826,
+      "total_landed_cop_formatted": "$314.826 COP",
+      "savings_usd": 309.91,
+      "savings_cop": 1084208,
+      "savings_cop_formatted": "$1.084.208 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0HPRZ7RW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HPRZ7RW3",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-11-28T22:50:20.316066+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-78% OFF)</b>\n📦 <b>4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida</b>\n\n💵 <b>Precio Hoy:</b> <b>$89.99 USD</b> (<i>~$314.826 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$399.90 USD</s> → Hoy <b>-78% OFF</b> · <b>Ahorras $309.91 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71ztbkowFYL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-78% OFF)</b>\n📦 <b>4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida</b>\n\n💵 <b>Precio Hoy:</b> <b>$89.99 USD</b> (<i>~$314.826 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$399.90 USD</s> → Hoy <b>-78% OFF</b> · <b>Ahorras $309.91 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($89.99 USD)",
+                "url": "https://www.amazon.com/dp/B0HPRZ7RW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HPRZ7RW3"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 349,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1795906403,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAV1rC1tjvQABwy3DIvJ_WXpE6EaA3usAAkQOaxuQ7lhEGLMC3jdC_8wBAAMCAANzAAM9BA",
+              "file_unique_id": "AQADRA5rG5DuWER4",
+              "file_size": 2021,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAV1rC1tjvQABwy3DIvJ_WXpE6EaA3usAAkQOaxuQ7lhEGLMC3jdC_8wBAAMCAANtAAM9BA",
+              "file_unique_id": "AQADRA5rG5DuWERy",
+              "file_size": 28474,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAV1rC1tjvQABwy3DIvJ_WXpE6EaA3usAAkQOaxuQ7lhEGLMC3jdC_8wBAAMCAAN4AAM9BA",
+              "file_unique_id": "AQADRA5rG5DuWER9",
+              "file_size": 114883,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAV1rC1tjvQABwy3DIvJ_WXpE6EaA3usAAkQOaxuQ7lhEGLMC3jdC_8wBAAMCAAN5AAM9BA",
+              "file_unique_id": "AQADRA5rG5DuWER-",
+              "file_size": 172481,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-78% OFF)\n📦 4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida\n\n💵 Precio Hoy: $89.99 USD (~$314.826 COP · TRM $3.498)\n📉 Más barato que antes: Antes $399.90 USD → Hoy -78% OFF · Ahorras $309.91 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 75,
+              "type": "bold"
+            },
+            {
+              "offset": 131,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 143,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 155,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 186,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 214,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 232,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 243,
+              "length": 19,
+              "type": "bold"
+            },
+            {
+              "offset": 267,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 449,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 535,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 729,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 744,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 757,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($89.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0HPRZ7RW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HPRZ7RW3"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0HPRZ7RW3",
+        "title": "4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida",
+        "photo_url": "https://m.media-amazon.com/images/I/71ztbkowFYL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-78% OFF)</b>\n📦 <b>4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida</b>\n\n💵 <b>Precio Hoy:</b> <b>$89.99 USD</b> (<i>~$314.826 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$399.90 USD</s> → Hoy <b>-78% OFF</b> · <b>Ahorras $309.91 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($89.99 USD)",
+                "url": "https://www.amazon.com/dp/B0HPRZ7RW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HPRZ7RW3"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0HPRZ7RW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HPRZ7RW3",
+        "deal_snapshot": {
+          "asin": "B0HPRZ7RW3",
+          "title": "4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida",
+          "price_usd": 89.99,
+          "reference_price_usd": 399.9,
+          "discount_pct": 78,
+          "price_cop": 314826,
+          "trm_cop": 3498.46,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0HPRZ7RW3",
+      "title": "4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida",
+      "photo_url": "https://m.media-amazon.com/images/I/71ztbkowFYL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-78% OFF)</b>\n📦 <b>4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida</b>\n\n💵 <b>Precio Hoy:</b> <b>$89.99 USD</b> (<i>~$314.826 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$399.90 USD</s> → Hoy <b>-78% OFF</b> · <b>Ahorras $309.91 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($89.99 USD)",
+              "url": "https://www.amazon.com/dp/B0HPRZ7RW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HPRZ7RW3"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0HPRZ7RW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HPRZ7RW3",
+      "deal_snapshot": {
+        "asin": "B0HPRZ7RW3",
+        "title": "4K Cámara de salpicadero dual delantera y trasera, tarjeta de 64GB incluida",
+        "price_usd": 89.99,
+        "reference_price_usd": 399.9,
+        "discount_pct": 78,
+        "price_cop": 314826,
+        "trm_cop": 3498.46,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0G4T68NMK",
     "title": "bella Tostadora delgada Fits-Anywhere™, 2 rebanadas extra larga y ranura ancha, pizarra",
     "timestamp": "2026-11-28T19:23:21.436609+00:00",
