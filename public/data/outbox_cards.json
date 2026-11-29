@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0HD2TH6Q4",
+    "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
+    "timestamp": "2026-11-29T22:53:06.740193+00:00",
+    "timestamp_colombia": "2026-11-29T17:53:06.740193-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0HD2TH6Q4",
+      "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 105.39,
+      "list_price_usd": 199.95,
+      "avg_90d_usd": 199.94,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71mEvYp14mL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 199.94,
+      "discount_pct": 47.3,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 47.3,
+      "price_vs_90d_badge": "📉 47.3% más barato que su promedio de 90 días ($199.94 USD)",
+      "trm_cop": 3498.46,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 105.39,
+      "price_cop": 368703,
+      "price_cop_formatted": "$368.703 COP",
+      "total_landed_cop": 368703,
+      "total_landed_cop_formatted": "$368.703 COP",
+      "savings_usd": 94.55,
+      "savings_cop": 330779,
+      "savings_cop_formatted": "$330.779 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4",
+      "is_new_price_drop": true,
+      "previous_price_usd": 123.99,
+      "verified_at": "2026-11-29T22:50:18.473258+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-47% OFF)</b>\n📦 <b>Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta</b>\n\n💵 <b>Precio Hoy:</b> <b>$105.39 USD</b> (<i>~$368.703 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$199.94 USD</s> → Hoy <b>-47% OFF</b> · <b>Ahorras $94.55 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71mEvYp14mL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-47% OFF)</b>\n📦 <b>Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta</b>\n\n💵 <b>Precio Hoy:</b> <b>$105.39 USD</b> (<i>~$368.703 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$199.94 USD</s> → Hoy <b>-47% OFF</b> · <b>Ahorras $94.55 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($105.39 USD)",
+                "url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 358,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1795992788,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAWZrDKzUhetjhoKCmPIBDN1xZtQzGQACOxFrG5U8aESAOPhI6V-0PwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADOxFrG5U8aER4",
+              "file_size": 1939,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAWZrDKzUhetjhoKCmPIBDN1xZtQzGQACOxFrG5U8aESAOPhI6V-0PwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADOxFrG5U8aERy",
+              "file_size": 26930,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAWZrDKzUhetjhoKCmPIBDN1xZtQzGQACOxFrG5U8aESAOPhI6V-0PwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADOxFrG5U8aER9",
+              "file_size": 110592,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAWZrDKzUhetjhoKCmPIBDN1xZtQzGQACOxFrG5U8aESAOPhI6V-0PwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADOxFrG5U8aER-",
+              "file_size": 168288,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-47% OFF)\n📦 Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta\n\n💵 Precio Hoy: $105.39 USD (~$368.703 COP · TRM $3.498)\n📉 Más barato que antes: Antes $199.94 USD → Hoy -47% OFF · Ahorras $94.55 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 73,
+              "type": "bold"
+            },
+            {
+              "offset": 129,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 141,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 154,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 185,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 213,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 231,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 242,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 265,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 447,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 533,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 727,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 742,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 755,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($105.39 USD)",
+                  "url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0HD2TH6Q4",
+        "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
+        "photo_url": "https://m.media-amazon.com/images/I/71mEvYp14mL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-47% OFF)</b>\n📦 <b>Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta</b>\n\n💵 <b>Precio Hoy:</b> <b>$105.39 USD</b> (<i>~$368.703 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$199.94 USD</s> → Hoy <b>-47% OFF</b> · <b>Ahorras $94.55 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($105.39 USD)",
+                "url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4",
+        "deal_snapshot": {
+          "asin": "B0HD2TH6Q4",
+          "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
+          "price_usd": 105.39,
+          "reference_price_usd": 199.94,
+          "discount_pct": 47,
+          "price_cop": 368703,
+          "trm_cop": 3498.46,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0HD2TH6Q4",
+      "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
+      "photo_url": "https://m.media-amazon.com/images/I/71mEvYp14mL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-47% OFF)</b>\n📦 <b>Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta</b>\n\n💵 <b>Precio Hoy:</b> <b>$105.39 USD</b> (<i>~$368.703 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$199.94 USD</s> → Hoy <b>-47% OFF</b> · <b>Ahorras $94.55 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($105.39 USD)",
+              "url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4",
+      "deal_snapshot": {
+        "asin": "B0HD2TH6Q4",
+        "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
+        "price_usd": 105.39,
+        "reference_price_usd": 199.94,
+        "discount_pct": 47,
+        "price_cop": 368703,
+        "trm_cop": 3498.46,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0H9S4NWM7",
     "title": "QHOHQ Protector de pantalla para 18 Pro, vidrio templado 9H+, paquete de 3+",
     "timestamp": "2026-11-29T22:43:13.985713+00:00",
@@ -45914,319 +46227,6 @@
         "trm_cop": 3326.96,
         "ships_to_colombia": true,
         "free_shipping_co": false,
-        "requires_locker": false,
-        "tax_free_colombia": true
-      }
-    }
-  },
-  {
-    "asin": "B0HD2TH6Q4",
-    "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
-    "timestamp": "2026-11-19T08:13:24.649086+00:00",
-    "timestamp_colombia": "2026-11-19T03:13:24.649086-05:00",
-    "is_colombia_peak_hour": false,
-    "deal": {
-      "asin": "B0HD2TH6Q4",
-      "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
-      "category": "Hogar",
-      "brand": "",
-      "price_usd": 123.49,
-      "list_price_usd": 199.95,
-      "avg_90d_usd": 199.95,
-      "ships_to_colombia": true,
-      "free_shipping_co": true,
-      "shipping_cost_usd": 0.0,
-      "requires_locker": false,
-      "rating": 4.44,
-      "reviews_count": 100,
-      "image_url": "https://m.media-amazon.com/images/I/71mEvYp14mL._AC_SL1500_.jpg",
-      "live_verified": true,
-      "detail_verified": true,
-      "has_buybox": true,
-      "delivery_country_confirmed": "CO",
-      "highlights": [
-        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
-        "Elegible para envío internacional AmazonGlobal hacia Colombia",
-        "Garantía de compra directa en Amazon.com"
-      ],
-      "reference_price_usd": 199.95,
-      "discount_pct": 38.2,
-      "cheaper_than_before": true,
-      "vs_avg_90d_pct": 38.2,
-      "price_vs_90d_badge": "📉 38.2% más barato que su promedio de 90 días ($199.95 USD)",
-      "trm_cop": 3326.96,
-      "tax_free_colombia": true,
-      "estimated_import_tax_usd": 0.0,
-      "shipping_cost_cop": 0,
-      "shipping_cost_formatted": "GRATIS ($0 USD)",
-      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
-      "total_landed_usd": 123.49,
-      "price_cop": 410846,
-      "price_cop_formatted": "$410.846 COP",
-      "total_landed_cop": 410846,
-      "total_landed_cop_formatted": "$410.846 COP",
-      "savings_usd": 76.46,
-      "savings_cop": 254379,
-      "savings_cop_formatted": "$254.379 COP",
-      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
-      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
-      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
-      "approved_for_colombia": true,
-      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
-      "affiliate_url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4",
-      "is_new_price_drop": true,
-      "previous_price_usd": 123.49,
-      "verified_at": "2026-11-19T08:10:19.588891+00:00",
-      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)</b>\n📦 <b>Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta</b>\n\n💵 <b>Precio Hoy:</b> <b>$123.49 USD</b> (<i>~$410.846 COP</i> · TRM $3.327)\n📉 <b>Más barato que antes:</b> Antes <s>$199.95 USD</s> → Hoy <b>-38% OFF</b> · <b>Ahorras $76.46 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "audited_by": "verificador-colombia-auditor"
-    },
-    "telegram": {
-      "channel": "telegram",
-      "mode": "live",
-      "status": "sent",
-      "token_configured": true,
-      "upload_mode": "rendered_pillepues_card",
-      "http_status": 200,
-      "api_method": "sendPhoto",
-      "payload": {
-        "chat_id": "@pillepues",
-        "photo": "https://m.media-amazon.com/images/I/71mEvYp14mL._AC_SL1500_.jpg",
-        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)</b>\n📦 <b>Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta</b>\n\n💵 <b>Precio Hoy:</b> <b>$123.49 USD</b> (<i>~$410.846 COP</i> · TRM $3.327)\n📉 <b>Más barato que antes:</b> Antes <s>$199.95 USD</s> → Hoy <b>-38% OFF</b> · <b>Ahorras $76.46 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($123.49 USD)",
-                "url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4"
-              }
-            ]
-          ]
-        }
-      },
-      "response": {
-        "ok": true,
-        "result": {
-          "message_id": 190,
-          "sender_chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "date": 1795076009,
-          "photo": [
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADvmr-r6lXOrzXiW1JHfx0W97fWYaMAALdDGsbBQX5R9N76TxE-d9hAQADAgADcwADPQQ",
-              "file_unique_id": "AQAD3QxrGwUF-Ud4",
-              "file_size": 1936,
-              "width": 90,
-              "height": 90
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADvmr-r6lXOrzXiW1JHfx0W97fWYaMAALdDGsbBQX5R9N76TxE-d9hAQADAgADbQADPQQ",
-              "file_unique_id": "AQAD3QxrGwUF-Udy",
-              "file_size": 26925,
-              "width": 320,
-              "height": 320
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADvmr-r6lXOrzXiW1JHfx0W97fWYaMAALdDGsbBQX5R9N76TxE-d9hAQADAgADeAADPQQ",
-              "file_unique_id": "AQAD3QxrGwUF-Ud9",
-              "file_size": 110623,
-              "width": 800,
-              "height": 800
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADvmr-r6lXOrzXiW1JHfx0W97fWYaMAALdDGsbBQX5R9N76TxE-d9hAQADAgADeQADPQQ",
-              "file_unique_id": "AQAD3QxrGwUF-Ud-",
-              "file_size": 168521,
-              "width": 1080,
-              "height": 1080
-            }
-          ],
-          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)\n📦 Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta\n\n💵 Precio Hoy: $123.49 USD (~$410.846 COP · TRM $3.327)\n📉 Más barato que antes: Antes $199.95 USD → Hoy -38% OFF · Ahorras $76.46 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
-          "caption_entities": [
-            {
-              "offset": 3,
-              "length": 44,
-              "type": "bold"
-            },
-            {
-              "offset": 51,
-              "length": 73,
-              "type": "bold"
-            },
-            {
-              "offset": 129,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 141,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 154,
-              "length": 13,
-              "type": "italic"
-            },
-            {
-              "offset": 185,
-              "length": 21,
-              "type": "bold"
-            },
-            {
-              "offset": 213,
-              "length": 11,
-              "type": "strikethrough"
-            },
-            {
-              "offset": 231,
-              "length": 8,
-              "type": "bold"
-            },
-            {
-              "offset": 242,
-              "length": 18,
-              "type": "bold"
-            },
-            {
-              "offset": 265,
-              "length": 6,
-              "type": "bold"
-            },
-            {
-              "offset": 447,
-              "length": 10,
-              "type": "url"
-            },
-            {
-              "offset": 533,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 727,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 742,
-              "length": 10,
-              "type": "mention"
-            },
-            {
-              "offset": 755,
-              "length": 94,
-              "type": "italic"
-            }
-          ],
-          "reply_markup": {
-            "inline_keyboard": [
-              [
-                {
-                  "text": "🛒 Comprar en Amazon.com ($123.49 USD)",
-                  "url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-                }
-              ],
-              [
-                {
-                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4"
-                }
-              ]
-            ]
-          }
-        }
-      },
-      "card": {
-        "asin": "B0HD2TH6Q4",
-        "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
-        "photo_url": "https://m.media-amazon.com/images/I/71mEvYp14mL._AC_SL1500_.jpg",
-        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)</b>\n📦 <b>Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta</b>\n\n💵 <b>Precio Hoy:</b> <b>$123.49 USD</b> (<i>~$410.846 COP</i> · TRM $3.327)\n📉 <b>Más barato que antes:</b> Antes <s>$199.95 USD</s> → Hoy <b>-38% OFF</b> · <b>Ahorras $76.46 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($123.49 USD)",
-                "url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4"
-              }
-            ]
-          ]
-        },
-        "affiliate_url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4",
-        "deal_snapshot": {
-          "asin": "B0HD2TH6Q4",
-          "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
-          "price_usd": 123.49,
-          "reference_price_usd": 199.95,
-          "discount_pct": 38,
-          "price_cop": 410846,
-          "trm_cop": 3326.96,
-          "ships_to_colombia": true,
-          "free_shipping_co": true,
-          "requires_locker": false,
-          "tax_free_colombia": true
-        }
-      }
-    },
-    "telegram_card": {
-      "asin": "B0HD2TH6Q4",
-      "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
-      "photo_url": "https://m.media-amazon.com/images/I/71mEvYp14mL._AC_SL1500_.jpg",
-      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)</b>\n📦 <b>Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta</b>\n\n💵 <b>Precio Hoy:</b> <b>$123.49 USD</b> (<i>~$410.846 COP</i> · TRM $3.327)\n📉 <b>Más barato que antes:</b> Antes <s>$199.95 USD</s> → Hoy <b>-38% OFF</b> · <b>Ahorras $76.46 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "parse_mode": "HTML",
-      "reply_markup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Comprar en Amazon.com ($123.49 USD)",
-              "url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-            }
-          ],
-          [
-            {
-              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4"
-            }
-          ]
-        ]
-      },
-      "affiliate_url": "https://www.amazon.com/dp/B0HD2TH6Q4?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HD2TH6Q4",
-      "deal_snapshot": {
-        "asin": "B0HD2TH6Q4",
-        "title": "Cuisinart Horno tostador con freidora de aire, diseño artesanal de puerta",
-        "price_usd": 123.49,
-        "reference_price_usd": 199.95,
-        "discount_pct": 38,
-        "price_cop": 410846,
-        "trm_cop": 3326.96,
-        "ships_to_colombia": true,
-        "free_shipping_co": true,
         "requires_locker": false,
         "tax_free_colombia": true
       }
