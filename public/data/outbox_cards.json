@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B07TS96J7Q",
+    "title": "Throw Burrito Juego de cartas populares y divertidas para niños y adultos",
+    "timestamp": "2026-11-29T10:03:30.634690+00:00",
+    "timestamp_colombia": "2026-11-29T05:03:30.634690-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B07TS96J7Q",
+      "title": "Throw Burrito Juego de cartas populares y divertidas para niños y adultos",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 9.99,
+      "list_price_usd": 24.99,
+      "avg_90d_usd": 24.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61RfCpMONgL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 24.99,
+      "discount_pct": 60.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 60.0,
+      "price_vs_90d_badge": "📉 60.0% más barato que su promedio de 90 días ($24.99 USD)",
+      "trm_cop": 3498.46,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41807,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.807 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 21.94,
+      "price_cop": 34950,
+      "price_cop_formatted": "$34.950 COP",
+      "total_landed_cop": 76756,
+      "total_landed_cop_formatted": "$76.756 COP",
+      "savings_usd": 15.0,
+      "savings_cop": 52477,
+      "savings_cop_formatted": "$52.477 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B07TS96J7Q?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07TS96J7Q",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-11-29T10:00:22.244621+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)</b>\n📦 <b>Throw Burrito Juego de cartas populares y divertidas para niños y adultos</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$34.950 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$24.99 USD</s> → Hoy <b>-60% OFF</b> · <b>Ahorras $15.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61RfCpMONgL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)</b>\n📦 <b>Throw Burrito Juego de cartas populares y divertidas para niños y adultos</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$34.950 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$24.99 USD</s> → Hoy <b>-60% OFF</b> · <b>Ahorras $15.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                "url": "https://www.amazon.com/dp/B07TS96J7Q?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07TS96J7Q"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 356,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1795946612,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAWRrC_h0E__CBkxgmBVf_1PHgR-I8gACxQ5rG5U8YEQGNxF7FIQ_0QEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADxQ5rG5U8YER4",
+              "file_size": 1956,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAWRrC_h0E__CBkxgmBVf_1PHgR-I8gACxQ5rG5U8YEQGNxF7FIQ_0QEAAwIAA20AAz0E",
+              "file_unique_id": "AQADxQ5rG5U8YERy",
+              "file_size": 26644,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAWRrC_h0E__CBkxgmBVf_1PHgR-I8gACxQ5rG5U8YEQGNxF7FIQ_0QEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADxQ5rG5U8YER9",
+              "file_size": 107241,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAWRrC_h0E__CBkxgmBVf_1PHgR-I8gACxQ5rG5U8YEQGNxF7FIQ_0QEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADxQ5rG5U8YER-",
+              "file_size": 160098,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)\n📦 Throw Burrito Juego de cartas populares y divertidas para niños y adultos\n\n💵 Precio Hoy: $9.99 USD (~$34.950 COP · TRM $3.498)\n📉 Más barato que antes: Antes $24.99 USD → Hoy -60% OFF · Ahorras $15.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 73,
+              "type": "bold"
+            },
+            {
+              "offset": 129,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 141,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 152,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 182,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 210,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 227,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 238,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 261,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 461,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 547,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 695,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 710,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 723,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                  "url": "https://www.amazon.com/dp/B07TS96J7Q?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07TS96J7Q"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B07TS96J7Q",
+        "title": "Throw Burrito Juego de cartas populares y divertidas para niños y adultos",
+        "photo_url": "https://m.media-amazon.com/images/I/61RfCpMONgL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)</b>\n📦 <b>Throw Burrito Juego de cartas populares y divertidas para niños y adultos</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$34.950 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$24.99 USD</s> → Hoy <b>-60% OFF</b> · <b>Ahorras $15.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                "url": "https://www.amazon.com/dp/B07TS96J7Q?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07TS96J7Q"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B07TS96J7Q?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07TS96J7Q",
+        "deal_snapshot": {
+          "asin": "B07TS96J7Q",
+          "title": "Throw Burrito Juego de cartas populares y divertidas para niños y adultos",
+          "price_usd": 9.99,
+          "reference_price_usd": 24.99,
+          "discount_pct": 60,
+          "price_cop": 34950,
+          "trm_cop": 3498.46,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B07TS96J7Q",
+      "title": "Throw Burrito Juego de cartas populares y divertidas para niños y adultos",
+      "photo_url": "https://m.media-amazon.com/images/I/61RfCpMONgL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)</b>\n📦 <b>Throw Burrito Juego de cartas populares y divertidas para niños y adultos</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$34.950 COP</i> · TRM $3.498)\n📉 <b>Más barato que antes:</b> Antes <s>$24.99 USD</s> → Hoy <b>-60% OFF</b> · <b>Ahorras $15.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+              "url": "https://www.amazon.com/dp/B07TS96J7Q?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07TS96J7Q"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B07TS96J7Q?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07TS96J7Q",
+      "deal_snapshot": {
+        "asin": "B07TS96J7Q",
+        "title": "Throw Burrito Juego de cartas populares y divertidas para niños y adultos",
+        "price_usd": 9.99,
+        "reference_price_usd": 24.99,
+        "discount_pct": 60,
+        "price_cop": 34950,
+        "trm_cop": 3498.46,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0HG35FV7Y",
     "title": "Ninja Luxe™ Café Signature, expreso 3 en 1, café y cerveza fría, ES602",
     "timestamp": "2026-11-29T03:03:27.189529+00:00",
