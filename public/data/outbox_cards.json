@@ -1,5 +1,1570 @@
 [
   {
+    "asin": "B085FRKBMF",
+    "title": "Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos",
+    "timestamp": "2026-12-01T13:43:33.519783+00:00",
+    "timestamp_colombia": "2026-12-01T08:43:33.519783-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B085FRKBMF",
+      "title": "Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 73.99,
+      "list_price_usd": 109.95,
+      "avg_90d_usd": 109.95,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71Ch0rJRJdL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 109.95,
+      "discount_pct": 32.7,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 32.7,
+      "price_vs_90d_badge": "📉 32.7% más barato que su promedio de 90 días ($109.95 USD)",
+      "trm_cop": 3495.77,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 73.99,
+      "price_cop": 258652,
+      "price_cop_formatted": "$258.652 COP",
+      "total_landed_cop": 258652,
+      "total_landed_cop_formatted": "$258.652 COP",
+      "savings_usd": 35.96,
+      "savings_cop": 125708,
+      "savings_cop_formatted": "$125.708 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B085FRKBMF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B085FRKBMF",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-01T13:40:19.761890+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos</b>\n\n💵 <b>Precio Hoy:</b> <b>$73.99 USD</b> (<i>~$258.652 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$109.95 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $35.96 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71Ch0rJRJdL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos</b>\n\n💵 <b>Precio Hoy:</b> <b>$73.99 USD</b> (<i>~$258.652 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$109.95 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $35.96 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($73.99 USD)",
+                "url": "https://www.amazon.com/dp/B085FRKBMF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B085FRKBMF"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 404,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796132617,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZRrDs8JI9WW9dElbOJxv8zXYi2bEwACzwxrG_jHeESbGvC80KtW2wEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADzwxrG_jHeER4",
+              "file_size": 1756,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZRrDs8JI9WW9dElbOJxv8zXYi2bEwACzwxrG_jHeESbGvC80KtW2wEAAwIAA20AAz0E",
+              "file_unique_id": "AQADzwxrG_jHeERy",
+              "file_size": 23510,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZRrDs8JI9WW9dElbOJxv8zXYi2bEwACzwxrG_jHeESbGvC80KtW2wEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADzwxrG_jHeER9",
+              "file_size": 91880,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZRrDs8JI9WW9dElbOJxv8zXYi2bEwACzwxrG_jHeESbGvC80KtW2wEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADzwxrG_jHeER-",
+              "file_size": 134442,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-33% OFF)\n📦 Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos\n\n💵 Precio Hoy: $73.99 USD (~$258.652 COP · TRM $3.496)\n📉 Más barato que antes: Antes $109.95 USD → Hoy -33% OFF · Ahorras $35.96 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 75,
+              "type": "bold"
+            },
+            {
+              "offset": 125,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 137,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 149,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 180,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 208,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 226,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 237,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 260,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 442,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 528,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 722,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 737,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 750,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($73.99 USD)",
+                  "url": "https://www.amazon.com/dp/B085FRKBMF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B085FRKBMF"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B085FRKBMF",
+        "title": "Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos",
+        "photo_url": "https://m.media-amazon.com/images/I/71Ch0rJRJdL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos</b>\n\n💵 <b>Precio Hoy:</b> <b>$73.99 USD</b> (<i>~$258.652 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$109.95 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $35.96 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($73.99 USD)",
+                "url": "https://www.amazon.com/dp/B085FRKBMF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B085FRKBMF"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B085FRKBMF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B085FRKBMF",
+        "deal_snapshot": {
+          "asin": "B085FRKBMF",
+          "title": "Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos",
+          "price_usd": 73.99,
+          "reference_price_usd": 109.95,
+          "discount_pct": 33,
+          "price_cop": 258652,
+          "trm_cop": 3495.77,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B085FRKBMF",
+      "title": "Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos",
+      "photo_url": "https://m.media-amazon.com/images/I/71Ch0rJRJdL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos</b>\n\n💵 <b>Precio Hoy:</b> <b>$73.99 USD</b> (<i>~$258.652 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$109.95 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $35.96 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($73.99 USD)",
+              "url": "https://www.amazon.com/dp/B085FRKBMF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B085FRKBMF"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B085FRKBMF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B085FRKBMF",
+      "deal_snapshot": {
+        "asin": "B085FRKBMF",
+        "title": "Braun MultiQuick 7 - Batidora de inmersión 3 en 1 y procesador de alimentos",
+        "price_usd": 73.99,
+        "reference_price_usd": 109.95,
+        "discount_pct": 33,
+        "price_cop": 258652,
+        "trm_cop": 3495.77,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0DQWC47JN",
+    "title": "De'Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable",
+    "timestamp": "2026-12-01T13:43:29.108305+00:00",
+    "timestamp_colombia": "2026-12-01T08:43:29.108305-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B0DQWC47JN",
+      "title": "De'Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 149.95,
+      "list_price_usd": 229.95,
+      "avg_90d_usd": 229.95,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.24,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71yCSb0v5fL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 229.95,
+      "discount_pct": 34.8,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 34.8,
+      "price_vs_90d_badge": "📉 34.8% más barato que su promedio de 90 días ($229.95 USD)",
+      "trm_cop": 3495.77,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 149.95,
+      "price_cop": 524191,
+      "price_cop_formatted": "$524.191 COP",
+      "total_landed_cop": 524191,
+      "total_landed_cop_formatted": "$524.191 COP",
+      "savings_usd": 80.0,
+      "savings_cop": 279662,
+      "savings_cop_formatted": "$279.662 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0DQWC47JN?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DQWC47JN",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-01T13:40:19.761890+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-35% OFF)</b>\n📦 <b>De&#x27;Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.95 USD</b> (<i>~$524.191 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$229.95 USD</s> → Hoy <b>-35% OFF</b> · <b>Ahorras $80.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71yCSb0v5fL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-35% OFF)</b>\n📦 <b>De&#x27;Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.95 USD</b> (<i>~$524.191 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$229.95 USD</s> → Hoy <b>-35% OFF</b> · <b>Ahorras $80.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($149.95 USD)",
+                "url": "https://www.amazon.com/dp/B0DQWC47JN?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DQWC47JN"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 403,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796132613,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZNrDs8FsuM3fX5rFNXANQhfZyt0kwACzgxrG_jHeESwO2w8K88PiQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADzgxrG_jHeER4",
+              "file_size": 1850,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZNrDs8FsuM3fX5rFNXANQhfZyt0kwACzgxrG_jHeESwO2w8K88PiQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADzgxrG_jHeERy",
+              "file_size": 25917,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZNrDs8FsuM3fX5rFNXANQhfZyt0kwACzgxrG_jHeESwO2w8K88PiQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADzgxrG_jHeER9",
+              "file_size": 103026,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZNrDs8FsuM3fX5rFNXANQhfZyt0kwACzgxrG_jHeESwO2w8K88PiQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADzgxrG_jHeER-",
+              "file_size": 153645,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-35% OFF)\n📦 De'Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable\n\n💵 Precio Hoy: $149.95 USD (~$524.191 COP · TRM $3.496)\n📉 Más barato que antes: Antes $229.95 USD → Hoy -35% OFF · Ahorras $80.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 83,
+              "type": "bold"
+            },
+            {
+              "offset": 133,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 145,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 158,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 189,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 217,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 235,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 246,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 269,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 451,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 537,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 731,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 746,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 759,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($149.95 USD)",
+                  "url": "https://www.amazon.com/dp/B0DQWC47JN?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DQWC47JN"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0DQWC47JN",
+        "title": "De'Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable",
+        "photo_url": "https://m.media-amazon.com/images/I/71yCSb0v5fL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-35% OFF)</b>\n📦 <b>De&#x27;Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.95 USD</b> (<i>~$524.191 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$229.95 USD</s> → Hoy <b>-35% OFF</b> · <b>Ahorras $80.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($149.95 USD)",
+                "url": "https://www.amazon.com/dp/B0DQWC47JN?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DQWC47JN"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0DQWC47JN?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DQWC47JN",
+        "deal_snapshot": {
+          "asin": "B0DQWC47JN",
+          "title": "De'Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable",
+          "price_usd": 149.95,
+          "reference_price_usd": 229.95,
+          "discount_pct": 35,
+          "price_cop": 524191,
+          "trm_cop": 3495.77,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0DQWC47JN",
+      "title": "De'Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable",
+      "photo_url": "https://m.media-amazon.com/images/I/71yCSb0v5fL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-35% OFF)</b>\n📦 <b>De&#x27;Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.95 USD</b> (<i>~$524.191 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$229.95 USD</s> → Hoy <b>-35% OFF</b> · <b>Ahorras $80.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($149.95 USD)",
+              "url": "https://www.amazon.com/dp/B0DQWC47JN?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DQWC47JN"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0DQWC47JN?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DQWC47JN",
+      "deal_snapshot": {
+        "asin": "B0DQWC47JN",
+        "title": "De'Longhi Classic Signature - Máquina de café expreso, espumador de leche ajustable",
+        "price_usd": 149.95,
+        "reference_price_usd": 229.95,
+        "discount_pct": 35,
+        "price_cop": 524191,
+        "trm_cop": 3495.77,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0GSH9KSZX",
+    "title": "HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana",
+    "timestamp": "2026-12-01T13:43:24.507424+00:00",
+    "timestamp_colombia": "2026-12-01T08:43:24.507424-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B0GSH9KSZX",
+      "title": "HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 23.99,
+      "list_price_usd": 39.99,
+      "avg_90d_usd": 39.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71FSrwEo0nL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 39.99,
+      "discount_pct": 40.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 40.0,
+      "price_vs_90d_badge": "📉 40.0% más barato que su promedio de 90 días ($39.99 USD)",
+      "trm_cop": 3495.77,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41774,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.774 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 35.94,
+      "price_cop": 83864,
+      "price_cop_formatted": "$83.864 COP",
+      "total_landed_cop": 125638,
+      "total_landed_cop_formatted": "$125.638 COP",
+      "savings_usd": 16.0,
+      "savings_cop": 55932,
+      "savings_cop_formatted": "$55.932 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0GSH9KSZX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GSH9KSZX",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-01T13:40:19.761890+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.99 USD</b> (<i>~$83.864 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $16.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71FSrwEo0nL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.99 USD</b> (<i>~$83.864 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $16.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.99 USD)",
+                "url": "https://www.amazon.com/dp/B0GSH9KSZX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GSH9KSZX"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 402,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796132608,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZJrDs8AAZQXKeagLAmqany72d64zVEAAs0Maxv4x3hEuoS8mlkz7sABAAMCAANzAAM9BA",
+              "file_unique_id": "AQADzQxrG_jHeER4",
+              "file_size": 1705,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZJrDs8AAZQXKeagLAmqany72d64zVEAAs0Maxv4x3hEuoS8mlkz7sABAAMCAANtAAM9BA",
+              "file_unique_id": "AQADzQxrG_jHeERy",
+              "file_size": 23961,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZJrDs8AAZQXKeagLAmqany72d64zVEAAs0Maxv4x3hEuoS8mlkz7sABAAMCAAN4AAM9BA",
+              "file_unique_id": "AQADzQxrG_jHeER9",
+              "file_size": 101097,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZJrDs8AAZQXKeagLAmqany72d64zVEAAs0Maxv4x3hEuoS8mlkz7sABAAMCAAN5AAM9BA",
+              "file_unique_id": "AQADzQxrG_jHeER-",
+              "file_size": 151715,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)\n📦 HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana\n\n💵 Precio Hoy: $23.99 USD (~$83.864 COP · TRM $3.496)\n📉 Más barato que antes: Antes $39.99 USD → Hoy -40% OFF · Ahorras $16.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 75,
+              "type": "bold"
+            },
+            {
+              "offset": 131,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 143,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 155,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 185,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 213,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 230,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 241,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 264,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 464,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 550,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 698,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 713,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 726,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($23.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0GSH9KSZX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GSH9KSZX"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0GSH9KSZX",
+        "title": "HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana",
+        "photo_url": "https://m.media-amazon.com/images/I/71FSrwEo0nL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.99 USD</b> (<i>~$83.864 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $16.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.99 USD)",
+                "url": "https://www.amazon.com/dp/B0GSH9KSZX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GSH9KSZX"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0GSH9KSZX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GSH9KSZX",
+        "deal_snapshot": {
+          "asin": "B0GSH9KSZX",
+          "title": "HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana",
+          "price_usd": 23.99,
+          "reference_price_usd": 39.99,
+          "discount_pct": 40,
+          "price_cop": 83864,
+          "trm_cop": 3495.77,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0GSH9KSZX",
+      "title": "HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana",
+      "photo_url": "https://m.media-amazon.com/images/I/71FSrwEo0nL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.99 USD</b> (<i>~$83.864 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $16.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($23.99 USD)",
+              "url": "https://www.amazon.com/dp/B0GSH9KSZX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GSH9KSZX"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0GSH9KSZX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GSH9KSZX",
+      "deal_snapshot": {
+        "asin": "B0GSH9KSZX",
+        "title": "HydroJug Traveler - Vaso térmico con asa y pajita, 32 onzas, miel americana",
+        "price_usd": 23.99,
+        "reference_price_usd": 39.99,
+        "discount_pct": 40,
+        "price_cop": 83864,
+        "trm_cop": 3495.77,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0DPXY5Z79",
+    "title": "HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje",
+    "timestamp": "2026-12-01T13:43:19.999195+00:00",
+    "timestamp_colombia": "2026-12-01T08:43:19.999195-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B0DPXY5Z79",
+      "title": "HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 23.99,
+      "list_price_usd": 39.99,
+      "avg_90d_usd": 39.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/611XmdaZ0QL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 39.99,
+      "discount_pct": 40.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 40.0,
+      "price_vs_90d_badge": "📉 40.0% más barato que su promedio de 90 días ($39.99 USD)",
+      "trm_cop": 3495.77,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41774,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.774 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 35.94,
+      "price_cop": 83864,
+      "price_cop_formatted": "$83.864 COP",
+      "total_landed_cop": 125638,
+      "total_landed_cop_formatted": "$125.638 COP",
+      "savings_usd": 16.0,
+      "savings_cop": 55932,
+      "savings_cop_formatted": "$55.932 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0DPXY5Z79?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPXY5Z79",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-01T13:40:19.761890+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.99 USD</b> (<i>~$83.864 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $16.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/611XmdaZ0QL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.99 USD</b> (<i>~$83.864 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $16.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.99 USD)",
+                "url": "https://www.amazon.com/dp/B0DPXY5Z79?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPXY5Z79"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 401,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796132604,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZFrDs78cSMOrliefyXVPzz7OGTC1wACzAxrG_jHeEQaFRX3TVMRUQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADzAxrG_jHeER4",
+              "file_size": 1583,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZFrDs78cSMOrliefyXVPzz7OGTC1wACzAxrG_jHeEQaFRX3TVMRUQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADzAxrG_jHeERy",
+              "file_size": 22063,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZFrDs78cSMOrliefyXVPzz7OGTC1wACzAxrG_jHeEQaFRX3TVMRUQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADzAxrG_jHeER9",
+              "file_size": 90897,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZFrDs78cSMOrliefyXVPzz7OGTC1wACzAxrG_jHeEQaFRX3TVMRUQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADzAxrG_jHeER-",
+              "file_size": 136184,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)\n📦 HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje\n\n💵 Precio Hoy: $23.99 USD (~$83.864 COP · TRM $3.496)\n📉 Más barato que antes: Antes $39.99 USD → Hoy -40% OFF · Ahorras $16.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 72,
+              "type": "bold"
+            },
+            {
+              "offset": 128,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 140,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 152,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 182,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 210,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 227,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 238,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 261,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 461,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 547,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 695,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 710,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 723,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($23.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0DPXY5Z79?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPXY5Z79"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0DPXY5Z79",
+        "title": "HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje",
+        "photo_url": "https://m.media-amazon.com/images/I/611XmdaZ0QL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.99 USD</b> (<i>~$83.864 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $16.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.99 USD)",
+                "url": "https://www.amazon.com/dp/B0DPXY5Z79?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPXY5Z79"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0DPXY5Z79?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPXY5Z79",
+        "deal_snapshot": {
+          "asin": "B0DPXY5Z79",
+          "title": "HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje",
+          "price_usd": 23.99,
+          "reference_price_usd": 39.99,
+          "discount_pct": 40,
+          "price_cop": 83864,
+          "trm_cop": 3495.77,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0DPXY5Z79",
+      "title": "HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje",
+      "photo_url": "https://m.media-amazon.com/images/I/611XmdaZ0QL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.99 USD</b> (<i>~$83.864 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $16.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($23.99 USD)",
+              "url": "https://www.amazon.com/dp/B0DPXY5Z79?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPXY5Z79"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0DPXY5Z79?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPXY5Z79",
+      "deal_snapshot": {
+        "asin": "B0DPXY5Z79",
+        "title": "HydroJug Traveler - Botella de agua aislada con asa, 32 onzas, camuflaje",
+        "price_usd": 23.99,
+        "reference_price_usd": 39.99,
+        "discount_pct": 40,
+        "price_cop": 83864,
+        "trm_cop": 3495.77,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0CNY1YVDD",
+    "title": "Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología Hi-Fry para una textura extra crujiente, controles táctiles con 4 ajustes preestablecidos",
+    "timestamp": "2026-12-01T13:43:18.081109+00:00",
+    "timestamp_colombia": "2026-12-01T08:43:18.081109-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B0CNY1YVDD",
+      "title": "Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología Hi-Fry para una textura extra crujiente, controles táctiles con 4 ajustes preestablecidos",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 59.99,
+      "list_price_usd": 119.99,
+      "avg_90d_usd": 119.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71WCBoDBHsL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 119.99,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($119.99 USD)",
+      "trm_cop": 3495.77,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 59.99,
+      "price_cop": 209711,
+      "price_cop_formatted": "$209.711 COP",
+      "total_landed_cop": 209711,
+      "total_landed_cop_formatted": "$209.711 COP",
+      "savings_usd": 60.0,
+      "savings_cop": 209746,
+      "savings_cop_formatted": "$209.746 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0CNY1YVDD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CNY1YVDD",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-01T13:40:19.761890+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología H...</b>\n\n💵 <b>Precio Hoy:</b> <b>$59.99 USD</b> (<i>~$209.711 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$119.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $60.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71WCBoDBHsL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología H...</b>\n\n💵 <b>Precio Hoy:</b> <b>$59.99 USD</b> (<i>~$209.711 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$119.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $60.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($59.99 USD)",
+                "url": "https://www.amazon.com/dp/B0CNY1YVDD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CNY1YVDD"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 400,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796132599,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZBrDs73OgXBESKk59tV7h8dI8sDXAACywxrG_jHeETj347ELW3zygEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADywxrG_jHeER4",
+              "file_size": 1758,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZBrDs73OgXBESKk59tV7h8dI8sDXAACywxrG_jHeETj347ELW3zygEAAwIAA20AAz0E",
+              "file_unique_id": "AQADywxrG_jHeERy",
+              "file_size": 24312,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZBrDs73OgXBESKk59tV7h8dI8sDXAACywxrG_jHeETj347ELW3zygEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADywxrG_jHeER9",
+              "file_size": 93674,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZBrDs73OgXBESKk59tV7h8dI8sDXAACywxrG_jHeETj347ELW3zygEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADywxrG_jHeER-",
+              "file_size": 138734,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología H...\n\n💵 Precio Hoy: $59.99 USD (~$209.711 COP · TRM $3.496)\n📉 Más barato que antes: Antes $119.99 USD → Hoy -50% OFF · Ahorras $60.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 113,
+              "type": "bold"
+            },
+            {
+              "offset": 169,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 181,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 193,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 224,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 252,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 270,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 281,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 304,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 486,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 508,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 702,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 717,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 730,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($59.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0CNY1YVDD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CNY1YVDD"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CNY1YVDD",
+        "title": "Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología Hi-Fry para una textura extra crujiente, controles táctiles con 4 ajustes preestablecidos",
+        "photo_url": "https://m.media-amazon.com/images/I/71WCBoDBHsL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología H...</b>\n\n💵 <b>Precio Hoy:</b> <b>$59.99 USD</b> (<i>~$209.711 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$119.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $60.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($59.99 USD)",
+                "url": "https://www.amazon.com/dp/B0CNY1YVDD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CNY1YVDD"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CNY1YVDD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CNY1YVDD",
+        "deal_snapshot": {
+          "asin": "B0CNY1YVDD",
+          "title": "Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología Hi-Fry para una textura extra crujiente, controles táctiles con 4 ajustes preestablecidos",
+          "price_usd": 59.99,
+          "reference_price_usd": 119.99,
+          "discount_pct": 50,
+          "price_cop": 209711,
+          "trm_cop": 3495.77,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CNY1YVDD",
+      "title": "Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología Hi-Fry para una textura extra crujiente, controles táctiles con 4 ajustes preestablecidos",
+      "photo_url": "https://m.media-amazon.com/images/I/71WCBoDBHsL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología H...</b>\n\n💵 <b>Precio Hoy:</b> <b>$59.99 USD</b> (<i>~$209.711 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$119.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $60.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($59.99 USD)",
+              "url": "https://www.amazon.com/dp/B0CNY1YVDD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CNY1YVDD"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CNY1YVDD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CNY1YVDD",
+      "deal_snapshot": {
+        "asin": "B0CNY1YVDD",
+        "title": "Chefman - Freidora de aire de 6 QT compacta para comidas rápidas y fáciles en minutos, cuenta con tecnología Hi-Fry para una textura extra crujiente, controles táctiles con 4 ajustes preestablecidos",
+        "price_usd": 59.99,
+        "reference_price_usd": 119.99,
+        "discount_pct": 50,
+        "price_cop": 209711,
+        "trm_cop": 3495.77,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0CQVWW5QK",
     "title": "HydroJug Traveler - Botella de agua aislada con asa, 40 onzas, color crema",
     "timestamp": "2026-12-01T11:53:12.535352+00:00",
