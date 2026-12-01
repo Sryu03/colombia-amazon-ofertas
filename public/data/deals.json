@@ -26,20 +26,18 @@
       ]
     },
     "zero_token_mode": true,
-    "monitored_products_count": 24,
+    "monitored_products_count": 60,
     "active_deals_count": 18,
-    "new_price_drops_count": 1,
+    "new_price_drops_count": 0,
     "telegram_delivery_status": {
-      "checked_at": "2026-12-01T09:03:09.212414+00:00",
+      "checked_at": "2026-12-01T09:13:19.051588+00:00",
       "token_configured": true,
       "chat_id": "@pillepues",
-      "source": "live_scrape",
-      "attempted": 1,
-      "sent": 1,
+      "source": "none",
+      "attempted": 0,
+      "sent": 0,
       "simulated": 0,
-      "sent_asins": [
-        "B09J1TB35S"
-      ],
+      "sent_asins": [],
       "errors": []
     },
     "audit_report": {
@@ -47,55 +45,110 @@
       "require_live_detail": true,
       "require_colombia_confirmation": true,
       "allow_locker_deals": false,
-      "audited_count": 24,
-      "approved_count": 18,
-      "rejected_count": 6,
+      "audited_count": 60,
+      "approved_count": 0,
+      "rejected_count": 60,
       "rejected_reasons": {
-        "incoherent_price_or_discount": 6
+        "incoherent_price_or_discount": 9,
+        "colombia_shipping_unconfirmed:US_OR_UNKNOWN": 51
       },
       "rejected_samples": [
         {
-          "asin": "B0B9NNWXVP",
+          "asin": "B0HGHB3V16",
           "reason": "incoherent_price_or_discount"
         },
         {
-          "asin": "B0BXGFFSL1",
+          "asin": "B0CZPGX972",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0C8PR4W22",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FV57TPWT",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FMBTJLX6",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FT995SPF",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0GMSKV7GK",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0GMTNSFR3",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FXZ5GVBB",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0F2TQBG6T",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0DT2344N3",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0DRM949PC",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0CTP56C5R",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0BSMSYM9N",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0DLNZSRNB",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0H4FKBVCJ",
           "reason": "incoherent_price_or_discount"
         },
         {
-          "asin": "B0D6GZDYS3",
+          "asin": "B0D6WD2QSQ",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0GPFHCYK7",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0CMM89Y6Z",
           "reason": "incoherent_price_or_discount"
         },
         {
-          "asin": "B0CRGJC5ZD",
-          "reason": "incoherent_price_or_discount"
-        },
-        {
-          "asin": "B0CLGZT2M4",
-          "reason": "incoherent_price_or_discount"
-        },
-        {
-          "asin": "B0CP4XY9QC",
-          "reason": "incoherent_price_or_discount"
+          "asin": "B07CMS5Q6P",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
         }
       ]
     },
     "scraper_telemetry": {
       "mode": "live",
-      "target_asins_count": 205,
+      "target_asins_count": 204,
       "max_live_asins": 60,
       "pre_verified_count": 0,
       "attempted_count": 60,
-      "parsed_ok_count": 59,
-      "live_verified_count": 24,
-      "fetch_failures_count": 1,
-      "outcome_counts": {
-        "curl_safari17_0:captcha": 1
-      },
-      "colombia_co_count": 24,
-      "blocked_co_count": 35,
-      "us_or_unknown_count": 0,
-      "missing_buybox_count": 35,
+      "parsed_ok_count": 60,
+      "live_verified_count": 60,
+      "fetch_failures_count": 0,
+      "outcome_counts": {},
+      "colombia_co_count": 0,
+      "blocked_co_count": 0,
+      "us_or_unknown_count": 60,
+      "missing_buybox_count": 0,
       "aborted_early_reason": null,
       "attempted_asins": [
         "B0HGHB3V16",
@@ -123,8 +176,6 @@
         "B0C1QWWZR4",
         "B081415GCS",
         "B0FMBGXC2C",
-        "B0GDSC8K2H",
-        "B09J1TB35S",
         "B0HFB3PSDL",
         "B015NBTAOW",
         "B0D6GZDYS3",
@@ -157,104 +208,110 @@
         "B01N5UPTZS",
         "B089TP3K77",
         "B0CYHZFMFX",
-        "B0B358VDZJ"
+        "B0B358VDZJ",
+        "B08QXJ31WR",
+        "B005Q8X6IO"
       ],
       "sample_outcomes": [
         {
           "asin": "B0HGHB3V16",
-          "client": "curl_safari17_0",
-          "status": 200,
-          "outcome": "captcha"
+          "outcome": "parsed_ok",
+          "price_usd": 499.0,
+          "list_price_usd": 549.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0CZPGX972",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 99.0,
+          "list_price_usd": 199.95,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0C8PR4W22",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 149.0,
+          "list_price_usd": 299.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0FV57TPWT",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 129.99,
+          "list_price_usd": 169.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0FMBTJLX6",
           "outcome": "parsed_ok",
           "price_usd": 68.99,
           "list_price_usd": 140.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
           "has_buybox": true,
           "live_verified": true
         },
         {
           "asin": "B0FT995SPF",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 94.99,
+          "list_price_usd": 149.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0GMSKV7GK",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 29.95,
+          "list_price_usd": 59.95,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0GMTNSFR3",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 49.95,
+          "list_price_usd": 89.95,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0FXZ5GVBB",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 199.99,
+          "list_price_usd": 299.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0F2TQBG6T",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 39.99,
+          "list_price_usd": 79.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Boydton 23917 - Actualizar u",
+          "has_buybox": true,
+          "live_verified": true
         }
       ],
       "glow_bootstrap": {
@@ -264,11 +321,14 @@
         "modal_status": 200,
         "post_csrf_found": true,
         "post_status": 200,
-        "post_body": "{\"isValidAddress\":1,\"isAddressUpdated\":1,\"sembuUpdated\":1,\"isTransitOutOfAis\":0,\"successful\":1,\"address\":{\"countryCode\":\"CO\",\"zipCode\":null,"
+        "post_body": "",
+        "ajax_post_status": 200,
+        "ajax_post_body": ""
       },
       "discovery_new_asins": 30,
-      "discovery_parsed_leads": 70
-    }
+      "discovery_parsed_leads": 68
+    },
+    "last_live_check_at": "2026-12-01T09:10:21.947985+00:00"
   },
   "deals": [
     {
