@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0FR6937TP",
+    "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",
+    "timestamp": "2026-12-01T16:43:34.396064+00:00",
+    "timestamp_colombia": "2026-12-01T11:43:34.396064-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0FR6937TP",
+      "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 19.93,
+      "list_price_usd": 39.99,
+      "avg_90d_usd": 39.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71NFLuRBUZL._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 39.99,
+      "discount_pct": 50.2,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.2,
+      "price_vs_90d_badge": "📉 50.2% más barato que su promedio de 90 días ($39.99 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 49592,
+      "shipping_cost_formatted": "+$11.95 USD (~$49.592 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 31.88,
+      "price_cop": 82710,
+      "price_cop_formatted": "$82.710 COP",
+      "total_landed_cop": 132302,
+      "total_landed_cop_formatted": "$132.302 COP",
+      "savings_usd": 20.06,
+      "savings_cop": 83249,
+      "savings_cop_formatted": "$83.249 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $15.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0FR6937TP?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FR6937TP",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-01T16:40:33.975598+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)</b>\n\n💵 <b>Precio Hoy:</b> <b>$19.93 USD</b> (<i>~$82.710 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.06 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71NFLuRBUZL._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)</b>\n\n💵 <b>Precio Hoy:</b> <b>$19.93 USD</b> (<i>~$82.710 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.06 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($19.93 USD)",
+                "url": "https://www.amazon.com/dp/B0FR6937TP?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FR6937TP"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 406,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796143416,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZZrDvk3vztokWG5SxZsij4EY863vwAC6wxrG_jHeERknhaBeb5iaAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD6wxrG_jHeER4",
+              "file_size": 1831,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZZrDvk3vztokWG5SxZsij4EY863vwAC6wxrG_jHeERknhaBeb5iaAEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD6wxrG_jHeERy",
+              "file_size": 25112,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZZrDvk3vztokWG5SxZsij4EY863vwAC6wxrG_jHeERknhaBeb5iaAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD6wxrG_jHeER9",
+              "file_size": 97912,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZZrDvk3vztokWG5SxZsij4EY863vwAC6wxrG_jHeERknhaBeb5iaAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD6wxrG_jHeER-",
+              "file_size": 145410,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)\n\n💵 Precio Hoy: $19.93 USD (~$82.710 COP · TRM $4.150)\n📉 Más barato que antes: Antes $39.99 USD → Hoy -50% OFF · Ahorras $20.06 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $15.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 74,
+              "type": "bold"
+            },
+            {
+              "offset": 130,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 142,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 154,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 184,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 212,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 229,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 240,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 263,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 463,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 549,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 697,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 712,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 725,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($19.93 USD)",
+                  "url": "https://www.amazon.com/dp/B0FR6937TP?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FR6937TP"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0FR6937TP",
+        "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",
+        "photo_url": "https://m.media-amazon.com/images/I/71NFLuRBUZL._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)</b>\n\n💵 <b>Precio Hoy:</b> <b>$19.93 USD</b> (<i>~$82.710 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.06 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($19.93 USD)",
+                "url": "https://www.amazon.com/dp/B0FR6937TP?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FR6937TP"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0FR6937TP?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FR6937TP",
+        "deal_snapshot": {
+          "asin": "B0FR6937TP",
+          "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",
+          "price_usd": 19.93,
+          "reference_price_usd": 39.99,
+          "discount_pct": 50,
+          "price_cop": 82710,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0FR6937TP",
+      "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",
+      "photo_url": "https://m.media-amazon.com/images/I/71NFLuRBUZL._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)</b>\n\n💵 <b>Precio Hoy:</b> <b>$19.93 USD</b> (<i>~$82.710 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.06 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($19.93 USD)",
+              "url": "https://www.amazon.com/dp/B0FR6937TP?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FR6937TP"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0FR6937TP?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FR6937TP",
+      "deal_snapshot": {
+        "asin": "B0FR6937TP",
+        "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",
+        "price_usd": 19.93,
+        "reference_price_usd": 39.99,
+        "discount_pct": 50,
+        "price_cop": 82710,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0GH8PVFHS",
     "title": "Ninja UltraCrush - Licuadora profesional, 1000 W, jarra de 72 onzas",
     "timestamp": "2026-12-01T15:23:05.548891+00:00",
