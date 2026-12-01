@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0GDSC8K2H",
+    "title": "Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de",
+    "timestamp": "2026-12-01T17:13:31.405481+00:00",
+    "timestamp_colombia": "2026-12-01T12:13:31.405481-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B0GDSC8K2H",
+      "title": "Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de",
+      "category": "Computadores",
+      "brand": "",
+      "price_usd": 429.99,
+      "list_price_usd": 599.99,
+      "avg_90d_usd": 599.94,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/81reQfGuQjL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 599.94,
+      "discount_pct": 28.3,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 28.3,
+      "price_vs_90d_badge": "📉 28.3% más barato que su promedio de 90 días ($599.94 USD)",
+      "trm_cop": 3495.77,
+      "tax_free_colombia": false,
+      "estimated_import_tax_usd": 81.7,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 511.69,
+      "price_cop": 1503146,
+      "price_cop_formatted": "$1.503.146 COP",
+      "total_landed_cop": 1788751,
+      "total_landed_cop_formatted": "$1.788.751 COP",
+      "savings_usd": 169.95,
+      "savings_cop": 594106,
+      "savings_cop_formatted": "$594.106 COP",
+      "tax_badge_co": "⚠️ Paga IVA Importación (> $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.",
+      "affiliate_url": "https://www.amazon.com/dp/B0GDSC8K2H?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GDSC8K2H",
+      "is_new_price_drop": true,
+      "previous_price_usd": 375.23,
+      "verified_at": "2026-12-01T17:10:21.300022+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de</b>\n\n💵 <b>Precio Hoy:</b> <b>$429.99 USD</b> (<i>~$1.503.146 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$599.94 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $169.95 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/81reQfGuQjL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de</b>\n\n💵 <b>Precio Hoy:</b> <b>$429.99 USD</b> (<i>~$1.503.146 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$599.94 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $169.95 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($429.99 USD)",
+                "url": "https://www.amazon.com/dp/B0GDSC8K2H?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GDSC8K2H"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 407,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796145213,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZdrDwABPT0kGZ76Ucivlxi8z6p9CwsAAvYMaxv4x3hER1e0phEFHq4BAAMCAANzAAM9BA",
+              "file_unique_id": "AQAD9gxrG_jHeER4",
+              "file_size": 2062,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZdrDwABPT0kGZ76Ucivlxi8z6p9CwsAAvYMaxv4x3hER1e0phEFHq4BAAMCAANtAAM9BA",
+              "file_unique_id": "AQAD9gxrG_jHeERy",
+              "file_size": 30382,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZdrDwABPT0kGZ76Ucivlxi8z6p9CwsAAvYMaxv4x3hER1e0phEFHq4BAAMCAAN4AAM9BA",
+              "file_unique_id": "AQAD9gxrG_jHeER9",
+              "file_size": 129497,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAZdrDwABPT0kGZ76Ucivlxi8z6p9CwsAAvYMaxv4x3hER1e0phEFHq4BAAMCAAN5AAM9BA",
+              "file_unique_id": "AQAD9gxrG_jHeER-",
+              "file_size": 197566,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-28% OFF)\n📦 Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de\n\n💵 Precio Hoy: $429.99 USD (~$1.503.146 COP · TRM $3.496)\n📉 Más barato que antes: Antes $599.94 USD → Hoy -28% OFF · Ahorras $169.95 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (> $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 75,
+              "type": "bold"
+            },
+            {
+              "offset": 125,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 137,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 150,
+              "length": 15,
+              "type": "italic"
+            },
+            {
+              "offset": 183,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 211,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 229,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 240,
+              "length": 19,
+              "type": "bold"
+            },
+            {
+              "offset": 264,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 448,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 534,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 699,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 714,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 727,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($429.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0GDSC8K2H?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GDSC8K2H"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0GDSC8K2H",
+        "title": "Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de",
+        "photo_url": "https://m.media-amazon.com/images/I/81reQfGuQjL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de</b>\n\n💵 <b>Precio Hoy:</b> <b>$429.99 USD</b> (<i>~$1.503.146 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$599.94 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $169.95 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($429.99 USD)",
+                "url": "https://www.amazon.com/dp/B0GDSC8K2H?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GDSC8K2H"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0GDSC8K2H?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GDSC8K2H",
+        "deal_snapshot": {
+          "asin": "B0GDSC8K2H",
+          "title": "Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de",
+          "price_usd": 429.99,
+          "reference_price_usd": 599.94,
+          "discount_pct": 28,
+          "price_cop": 1503146,
+          "trm_cop": 3495.77,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": false
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0GDSC8K2H",
+      "title": "Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de",
+      "photo_url": "https://m.media-amazon.com/images/I/81reQfGuQjL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de</b>\n\n💵 <b>Precio Hoy:</b> <b>$429.99 USD</b> (<i>~$1.503.146 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$599.94 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $169.95 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($429.99 USD)",
+              "url": "https://www.amazon.com/dp/B0GDSC8K2H?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GDSC8K2H"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0GDSC8K2H?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GDSC8K2H",
+      "deal_snapshot": {
+        "asin": "B0GDSC8K2H",
+        "title": "Samsung Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Monitor para juegos de",
+        "price_usd": 429.99,
+        "reference_price_usd": 599.94,
+        "discount_pct": 28,
+        "price_cop": 1503146,
+        "trm_cop": 3495.77,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": false
+      }
+    }
+  },
+  {
     "asin": "B0FR6937TP",
     "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",
     "timestamp": "2026-12-01T16:43:34.396064+00:00",
