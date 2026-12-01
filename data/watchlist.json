@@ -1,15 +1,23 @@
 [
   {
+    "asin": "B0C2W1KLSS",
+    "category": "Audio"
+  },
+  {
+    "asin": "B0D7FVQ1ZB",
+    "category": "Audio"
+  },
+  {
+    "asin": "B0GSS4SGZR",
+    "category": "Audio"
+  },
+  {
     "asin": "B0F3BB8D37",
     "category": "Tecnología"
   },
   {
     "asin": "B0GZLCNS4V",
     "category": "Tecnología"
-  },
-  {
-    "asin": "B08QXJ31WR",
-    "category": "Hogar"
   },
   {
     "asin": "B0H4WB5B3G",
@@ -214,10 +222,6 @@
   {
     "asin": "B0DT25FKCH",
     "category": "Tecnología"
-  },
-  {
-    "asin": "B0BJ7TXYDP",
-    "category": "Gaming"
   },
   {
     "asin": "B0HJB2Q62D",
@@ -480,123 +484,119 @@
     "category": "Tecnología"
   },
   {
-    "asin": "B0H31SYSWZ",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0HDTDVF33",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0DXXYS4BJ",
+    "asin": "B0HGHB3V16",
     "category": "Tecnología"
   },
   {
-    "asin": "B0C8PR4W22",
+    "asin": "B0GGPBR4YP",
     "category": "Tecnología"
   },
   {
-    "asin": "B0FV57TPWT",
+    "asin": "B0H4FKBVCJ",
     "category": "Tecnología"
   },
   {
-    "asin": "B0FMBTJLX6",
+    "asin": "B0D637HK8Q",
     "category": "Tecnología"
   },
   {
-    "asin": "B0FT995SPF",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0GMSKV7GK",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0F2TQBG6T",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0GMTNSFR3",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0FXZ5GVBB",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0DT2344N3",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0DRM949PC",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0B9NNWXVP",
+    "asin": "B07CMS5Q6P",
     "category": "Computadores"
   },
   {
-    "asin": "B0BZPKVYW1",
+    "asin": "B0BXGFFSL1",
     "category": "Computadores"
   },
   {
-    "asin": "B0FY929QN1",
+    "asin": "B0C1QWWZR4",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B081415GCS",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0FMBGXC2C",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B09J1TB35S",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0D6GZDYS3",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0HFB3PSDL",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0CRGJC5ZD",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B015NBTAOW",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0H5X2GC1Y",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B07NSSPV9S",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0FKCXCHRP",
     "category": "Gaming"
   },
   {
-    "asin": "B0H7FF64NK",
+    "asin": "B0C91MLPNG",
     "category": "Gaming"
   },
   {
-    "asin": "B0DKW9TJ23",
+    "asin": "B0GZ5MDG2P",
     "category": "Gaming"
   },
   {
-    "asin": "B0DKW2H52M",
+    "asin": "B0D6JKTRHP",
     "category": "Gaming"
   },
   {
-    "asin": "B0DKWQ5WSZ",
+    "asin": "B07L4BM851",
     "category": "Gaming"
   },
   {
-    "asin": "B0D7NQN715",
+    "asin": "B0CSZ7WBYW",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B003OAJGJO",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B08PP48979",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0F5X4FM3Q",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B00FLYWNYQ",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0C33CHG99",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B08QXJ31WR",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0BJ7TXYDP",
     "category": "Gaming"
-  },
-  {
-    "asin": "B0CP4XY9QC",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B00PY05VMS",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B00CH9QWOU",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B01N5UPTZS",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B089TP3K77",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0B358VDZJ",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B005Q8X6IO",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0DVD67F76",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0FGQ6MKKH",
-    "category": "Hogar"
   }
 ]
