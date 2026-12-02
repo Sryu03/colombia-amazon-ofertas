@@ -1,5 +1,631 @@
 [
   {
+    "asin": "B09N94MZG9",
+    "title": "UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies",
+    "timestamp": "2026-12-02T08:03:07.794011+00:00",
+    "timestamp_colombia": "2026-12-02T03:03:07.794011-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B09N94MZG9",
+      "title": "UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies",
+      "category": "Computadores",
+      "brand": "",
+      "price_usd": 8.99,
+      "list_price_usd": 12.99,
+      "avg_90d_usd": 12.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.84,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71VjEnw2RIL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 12.99,
+      "discount_pct": 30.8,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 30.8,
+      "price_vs_90d_badge": "📉 30.8% más barato que su promedio de 90 días ($12.99 USD)",
+      "trm_cop": 3490.6,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41713,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.713 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 20.94,
+      "price_cop": 31380,
+      "price_cop_formatted": "$31.380 COP",
+      "total_landed_cop": 73093,
+      "total_landed_cop_formatted": "$73.093 COP",
+      "savings_usd": 4.0,
+      "savings_cop": 13962,
+      "savings_cop_formatted": "$13.962 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $26.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B09N94MZG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09N94MZG9",
+      "is_new_price_drop": true,
+      "previous_price_usd": 8.99,
+      "verified_at": "2026-12-02T08:00:25.670640+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-31% OFF)</b>\n📦 <b>UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies</b>\n\n💵 <b>Precio Hoy:</b> <b>$8.99 USD</b> (<i>~$31.380 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$12.99 USD</s> → Hoy <b>-31% OFF</b> · <b>Ahorras $4.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $26.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71VjEnw2RIL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-31% OFF)</b>\n📦 <b>UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies</b>\n\n💵 <b>Precio Hoy:</b> <b>$8.99 USD</b> (<i>~$31.380 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$12.99 USD</s> → Hoy <b>-31% OFF</b> · <b>Ahorras $4.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $26.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($8.99 USD)",
+                "url": "https://www.amazon.com/dp/B09N94MZG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09N94MZG9"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 419,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796198592,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaNrD9DAbVqnc88oHYfGmXlzXHkQ_wACmgxrG-4bgESMzAZzTCZk1QEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADmgxrG-4bgER4",
+              "file_size": 1912,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaNrD9DAbVqnc88oHYfGmXlzXHkQ_wACmgxrG-4bgESMzAZzTCZk1QEAAwIAA20AAz0E",
+              "file_unique_id": "AQADmgxrG-4bgERy",
+              "file_size": 25722,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaNrD9DAbVqnc88oHYfGmXlzXHkQ_wACmgxrG-4bgESMzAZzTCZk1QEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADmgxrG-4bgER9",
+              "file_size": 100580,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaNrD9DAbVqnc88oHYfGmXlzXHkQ_wACmgxrG-4bgESMzAZzTCZk1QEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADmgxrG-4bgER-",
+              "file_size": 149400,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-31% OFF)\n📦 UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies\n\n💵 Precio Hoy: $8.99 USD (~$31.380 COP · TRM $3.491)\n📉 Más barato que antes: Antes $12.99 USD → Hoy -31% OFF · Ahorras $4.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $26.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 75,
+              "type": "bold"
+            },
+            {
+              "offset": 125,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 137,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 148,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 178,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 206,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 223,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 234,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 256,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 456,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 542,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 690,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 705,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 718,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($8.99 USD)",
+                  "url": "https://www.amazon.com/dp/B09N94MZG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09N94MZG9"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B09N94MZG9",
+        "title": "UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies",
+        "photo_url": "https://m.media-amazon.com/images/I/71VjEnw2RIL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-31% OFF)</b>\n📦 <b>UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies</b>\n\n💵 <b>Precio Hoy:</b> <b>$8.99 USD</b> (<i>~$31.380 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$12.99 USD</s> → Hoy <b>-31% OFF</b> · <b>Ahorras $4.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $26.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($8.99 USD)",
+                "url": "https://www.amazon.com/dp/B09N94MZG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09N94MZG9"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B09N94MZG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09N94MZG9",
+        "deal_snapshot": {
+          "asin": "B09N94MZG9",
+          "title": "UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies",
+          "price_usd": 8.99,
+          "reference_price_usd": 12.99,
+          "discount_pct": 31,
+          "price_cop": 31380,
+          "trm_cop": 3490.6,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B09N94MZG9",
+      "title": "UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies",
+      "photo_url": "https://m.media-amazon.com/images/I/71VjEnw2RIL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-31% OFF)</b>\n📦 <b>UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies</b>\n\n💵 <b>Precio Hoy:</b> <b>$8.99 USD</b> (<i>~$31.380 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$12.99 USD</s> → Hoy <b>-31% OFF</b> · <b>Ahorras $4.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $26.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($8.99 USD)",
+              "url": "https://www.amazon.com/dp/B09N94MZG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09N94MZG9"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B09N94MZG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09N94MZG9",
+      "deal_snapshot": {
+        "asin": "B09N94MZG9",
+        "title": "UGREEN - Cable USB C a USB C de 100 W, carga rápida, paquete de 2, 3.3 pies",
+        "price_usd": 8.99,
+        "reference_price_usd": 12.99,
+        "discount_pct": 31,
+        "price_cop": 31380,
+        "trm_cop": 3490.6,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0B15Q3HCQ",
+    "title": "Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL",
+    "timestamp": "2026-12-02T08:03:05.641709+00:00",
+    "timestamp_colombia": "2026-12-02T03:03:05.641709-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0B15Q3HCQ",
+      "title": "Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 149.99,
+      "list_price_usd": 249.99,
+      "avg_90d_usd": 249.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61FrvAw250L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 249.99,
+      "discount_pct": 40.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 40.0,
+      "price_vs_90d_badge": "📉 40.0% más barato que su promedio de 90 días ($249.99 USD)",
+      "trm_cop": 3490.6,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 149.99,
+      "price_cop": 523555,
+      "price_cop_formatted": "$523.555 COP",
+      "total_landed_cop": 523555,
+      "total_landed_cop_formatted": "$523.555 COP",
+      "savings_usd": 100.0,
+      "savings_cop": 349060,
+      "savings_cop_formatted": "$349.060 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0B15Q3HCQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0B15Q3HCQ",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-02T08:00:25.670640+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$523.555 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$249.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61FrvAw250L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$523.555 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$249.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                "url": "https://www.amazon.com/dp/B0B15Q3HCQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0B15Q3HCQ"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 418,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796198587,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaJrD9C7TtoPIWPO6azhgxnucNOUBgACmQxrG-4bgESuiwABOPwwPV0BAAMCAANzAAM9BA",
+              "file_unique_id": "AQADmQxrG-4bgER4",
+              "file_size": 1868,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaJrD9C7TtoPIWPO6azhgxnucNOUBgACmQxrG-4bgESuiwABOPwwPV0BAAMCAANtAAM9BA",
+              "file_unique_id": "AQADmQxrG-4bgERy",
+              "file_size": 24929,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaJrD9C7TtoPIWPO6azhgxnucNOUBgACmQxrG-4bgESuiwABOPwwPV0BAAMCAAN4AAM9BA",
+              "file_unique_id": "AQADmQxrG-4bgER9",
+              "file_size": 98315,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaJrD9C7TtoPIWPO6azhgxnucNOUBgACmQxrG-4bgESuiwABOPwwPV0BAAMCAAN5AAM9BA",
+              "file_unique_id": "AQADmQxrG-4bgER-",
+              "file_size": 146829,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)\n📦 Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL\n\n💵 Precio Hoy: $149.99 USD (~$523.555 COP · TRM $3.491)\n📉 Más barato que antes: Antes $249.99 USD → Hoy -40% OFF · Ahorras $100.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 69,
+              "type": "bold"
+            },
+            {
+              "offset": 125,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 137,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 150,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 181,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 209,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 227,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 238,
+              "length": 19,
+              "type": "bold"
+            },
+            {
+              "offset": 262,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 444,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 530,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 724,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 739,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 752,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0B15Q3HCQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0B15Q3HCQ"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0B15Q3HCQ",
+        "title": "Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL",
+        "photo_url": "https://m.media-amazon.com/images/I/61FrvAw250L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$523.555 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$249.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                "url": "https://www.amazon.com/dp/B0B15Q3HCQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0B15Q3HCQ"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0B15Q3HCQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0B15Q3HCQ",
+        "deal_snapshot": {
+          "asin": "B0B15Q3HCQ",
+          "title": "Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL",
+          "price_usd": 149.99,
+          "reference_price_usd": 249.99,
+          "discount_pct": 40,
+          "price_cop": 523555,
+          "trm_cop": 3490.6,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0B15Q3HCQ",
+      "title": "Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL",
+      "photo_url": "https://m.media-amazon.com/images/I/61FrvAw250L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$523.555 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$249.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+              "url": "https://www.amazon.com/dp/B0B15Q3HCQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0B15Q3HCQ"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0B15Q3HCQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0B15Q3HCQ",
+      "deal_snapshot": {
+        "asin": "B0B15Q3HCQ",
+        "title": "Ninja Foodi - Freidora de aire, 10 cuartos de galón DualZone Smart XL",
+        "price_usd": 149.99,
+        "reference_price_usd": 249.99,
+        "discount_pct": 40,
+        "price_cop": 523555,
+        "trm_cop": 3490.6,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B093DXS54M",
     "title": "Moccamaster 53948 KBGV Select - Cafetera de 10 tazas, negro mate, 40 onzas, 1.25 l",
     "timestamp": "2026-12-02T07:33:14.139519+00:00",
