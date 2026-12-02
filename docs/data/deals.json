@@ -26,11 +26,11 @@
       ]
     },
     "zero_token_mode": true,
-    "monitored_products_count": 26,
+    "monitored_products_count": 2,
     "active_deals_count": 21,
     "new_price_drops_count": 0,
     "telegram_delivery_status": {
-      "checked_at": "2026-12-02T14:03:26.582133+00:00",
+      "checked_at": "2026-12-02T14:10:49.919632+00:00",
       "token_configured": true,
       "chat_id": "@pillepues",
       "source": "none",
@@ -45,54 +45,40 @@
       "require_live_detail": true,
       "require_colombia_confirmation": true,
       "allow_locker_deals": false,
-      "audited_count": 26,
-      "approved_count": 21,
-      "rejected_count": 5,
+      "audited_count": 2,
+      "approved_count": 0,
+      "rejected_count": 2,
       "rejected_reasons": {
-        "colombia_shipping_unconfirmed:US_OR_UNKNOWN": 1,
-        "incoherent_price_or_discount": 4
+        "colombia_shipping_unconfirmed:US_OR_UNKNOWN": 2
       },
       "rejected_samples": [
         {
-          "asin": "B0F2TQBG6T",
+          "asin": "B0C8PR4W22",
           "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
         },
         {
-          "asin": "B0BXGFFSL1",
-          "reason": "incoherent_price_or_discount"
-        },
-        {
-          "asin": "B0CRGJC5ZD",
-          "reason": "incoherent_price_or_discount"
-        },
-        {
-          "asin": "B0D6GZDYS3",
-          "reason": "incoherent_price_or_discount"
-        },
-        {
-          "asin": "B0CP4XY9QC",
-          "reason": "incoherent_price_or_discount"
+          "asin": "B0F2TQBG6T",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
         }
       ]
     },
     "scraper_telemetry": {
       "mode": "live",
-      "target_asins_count": 202,
+      "target_asins_count": 196,
       "max_live_asins": 60,
       "pre_verified_count": 0,
-      "attempted_count": 60,
-      "parsed_ok_count": 54,
-      "live_verified_count": 26,
-      "fetch_failures_count": 6,
+      "attempted_count": 17,
+      "parsed_ok_count": 2,
+      "live_verified_count": 2,
+      "fetch_failures_count": 15,
       "outcome_counts": {
-        "curl_safari17_0:captcha": 5,
-        "curl_chrome124:captcha": 1
+        "curl_safari17_0:captcha": 15
       },
-      "colombia_co_count": 26,
-      "blocked_co_count": 27,
-      "us_or_unknown_count": 1,
-      "missing_buybox_count": 27,
-      "aborted_early_reason": null,
+      "colombia_co_count": 0,
+      "blocked_co_count": 0,
+      "us_or_unknown_count": 2,
+      "missing_buybox_count": 0,
+      "aborted_early_reason": "consecutive_failures_10",
       "attempted_asins": [
         "B0DXXYS4BJ",
         "B0HGHB3V16",
@@ -110,50 +96,7 @@
         "B0D6WD2QSQ",
         "B0H4FKBVCJ",
         "B0FW45F3ZJ",
-        "B0D6354JRF",
-        "B0FGC43YCL",
-        "B0FX7T4H7D",
-        "B07CMS5Q6P",
-        "B0BXGFFSL1",
-        "B081415GCS",
-        "B0C1QWWZR4",
-        "B0FMBGXC2C",
-        "B0HFB3PSDL",
-        "B09J1TB35S",
-        "B0H5X2GC1Y",
-        "B0CRGJC5ZD",
-        "B07NSSPV9S",
-        "B015NBTAOW",
-        "B0GDSC8K2H",
-        "B0BZPKVYW1",
-        "B0CHHSFMRL",
-        "B0C1KPXPM9",
-        "B0D6GZDYS3",
-        "B0HPMZFD1J",
-        "B0F663CWT8",
-        "B0C91MLPNG",
-        "B0H7FF64NK",
-        "B0FY929QN1",
-        "B0DKW9TJ23",
-        "B0DKW2H52M",
-        "B08GHH697V",
-        "B0DYWSQ1BV",
-        "B0GQ6K2Z48",
-        "B0DKWQ5WSZ",
-        "B0D7NQN715",
-        "B07L4BM851",
-        "B0CSZ7WBYW",
-        "B0C33CHG99",
-        "B0F5X4FM3Q",
-        "B0H4X1SBC7",
-        "B0CP4XY9QC",
-        "B0GH8PVFHS",
-        "B00CH9QWOU",
-        "B089TP3K77",
-        "B08QXJ31WR",
-        "B0DVD67F76",
-        "B0FWS575R9",
-        "B0B358VDZJ"
+        "B0D6354JRF"
       ],
       "sample_outcomes": [
         {
@@ -170,13 +113,17 @@
         },
         {
           "asin": "B0C8PR4W22",
-          "client": "curl_safari17_0",
-          "status": 200,
-          "outcome": "captcha"
+          "outcome": "parsed_ok",
+          "price_usd": 149.0,
+          "list_price_usd": 299.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0GHY4PR3N",
-          "client": "curl_chrome124",
+          "client": "curl_safari17_0",
           "status": 200,
           "outcome": "captcha"
         },
@@ -198,53 +145,37 @@
           "price_usd": 39.99,
           "list_price_usd": 79.99,
           "dest": "US_OR_UNKNOWN",
-          "ingress": "Actualizar ubicación Entrega en San Jose 95141 - Actualizar ",
+          "ingress": "",
           "has_buybox": true,
           "live_verified": true
         },
         {
           "asin": "B0FT995SPF",
-          "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "client": "curl_safari17_0",
+          "status": 200,
+          "outcome": "captcha"
         },
         {
           "asin": "B0GMTNSFR3",
-          "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "client": "curl_safari17_0",
+          "status": 200,
+          "outcome": "captcha"
         },
         {
           "asin": "B0DT2344N3",
-          "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "client": "curl_safari17_0",
+          "status": 200,
+          "outcome": "captcha"
         }
       ],
       "glow_bootstrap": {
         "boot_status": 200,
-        "modal_action_found": true,
-        "modal_ajax_csrf_found": true,
-        "modal_status": 200,
-        "post_csrf_found": true,
-        "post_status": 200,
-        "post_body": "{\"isValidAddress\":1,\"isAddressUpdated\":1,\"sembuUpdated\":1,\"isTransitOutOfAis\":0,\"successful\":1,\"address\":{\"countryCode\":\"CO\",\"zipCode\":null,"
+        "boot_captcha": true
       },
-      "discovery_new_asins": 29,
+      "discovery_new_asins": 30,
       "discovery_parsed_leads": 69
-    }
+    },
+    "last_live_check_at": "2026-12-02T14:10:22.813731+00:00"
   },
   "deals": [
     {
