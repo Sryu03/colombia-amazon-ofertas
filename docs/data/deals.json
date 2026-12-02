@@ -26,23 +26,18 @@
       ]
     },
     "zero_token_mode": true,
-    "monitored_products_count": 30,
+    "monitored_products_count": 56,
     "active_deals_count": 28,
-    "new_price_drops_count": 4,
+    "new_price_drops_count": 0,
     "telegram_delivery_status": {
-      "checked_at": "2026-12-02T06:43:21.418730+00:00",
+      "checked_at": "2026-12-02T06:53:29.973665+00:00",
       "token_configured": true,
       "chat_id": "@pillepues",
-      "source": "live_scrape",
-      "attempted": 4,
-      "sent": 4,
+      "source": "none",
+      "attempted": 0,
+      "sent": 0,
       "simulated": 0,
-      "sent_asins": [
-        "B0C9164THC",
-        "B0GXGTQ5RC",
-        "B0C915HKTK",
-        "B0DLP157QH"
-      ],
+      "sent_asins": [],
       "errors": []
     },
     "audit_report": {
@@ -50,138 +45,181 @@
       "require_live_detail": true,
       "require_colombia_confirmation": true,
       "allow_locker_deals": false,
-      "audited_count": 30,
-      "approved_count": 28,
-      "rejected_count": 2,
+      "audited_count": 56,
+      "approved_count": 0,
+      "rejected_count": 56,
       "rejected_reasons": {
-        "incoherent_price_or_discount": 2
+        "colombia_shipping_unconfirmed:US_OR_UNKNOWN": 49,
+        "incoherent_price_or_discount": 7
       },
       "rejected_samples": [
         {
-          "asin": "B0B8SYRGVN",
+          "asin": "B07CMS5Q6P",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FMBTJLX6",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0BXGFFSL1",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FT995SPF",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B081415GCS",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0C1QWWZR4",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FMBGXC2C",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0HFB3PSDL",
           "reason": "incoherent_price_or_discount"
         },
         {
-          "asin": "B0GDSC8K2H",
+          "asin": "B0H5X2GC1Y",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B09J1TB35S",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0CRGJC5ZD",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B07NSSPV9S",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B015NBTAOW",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0BZPKVYW1",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0C1KPXPM9",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0D6GZDYS3",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B07L4BM851",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0GTFH1DNL",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0HGHB3V16",
           "reason": "incoherent_price_or_discount"
+        },
+        {
+          "asin": "B0FKCXCHRP",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
         }
       ]
     },
     "scraper_telemetry": {
       "mode": "live",
-      "target_asins_count": 175,
+      "target_asins_count": 182,
       "max_live_asins": 60,
       "pre_verified_count": 0,
       "attempted_count": 60,
       "parsed_ok_count": 60,
-      "live_verified_count": 30,
+      "live_verified_count": 56,
       "fetch_failures_count": 0,
       "outcome_counts": {},
-      "colombia_co_count": 30,
-      "blocked_co_count": 30,
-      "us_or_unknown_count": 0,
-      "missing_buybox_count": 30,
+      "colombia_co_count": 0,
+      "blocked_co_count": 1,
+      "us_or_unknown_count": 59,
+      "missing_buybox_count": 4,
       "aborted_early_reason": null,
       "attempted_asins": [
-        "B0DKW9TJ23",
-        "B0DKW2H52M",
-        "B0DKWQ5WSZ",
-        "B0DYWSQ1BV",
+        "B07CMS5Q6P",
         "B0FMBTJLX6",
-        "B0GQ6K2Z48",
-        "B08GHH697V",
-        "B0H2K3RD7C",
+        "B0BXGFFSL1",
+        "B0FT995SPF",
+        "B081415GCS",
+        "B0C1QWWZR4",
         "B0FMBGXC2C",
-        "B0GPFHCYK7",
+        "B0HFB3PSDL",
+        "B0H5X2GC1Y",
+        "B09J1TB35S",
+        "B0CRGJC5ZD",
+        "B07NSSPV9S",
         "B015NBTAOW",
-        "B0FY929QN1",
-        "B0BSMSYM9N",
-        "B0H7FF64NK",
-        "B0GH8PVFHS",
+        "B0BZPKVYW1",
+        "B0C1KPXPM9",
+        "B0D6GZDYS3",
+        "B07L4BM851",
+        "B0GTFH1DNL",
+        "B0HGHB3V16",
+        "B0H2K3RD7C",
         "B0FKCXCHRP",
         "B0C91MLPNG",
-        "B0DVD67F76",
+        "B0H7FF64NK",
+        "B0FY929QN1",
+        "B0DKW9TJ23",
+        "B0DKW2H52M",
         "B0BJ7TXYDP",
-        "B0H4X1SBC7",
-        "B0C33CHG99",
-        "B00CH9QWOU",
-        "B0H5X2GC1Y",
-        "B0GXGXKCH3",
-        "B077SK4SWT",
-        "B096VRL32B",
+        "B08GHH697V",
+        "B0DYWSQ1BV",
+        "B0GQ6K2Z48",
+        "B0DKWQ5WSZ",
+        "B0C9164THC",
+        "B0C915HKTK",
         "B0GXGTQ5RC",
         "B0H8FS7DJ3",
-        "B0B358VDZJ",
-        "B0HFB8JYK3",
-        "B0GXH11NM9",
-        "B0GRJZX1D8",
-        "B0B8SYRGVN",
-        "B0DJFBDFZK",
-        "B0GDSC8K2H",
-        "B0DLP157QH",
-        "B0FQFB8FMG",
-        "B0CZPGX972",
-        "B0GXGTKKJM",
-        "B0CQVWT2NH",
+        "B0GPFHCYK7",
+        "B0BSMSYM9N",
         "B0GSH9KSZX",
-        "B0H4W87ZVL",
-        "B075M7KPZT",
-        "B0DPRHC5RM",
-        "B0FNBPPB8W",
-        "B0DKM1KNLG",
-        "B0B89P16MC",
-        "B0DPRFH8DF",
-        "B0G3M89S7D",
-        "B0DPRRGFS4",
-        "B0C8PSMPTH",
-        "B0DKLSDY5L",
-        "B0H9BXMWC4",
-        "B0C8PWSW7T",
-        "B0H9BLMGYF",
-        "B0C915HKTK",
-        "B0DKLPWG59",
-        "B0C9164THC",
-        "B0CZPLV566",
-        "B0HJB2Q62D"
+        "B0GH8PVFHS",
+        "B0DVD67F76",
+        "B0B358VDZJ",
+        "B0H4X1SBC7",
+        "B0C33CHG99",
+        "B0DLP157QH",
+        "B00DS4767K",
+        "B0FRG54M5R",
+        "B0C8ZW6391",
+        "B0DDQLGDY3",
+        "B0FHLPS8ZF",
+        "B0CZPHPJLN",
+        "B093DYLZRV",
+        "B0GXH1G6F3",
+        "B0GXGMJX5L",
+        "B0GRK1N94H",
+        "B08D6TPP5Y",
+        "B0H71RGBQ3",
+        "B091GWJPJ5",
+        "B0GRJVBPH3",
+        "B09N94MZG9",
+        "B0H2JXTRBY"
       ],
       "sample_outcomes": [
         {
-          "asin": "B0DKW9TJ23",
+          "asin": "B07CMS5Q6P",
           "outcome": "parsed_ok",
-          "price_usd": 12.99,
-          "list_price_usd": 29.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": true,
-          "live_verified": true
-        },
-        {
-          "asin": "B0DKW2H52M",
-          "outcome": "parsed_ok",
-          "price_usd": 12.99,
-          "list_price_usd": 29.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": true,
-          "live_verified": true
-        },
-        {
-          "asin": "B0DKWQ5WSZ",
-          "outcome": "parsed_ok",
-          "price_usd": 12.99,
-          "list_price_usd": 29.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": true,
-          "live_verified": true
-        },
-        {
-          "asin": "B0DYWSQ1BV",
-          "outcome": "parsed_ok",
-          "price_usd": 29.0,
-          "list_price_usd": 59.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "price_usd": 26.99,
+          "list_price_usd": 49.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
           "has_buybox": true,
           "live_verified": true
         },
@@ -190,38 +228,48 @@
           "outcome": "parsed_ok",
           "price_usd": 68.99,
           "list_price_usd": 140.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
           "has_buybox": true,
           "live_verified": true
         },
         {
-          "asin": "B0GQ6K2Z48",
+          "asin": "B0BXGFFSL1",
           "outcome": "parsed_ok",
           "price_usd": 24.99,
-          "list_price_usd": 49.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": true,
-          "live_verified": true
-        },
-        {
-          "asin": "B08GHH697V",
-          "outcome": "parsed_ok",
-          "price_usd": 19.99,
           "list_price_usd": 39.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
           "has_buybox": true,
           "live_verified": true
         },
         {
-          "asin": "B0H2K3RD7C",
+          "asin": "B0FT995SPF",
           "outcome": "parsed_ok",
-          "price_usd": 34.97,
-          "list_price_usd": 69.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "price_usd": 92.99,
+          "list_price_usd": 149.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
+          "has_buybox": true,
+          "live_verified": true
+        },
+        {
+          "asin": "B081415GCS",
+          "outcome": "parsed_ok",
+          "price_usd": 79.96,
+          "list_price_usd": 129.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
+          "has_buybox": true,
+          "live_verified": true
+        },
+        {
+          "asin": "B0C1QWWZR4",
+          "outcome": "parsed_ok",
+          "price_usd": 44.95,
+          "list_price_usd": 99.95,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
           "has_buybox": true,
           "live_verified": true
         },
@@ -230,18 +278,38 @@
           "outcome": "parsed_ok",
           "price_usd": 56.05,
           "list_price_usd": 107.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
           "has_buybox": true,
           "live_verified": true
         },
         {
-          "asin": "B0GPFHCYK7",
+          "asin": "B0HFB3PSDL",
           "outcome": "parsed_ok",
-          "price_usd": 99.89,
-          "list_price_usd": 179.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "price_usd": 97.99,
+          "list_price_usd": 119.0,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
+          "has_buybox": true,
+          "live_verified": true
+        },
+        {
+          "asin": "B0H5X2GC1Y",
+          "outcome": "parsed_ok",
+          "price_usd": 399.99,
+          "list_price_usd": 519.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
+          "has_buybox": true,
+          "live_verified": true
+        },
+        {
+          "asin": "B09J1TB35S",
+          "outcome": "parsed_ok",
+          "price_usd": 52.24,
+          "list_price_usd": 79.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "Actualizar ubicación Entrega en Des Moines 50307 - Actualiza",
           "has_buybox": true,
           "live_verified": true
         }
@@ -253,11 +321,14 @@
         "modal_status": 200,
         "post_csrf_found": true,
         "post_status": 200,
-        "post_body": "{\"isValidAddress\":1,\"isAddressUpdated\":1,\"sembuUpdated\":1,\"isTransitOutOfAis\":0,\"successful\":1,\"address\":{\"countryCode\":\"CO\",\"zipCode\":null,"
+        "post_body": "",
+        "ajax_post_status": 200,
+        "ajax_post_body": ""
       },
-      "discovery_new_asins": 2,
-      "discovery_parsed_leads": 0
-    }
+      "discovery_new_asins": 13,
+      "discovery_parsed_leads": 31
+    },
+    "last_live_check_at": "2026-12-02T06:50:20.643758+00:00"
   },
   "deals": [
     {
