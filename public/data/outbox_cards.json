@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0CSZ7WBYW",
+    "title": "Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141",
+    "timestamp": "2026-12-02T20:13:28.844022+00:00",
+    "timestamp_colombia": "2026-12-02T15:13:28.844022-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CSZ7WBYW",
+      "title": "Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 78.99,
+      "list_price_usd": 129.99,
+      "avg_90d_usd": 129.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71jfzcXideL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 129.99,
+      "discount_pct": 39.2,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 39.2,
+      "price_vs_90d_badge": "📉 39.2% más barato que su promedio de 90 días ($129.99 USD)",
+      "trm_cop": 3490.6,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 78.99,
+      "price_cop": 275722,
+      "price_cop_formatted": "$275.722 COP",
+      "total_landed_cop": 275722,
+      "total_landed_cop_formatted": "$275.722 COP",
+      "savings_usd": 51.0,
+      "savings_cop": 178021,
+      "savings_cop_formatted": "$178.021 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0CSZ7WBYW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CSZ7WBYW",
+      "is_new_price_drop": true,
+      "previous_price_usd": 78.99,
+      "verified_at": "2026-12-02T20:10:35.951432+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)</b>\n📦 <b>Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141</b>\n\n💵 <b>Precio Hoy:</b> <b>$78.99 USD</b> (<i>~$275.722 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$129.99 USD</s> → Hoy <b>-39% OFF</b> · <b>Ahorras $51.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71jfzcXideL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)</b>\n📦 <b>Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141</b>\n\n💵 <b>Precio Hoy:</b> <b>$78.99 USD</b> (<i>~$275.722 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$129.99 USD</s> → Hoy <b>-39% OFF</b> · <b>Ahorras $51.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($78.99 USD)",
+                "url": "https://www.amazon.com/dp/B0CSZ7WBYW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CSZ7WBYW"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 425,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796242411,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAalrEHvqE5zjIsH4gfZ5VL3Jq6oeKwACrgxrG-4biESx4gn0UA60pQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADrgxrG-4biER4",
+              "file_size": 1750,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAalrEHvqE5zjIsH4gfZ5VL3Jq6oeKwACrgxrG-4biESx4gn0UA60pQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADrgxrG-4biERy",
+              "file_size": 23250,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAalrEHvqE5zjIsH4gfZ5VL3Jq6oeKwACrgxrG-4biESx4gn0UA60pQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADrgxrG-4biER9",
+              "file_size": 90441,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAalrEHvqE5zjIsH4gfZ5VL3Jq6oeKwACrgxrG-4biESx4gn0UA60pQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADrgxrG-4biER-",
+              "file_size": 133110,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)\n📦 Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141\n\n💵 Precio Hoy: $78.99 USD (~$275.722 COP · TRM $3.491)\n📉 Más barato que antes: Antes $129.99 USD → Hoy -39% OFF · Ahorras $51.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 60,
+              "type": "bold"
+            },
+            {
+              "offset": 116,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 128,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 140,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 171,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 199,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 217,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 228,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 251,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 433,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 519,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 713,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 728,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 741,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($78.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0CSZ7WBYW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CSZ7WBYW"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CSZ7WBYW",
+        "title": "Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141",
+        "photo_url": "https://m.media-amazon.com/images/I/71jfzcXideL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)</b>\n📦 <b>Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141</b>\n\n💵 <b>Precio Hoy:</b> <b>$78.99 USD</b> (<i>~$275.722 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$129.99 USD</s> → Hoy <b>-39% OFF</b> · <b>Ahorras $51.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($78.99 USD)",
+                "url": "https://www.amazon.com/dp/B0CSZ7WBYW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CSZ7WBYW"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CSZ7WBYW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CSZ7WBYW",
+        "deal_snapshot": {
+          "asin": "B0CSZ7WBYW",
+          "title": "Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141",
+          "price_usd": 78.99,
+          "reference_price_usd": 129.99,
+          "discount_pct": 39,
+          "price_cop": 275722,
+          "trm_cop": 3490.6,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CSZ7WBYW",
+      "title": "Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141",
+      "photo_url": "https://m.media-amazon.com/images/I/71jfzcXideL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)</b>\n📦 <b>Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141</b>\n\n💵 <b>Precio Hoy:</b> <b>$78.99 USD</b> (<i>~$275.722 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$129.99 USD</s> → Hoy <b>-39% OFF</b> · <b>Ahorras $51.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($78.99 USD)",
+              "url": "https://www.amazon.com/dp/B0CSZ7WBYW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CSZ7WBYW"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CSZ7WBYW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CSZ7WBYW",
+      "deal_snapshot": {
+        "asin": "B0CSZ7WBYW",
+        "title": "Ninja Air Fryer Pro, 5 cuartos de galón, 4 en 1, gris, AF141",
+        "price_usd": 78.99,
+        "reference_price_usd": 129.99,
+        "discount_pct": 39,
+        "price_cop": 275722,
+        "trm_cop": 3490.6,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0H4NNFZ71",
     "title": "KINGDOM HEARTS Collection [I–III] Amazon Exclusive Edition - Nintendo Switch 2",
     "timestamp": "2026-12-02T19:52:57.507067+00:00",
