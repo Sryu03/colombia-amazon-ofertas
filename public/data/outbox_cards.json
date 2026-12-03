@@ -1,5 +1,631 @@
 [
   {
+    "asin": "B0CC8DS2S5",
+    "title": "Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y",
+    "timestamp": "2026-12-03T08:03:35.406028+00:00",
+    "timestamp_colombia": "2026-12-03T03:03:35.406028-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CC8DS2S5",
+      "title": "Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 18.99,
+      "list_price_usd": 30.99,
+      "avg_90d_usd": 30.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/618IaAUvESL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 30.99,
+      "discount_pct": 38.7,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 38.7,
+      "price_vs_90d_badge": "📉 38.7% más barato que su promedio de 90 días ($30.99 USD)",
+      "trm_cop": 3468.37,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41447,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.447 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 30.94,
+      "price_cop": 65864,
+      "price_cop_formatted": "$65.864 COP",
+      "total_landed_cop": 107311,
+      "total_landed_cop_formatted": "$107.311 COP",
+      "savings_usd": 12.0,
+      "savings_cop": 41620,
+      "savings_cop_formatted": "$41.620 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0CC8DS2S5?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CC8DS2S5",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-03T08:00:23.988505+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)</b>\n📦 <b>Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y</b>\n\n💵 <b>Precio Hoy:</b> <b>$18.99 USD</b> (<i>~$65.864 COP</i> · TRM $3.468)\n📉 <b>Más barato que antes:</b> Antes <s>$30.99 USD</s> → Hoy <b>-39% OFF</b> · <b>Ahorras $12.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/618IaAUvESL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)</b>\n📦 <b>Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y</b>\n\n💵 <b>Precio Hoy:</b> <b>$18.99 USD</b> (<i>~$65.864 COP</i> · TRM $3.468)\n📉 <b>Más barato que antes:</b> Antes <s>$30.99 USD</s> → Hoy <b>-39% OFF</b> · <b>Ahorras $12.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($18.99 USD)",
+                "url": "https://www.amazon.com/dp/B0CC8DS2S5?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CC8DS2S5"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 429,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796285019,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAa1rESJbpik2BWM2fzi1Yw5pNOITNQAC4wxrG-4biETfjtSQt761BwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD4wxrG-4biER4",
+              "file_size": 1821,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAa1rESJbpik2BWM2fzi1Yw5pNOITNQAC4wxrG-4biETfjtSQt761BwEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD4wxrG-4biERy",
+              "file_size": 25477,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAa1rESJbpik2BWM2fzi1Yw5pNOITNQAC4wxrG-4biETfjtSQt761BwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD4wxrG-4biER9",
+              "file_size": 99030,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAa1rESJbpik2BWM2fzi1Yw5pNOITNQAC4wxrG-4biETfjtSQt761BwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD4wxrG-4biER-",
+              "file_size": 145761,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)\n📦 Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y\n\n💵 Precio Hoy: $18.99 USD (~$65.864 COP · TRM $3.468)\n📉 Más barato que antes: Antes $30.99 USD → Hoy -39% OFF · Ahorras $12.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 181,
+              "type": "bold"
+            },
+            {
+              "offset": 237,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 249,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 261,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 291,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 319,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 336,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 347,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 370,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 570,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 656,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 804,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 819,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 832,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($18.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0CC8DS2S5?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CC8DS2S5"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CC8DS2S5",
+        "title": "Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y",
+        "photo_url": "https://m.media-amazon.com/images/I/618IaAUvESL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)</b>\n📦 <b>Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y</b>\n\n💵 <b>Precio Hoy:</b> <b>$18.99 USD</b> (<i>~$65.864 COP</i> · TRM $3.468)\n📉 <b>Más barato que antes:</b> Antes <s>$30.99 USD</s> → Hoy <b>-39% OFF</b> · <b>Ahorras $12.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($18.99 USD)",
+                "url": "https://www.amazon.com/dp/B0CC8DS2S5?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CC8DS2S5"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CC8DS2S5?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CC8DS2S5",
+        "deal_snapshot": {
+          "asin": "B0CC8DS2S5",
+          "title": "Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y",
+          "price_usd": 18.99,
+          "reference_price_usd": 30.99,
+          "discount_pct": 39,
+          "price_cop": 65864,
+          "trm_cop": 3468.37,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CC8DS2S5",
+      "title": "Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y",
+      "photo_url": "https://m.media-amazon.com/images/I/618IaAUvESL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-39% OFF)</b>\n📦 <b>Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y</b>\n\n💵 <b>Precio Hoy:</b> <b>$18.99 USD</b> (<i>~$65.864 COP</i> · TRM $3.468)\n📉 <b>Más barato que antes:</b> Antes <s>$30.99 USD</s> → Hoy <b>-39% OFF</b> · <b>Ahorras $12.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($18.99 USD)",
+              "url": "https://www.amazon.com/dp/B0CC8DS2S5?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CC8DS2S5"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CC8DS2S5?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CC8DS2S5",
+      "deal_snapshot": {
+        "asin": "B0CC8DS2S5",
+        "title": "Calentador de Tazas de Café - Calentamiento Más Rápido y Temperatura Más Alta, Calentador de Tazas de Café para Escritorio con Apagado Automático, 4 Configuraciones de Temperatura y",
+        "price_usd": 18.99,
+        "reference_price_usd": 30.99,
+        "discount_pct": 39,
+        "price_cop": 65864,
+        "trm_cop": 3468.37,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0F6D28F7R",
+    "title": "LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil",
+    "timestamp": "2026-12-03T08:03:33.128610+00:00",
+    "timestamp_colombia": "2026-12-03T03:03:33.128610-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0F6D28F7R",
+      "title": "LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 16.93,
+      "list_price_usd": 29.99,
+      "avg_90d_usd": 29.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.34,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71YvY56nGbL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 29.99,
+      "discount_pct": 43.5,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 43.5,
+      "price_vs_90d_badge": "📉 43.5% más barato que su promedio de 90 días ($29.99 USD)",
+      "trm_cop": 3468.37,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41447,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.447 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 28.88,
+      "price_cop": 58720,
+      "price_cop_formatted": "$58.720 COP",
+      "total_landed_cop": 100167,
+      "total_landed_cop_formatted": "$100.167 COP",
+      "savings_usd": 13.06,
+      "savings_cop": 45297,
+      "savings_cop_formatted": "$45.297 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $18.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0F6D28F7R?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F6D28F7R",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-03T08:00:23.988505+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)</b>\n📦 <b>LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil</b>\n\n💵 <b>Precio Hoy:</b> <b>$16.93 USD</b> (<i>~$58.720 COP</i> · TRM $3.468)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-44% OFF</b> · <b>Ahorras $13.06 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $18.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71YvY56nGbL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)</b>\n📦 <b>LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil</b>\n\n💵 <b>Precio Hoy:</b> <b>$16.93 USD</b> (<i>~$58.720 COP</i> · TRM $3.468)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-44% OFF</b> · <b>Ahorras $13.06 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $18.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($16.93 USD)",
+                "url": "https://www.amazon.com/dp/B0F6D28F7R?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F6D28F7R"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 428,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796285015,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaxrESJX_Y2roXN984D6tMy8y0UUlQAC4gxrG-4biERKPytBqJ68LwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD4gxrG-4biER4",
+              "file_size": 1854,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaxrESJX_Y2roXN984D6tMy8y0UUlQAC4gxrG-4biERKPytBqJ68LwEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD4gxrG-4biERy",
+              "file_size": 25737,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaxrESJX_Y2roXN984D6tMy8y0UUlQAC4gxrG-4biERKPytBqJ68LwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD4gxrG-4biER9",
+              "file_size": 104723,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAaxrESJX_Y2roXN984D6tMy8y0UUlQAC4gxrG-4biERKPytBqJ68LwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD4gxrG-4biER-",
+              "file_size": 156500,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)\n📦 LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil\n\n💵 Precio Hoy: $16.93 USD (~$58.720 COP · TRM $3.468)\n📉 Más barato que antes: Antes $29.99 USD → Hoy -44% OFF · Ahorras $13.06 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $18.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 189,
+              "type": "bold"
+            },
+            {
+              "offset": 245,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 257,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 269,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 299,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 327,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 344,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 355,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 378,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 578,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 664,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 812,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 827,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 840,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($16.93 USD)",
+                  "url": "https://www.amazon.com/dp/B0F6D28F7R?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F6D28F7R"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0F6D28F7R",
+        "title": "LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil",
+        "photo_url": "https://m.media-amazon.com/images/I/71YvY56nGbL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)</b>\n📦 <b>LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil</b>\n\n💵 <b>Precio Hoy:</b> <b>$16.93 USD</b> (<i>~$58.720 COP</i> · TRM $3.468)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-44% OFF</b> · <b>Ahorras $13.06 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $18.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($16.93 USD)",
+                "url": "https://www.amazon.com/dp/B0F6D28F7R?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F6D28F7R"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0F6D28F7R?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F6D28F7R",
+        "deal_snapshot": {
+          "asin": "B0F6D28F7R",
+          "title": "LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil",
+          "price_usd": 16.93,
+          "reference_price_usd": 29.99,
+          "discount_pct": 44,
+          "price_cop": 58720,
+          "trm_cop": 3468.37,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0F6D28F7R",
+      "title": "LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil",
+      "photo_url": "https://m.media-amazon.com/images/I/71YvY56nGbL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)</b>\n📦 <b>LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil</b>\n\n💵 <b>Precio Hoy:</b> <b>$16.93 USD</b> (<i>~$58.720 COP</i> · TRM $3.468)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-44% OFF</b> · <b>Ahorras $13.06 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $18.07 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($16.93 USD)",
+              "url": "https://www.amazon.com/dp/B0F6D28F7R?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F6D28F7R"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0F6D28F7R?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F6D28F7R",
+      "deal_snapshot": {
+        "asin": "B0F6D28F7R",
+        "title": "LISEN Soporte de teléfono con succión, para soporte de automóvil MagSafe [imán fuerte de 3800 gf y succión de 90 + libras), soportes magnéticos de vacío ajustables de 360° para tu automóvil",
+        "price_usd": 16.93,
+        "reference_price_usd": 29.99,
+        "discount_pct": 44,
+        "price_cop": 58720,
+        "trm_cop": 3468.37,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B07CMS5Q6P",
     "title": "Logitech G Ratón inalámbrico para juegos 305 LIGHTSPEED, sensor Hero 12K",
     "timestamp": "2026-12-03T07:13:09.762437+00:00",
