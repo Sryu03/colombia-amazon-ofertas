@@ -1,5 +1,944 @@
 [
   {
+    "asin": "B0D46SH7QG",
+    "title": "Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego de regalo de espátula ampliada con cubierta para untar, hamburguesa para hacer hamburguesas para barbacoa al aire libre Teppanyaki",
+    "timestamp": "2026-12-04T08:03:37.781077+00:00",
+    "timestamp_colombia": "2026-12-04T03:03:37.781077-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0D46SH7QG",
+      "title": "Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego de regalo de espátula ampliada con cubierta para untar, hamburguesa para hacer hamburguesas para barbacoa al aire libre Teppanyaki",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 27.99,
+      "list_price_usd": 38.46,
+      "avg_90d_usd": 38.46,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/81E9Ui5MvtL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 38.46,
+      "discount_pct": 27.2,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 27.2,
+      "price_vs_90d_badge": "📉 27.2% más barato que su promedio de 90 días ($38.46 USD)",
+      "trm_cop": 3517.43,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42033,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.033 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 39.94,
+      "price_cop": 98453,
+      "price_cop_formatted": "$98.453 COP",
+      "total_landed_cop": 140486,
+      "total_landed_cop_formatted": "$140.486 COP",
+      "savings_usd": 10.47,
+      "savings_cop": 36827,
+      "savings_cop_formatted": "$36.827 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $7.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0D46SH7QG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D46SH7QG",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-04T08:00:30.470610+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-27% OFF)</b>\n📦 <b>Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego d...</b>\n\n💵 <b>Precio Hoy:</b> <b>$27.99 USD</b> (<i>~$98.453 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$38.46 USD</s> → Hoy <b>-27% OFF</b> · <b>Ahorras $10.47 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $7.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/81E9Ui5MvtL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-27% OFF)</b>\n📦 <b>Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego d...</b>\n\n💵 <b>Precio Hoy:</b> <b>$27.99 USD</b> (<i>~$98.453 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$38.46 USD</s> → Hoy <b>-27% OFF</b> · <b>Ahorras $10.47 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $7.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($27.99 USD)",
+                "url": "https://www.amazon.com/dp/B0D46SH7QG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D46SH7QG"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 433,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796371422,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbFrEnPeeYdM6aZ51f-7CBNajs_svQACFBBrG1j0mEQQX5UTGJAXGQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADFBBrG1j0mER4",
+              "file_size": 2063,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbFrEnPeeYdM6aZ51f-7CBNajs_svQACFBBrG1j0mEQQX5UTGJAXGQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADFBBrG1j0mERy",
+              "file_size": 29776,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbFrEnPeeYdM6aZ51f-7CBNajs_svQACFBBrG1j0mEQQX5UTGJAXGQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADFBBrG1j0mER9",
+              "file_size": 116452,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbFrEnPeeYdM6aZ51f-7CBNajs_svQACFBBrG1j0mEQQX5UTGJAXGQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADFBBrG1j0mER-",
+              "file_size": 173659,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-27% OFF)\n📦 Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego d...\n\n💵 Precio Hoy: $27.99 USD (~$98.453 COP · TRM $3.517)\n📉 Más barato que antes: Antes $38.46 USD → Hoy -27% OFF · Ahorras $10.47 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $7.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 113,
+              "type": "bold"
+            },
+            {
+              "offset": 163,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 175,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 187,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 217,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 245,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 262,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 273,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 296,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 496,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 518,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 665,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 680,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 693,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($27.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0D46SH7QG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D46SH7QG"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0D46SH7QG",
+        "title": "Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego de regalo de espátula ampliada con cubierta para untar, hamburguesa para hacer hamburguesas para barbacoa al aire libre Teppanyaki",
+        "photo_url": "https://m.media-amazon.com/images/I/81E9Ui5MvtL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-27% OFF)</b>\n📦 <b>Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego d...</b>\n\n💵 <b>Precio Hoy:</b> <b>$27.99 USD</b> (<i>~$98.453 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$38.46 USD</s> → Hoy <b>-27% OFF</b> · <b>Ahorras $10.47 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $7.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($27.99 USD)",
+                "url": "https://www.amazon.com/dp/B0D46SH7QG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D46SH7QG"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0D46SH7QG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D46SH7QG",
+        "deal_snapshot": {
+          "asin": "B0D46SH7QG",
+          "title": "Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego de regalo de espátula ampliada con cubierta para untar, hamburguesa para hacer hamburguesas para barbacoa al aire libre Teppanyaki",
+          "price_usd": 27.99,
+          "reference_price_usd": 38.46,
+          "discount_pct": 27,
+          "price_cop": 98453,
+          "trm_cop": 3517.43,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0D46SH7QG",
+      "title": "Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego de regalo de espátula ampliada con cubierta para untar, hamburguesa para hacer hamburguesas para barbacoa al aire libre Teppanyaki",
+      "photo_url": "https://m.media-amazon.com/images/I/81E9Ui5MvtL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-27% OFF)</b>\n📦 <b>Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego d...</b>\n\n💵 <b>Precio Hoy:</b> <b>$27.99 USD</b> (<i>~$98.453 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$38.46 USD</s> → Hoy <b>-27% OFF</b> · <b>Ahorras $10.47 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $7.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($27.99 USD)",
+              "url": "https://www.amazon.com/dp/B0D46SH7QG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D46SH7QG"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0D46SH7QG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D46SH7QG",
+      "deal_snapshot": {
+        "asin": "B0D46SH7QG",
+        "title": "Kit de 27 accesorios de plancha para Blackstone, herramientas profesionales de parrilla plana Hibachi, juego de regalo de espátula ampliada con cubierta para untar, hamburguesa para hacer hamburguesas para barbacoa al aire libre Teppanyaki",
+        "price_usd": 27.99,
+        "reference_price_usd": 38.46,
+        "discount_pct": 27,
+        "price_cop": 98453,
+        "trm_cop": 3517.43,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0CQPHLQYH",
+    "title": "LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150",
+    "timestamp": "2026-12-04T08:03:32.698773+00:00",
+    "timestamp_colombia": "2026-12-04T03:03:32.698773-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CQPHLQYH",
+      "title": "LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 15.98,
+      "list_price_usd": 24.96,
+      "avg_90d_usd": 24.96,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/715glgVrenL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 24.96,
+      "discount_pct": 36.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 36.0,
+      "price_vs_90d_badge": "📉 36.0% más barato que su promedio de 90 días ($24.96 USD)",
+      "trm_cop": 3517.43,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42033,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.033 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 27.93,
+      "price_cop": 56209,
+      "price_cop_formatted": "$56.209 COP",
+      "total_landed_cop": 98242,
+      "total_landed_cop_formatted": "$98.242 COP",
+      "savings_usd": 8.98,
+      "savings_cop": 31587,
+      "savings_cop_formatted": "$31.587 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0CQPHLQYH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CQPHLQYH",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-04T08:00:30.470610+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)</b>\n📦 <b>LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150</b>\n\n💵 <b>Precio Hoy:</b> <b>$15.98 USD</b> (<i>~$56.209 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$24.96 USD</s> → Hoy <b>-36% OFF</b> · <b>Ahorras $8.98 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/715glgVrenL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)</b>\n📦 <b>LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150</b>\n\n💵 <b>Precio Hoy:</b> <b>$15.98 USD</b> (<i>~$56.209 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$24.96 USD</s> → Hoy <b>-36% OFF</b> · <b>Ahorras $8.98 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($15.98 USD)",
+                "url": "https://www.amazon.com/dp/B0CQPHLQYH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CQPHLQYH"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 432,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796371417,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbBrEnPZFNYSpa5cmcuJhazw1eqThgACExBrG1j0mEQDJlSFxPaFGwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADExBrG1j0mER4",
+              "file_size": 2067,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbBrEnPZFNYSpa5cmcuJhazw1eqThgACExBrG1j0mEQDJlSFxPaFGwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADExBrG1j0mERy",
+              "file_size": 29038,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbBrEnPZFNYSpa5cmcuJhazw1eqThgACExBrG1j0mEQDJlSFxPaFGwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADExBrG1j0mER9",
+              "file_size": 113463,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbBrEnPZFNYSpa5cmcuJhazw1eqThgACExBrG1j0mEQDJlSFxPaFGwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADExBrG1j0mER-",
+              "file_size": 171123,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)\n📦 LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150\n\n💵 Precio Hoy: $15.98 USD (~$56.209 COP · TRM $3.517)\n📉 Más barato que antes: Antes $24.96 USD → Hoy -36% OFF · Ahorras $8.98 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 199,
+              "type": "bold"
+            },
+            {
+              "offset": 255,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 267,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 279,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 309,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 337,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 354,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 365,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 387,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 587,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 673,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 821,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 836,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 849,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($15.98 USD)",
+                  "url": "https://www.amazon.com/dp/B0CQPHLQYH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CQPHLQYH"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CQPHLQYH",
+        "title": "LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150",
+        "photo_url": "https://m.media-amazon.com/images/I/715glgVrenL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)</b>\n📦 <b>LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150</b>\n\n💵 <b>Precio Hoy:</b> <b>$15.98 USD</b> (<i>~$56.209 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$24.96 USD</s> → Hoy <b>-36% OFF</b> · <b>Ahorras $8.98 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($15.98 USD)",
+                "url": "https://www.amazon.com/dp/B0CQPHLQYH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CQPHLQYH"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CQPHLQYH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CQPHLQYH",
+        "deal_snapshot": {
+          "asin": "B0CQPHLQYH",
+          "title": "LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150",
+          "price_usd": 15.98,
+          "reference_price_usd": 24.96,
+          "discount_pct": 36,
+          "price_cop": 56209,
+          "trm_cop": 3517.43,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CQPHLQYH",
+      "title": "LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150",
+      "photo_url": "https://m.media-amazon.com/images/I/715glgVrenL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)</b>\n📦 <b>LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150</b>\n\n💵 <b>Precio Hoy:</b> <b>$15.98 USD</b> (<i>~$56.209 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$24.96 USD</s> → Hoy <b>-36% OFF</b> · <b>Ahorras $8.98 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($15.98 USD)",
+              "url": "https://www.amazon.com/dp/B0CQPHLQYH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CQPHLQYH"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CQPHLQYH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CQPHLQYH",
+      "deal_snapshot": {
+        "asin": "B0CQPHLQYH",
+        "title": "LISEN Cargador de coche MagSafe de 15 W, cargador de coche inalámbrico magnético para iPhone 17 Pro Max, soporte magnético para teléfono para iPhone 17-12, Samsung, Pixel 9, accesorios Jeep Ford F150",
+        "price_usd": 15.98,
+        "reference_price_usd": 24.96,
+        "discount_pct": 36,
+        "price_cop": 56209,
+        "trm_cop": 3517.43,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B07Z82895W",
+    "title": "LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios",
+    "timestamp": "2026-12-04T08:03:29.704768+00:00",
+    "timestamp_colombia": "2026-12-04T03:03:29.704768-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B07Z82895W",
+      "title": "LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 9.98,
+      "list_price_usd": 17.99,
+      "avg_90d_usd": 17.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61pIqTCmMGL._AC_SL1289_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 17.99,
+      "discount_pct": 44.5,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 44.5,
+      "price_vs_90d_badge": "📉 44.5% más barato que su promedio de 90 días ($17.99 USD)",
+      "trm_cop": 3517.43,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42033,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.033 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 21.93,
+      "price_cop": 35104,
+      "price_cop_formatted": "$35.104 COP",
+      "total_landed_cop": 77137,
+      "total_landed_cop_formatted": "$77.137 COP",
+      "savings_usd": 8.01,
+      "savings_cop": 28175,
+      "savings_cop_formatted": "$28.175 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B07Z82895W?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07Z82895W",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-04T08:00:30.470610+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)</b>\n📦 <b>LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.98 USD</b> (<i>~$35.104 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$17.99 USD</s> → Hoy <b>-44% OFF</b> · <b>Ahorras $8.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61pIqTCmMGL._AC_SL1289_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)</b>\n📦 <b>LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.98 USD</b> (<i>~$35.104 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$17.99 USD</s> → Hoy <b>-44% OFF</b> · <b>Ahorras $8.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.98 USD)",
+                "url": "https://www.amazon.com/dp/B07Z82895W?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07Z82895W"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 431,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796371412,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAa9rEnPUk49J7NEhuUCcOYEtRCmFGQACCRBrG1j0mETZRqps49tKwgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADCRBrG1j0mER4",
+              "file_size": 1794,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAa9rEnPUk49J7NEhuUCcOYEtRCmFGQACCRBrG1j0mETZRqps49tKwgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADCRBrG1j0mERy",
+              "file_size": 23291,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAa9rEnPUk49J7NEhuUCcOYEtRCmFGQACCRBrG1j0mETZRqps49tKwgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADCRBrG1j0mER9",
+              "file_size": 92617,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAa9rEnPUk49J7NEhuUCcOYEtRCmFGQACCRBrG1j0mETZRqps49tKwgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADCRBrG1j0mER-",
+              "file_size": 135382,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)\n📦 LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios\n\n💵 Precio Hoy: $9.98 USD (~$35.104 COP · TRM $3.517)\n📉 Más barato que antes: Antes $17.99 USD → Hoy -44% OFF · Ahorras $8.01 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 74,
+              "type": "bold"
+            },
+            {
+              "offset": 130,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 142,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 153,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 183,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 211,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 228,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 239,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 261,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 461,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 547,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 695,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 710,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 723,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($9.98 USD)",
+                  "url": "https://www.amazon.com/dp/B07Z82895W?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07Z82895W"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B07Z82895W",
+        "title": "LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios",
+        "photo_url": "https://m.media-amazon.com/images/I/61pIqTCmMGL._AC_SL1289_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)</b>\n📦 <b>LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.98 USD</b> (<i>~$35.104 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$17.99 USD</s> → Hoy <b>-44% OFF</b> · <b>Ahorras $8.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.98 USD)",
+                "url": "https://www.amazon.com/dp/B07Z82895W?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07Z82895W"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B07Z82895W?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07Z82895W",
+        "deal_snapshot": {
+          "asin": "B07Z82895W",
+          "title": "LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios",
+          "price_usd": 9.98,
+          "reference_price_usd": 17.99,
+          "discount_pct": 44,
+          "price_cop": 35104,
+          "trm_cop": 3517.43,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B07Z82895W",
+      "title": "LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios",
+      "photo_url": "https://m.media-amazon.com/images/I/61pIqTCmMGL._AC_SL1289_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-44% OFF)</b>\n📦 <b>LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.98 USD</b> (<i>~$35.104 COP</i> · TRM $3.517)\n📉 <b>Más barato que antes:</b> Antes <s>$17.99 USD</s> → Hoy <b>-44% OFF</b> · <b>Ahorras $8.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($9.98 USD)",
+              "url": "https://www.amazon.com/dp/B07Z82895W?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07Z82895W"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B07Z82895W?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07Z82895W",
+      "deal_snapshot": {
+        "asin": "B07Z82895W",
+        "title": "LISEN Soporte para teléfono celular para escritorio, iPhone Duo Accesorios",
+        "price_usd": 9.98,
+        "reference_price_usd": 17.99,
+        "discount_pct": 44,
+        "price_cop": 35104,
+        "trm_cop": 3517.43,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0DN1S1YLV",
     "title": "Soporte plegable compacto para teléfono de automóvil Magsafe [78 + libras de succión más fuerte y 3900 gf magnético más fuerte] Soporte de teléfono ajustable de 360°",
     "timestamp": "2026-12-03T14:43:25.995823+00:00",
