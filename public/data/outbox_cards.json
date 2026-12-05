@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B08JNDW4DV",
+    "title": "Cuisinart - Bandeja de descongelación para barbacoa, bandeja de",
+    "timestamp": "2026-12-05T08:33:25.205214+00:00",
+    "timestamp_colombia": "2026-12-05T03:33:25.205214-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B08JNDW4DV",
+      "title": "Cuisinart - Bandeja de descongelación para barbacoa, bandeja de",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 19.99,
+      "list_price_usd": 29.99,
+      "avg_90d_usd": 29.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/6192D2UQVnL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 29.99,
+      "discount_pct": 33.3,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 33.3,
+      "price_vs_90d_badge": "📉 33.3% más barato que su promedio de 90 días ($29.99 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 31.94,
+      "price_cop": 70427,
+      "price_cop_formatted": "$70.427 COP",
+      "total_landed_cop": 112528,
+      "total_landed_cop_formatted": "$112.528 COP",
+      "savings_usd": 10.0,
+      "savings_cop": 35231,
+      "savings_cop_formatted": "$35.231 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $15.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B08JNDW4DV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08JNDW4DV",
+      "is_new_price_drop": true,
+      "previous_price_usd": 29.99,
+      "verified_at": "2026-12-05T08:30:20.542949+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Cuisinart - Bandeja de descongelación para barbacoa, bandeja de</b>\n\n💵 <b>Precio Hoy:</b> <b>$19.99 USD</b> (<i>~$70.427 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/6192D2UQVnL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Cuisinart - Bandeja de descongelación para barbacoa, bandeja de</b>\n\n💵 <b>Precio Hoy:</b> <b>$19.99 USD</b> (<i>~$70.427 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($19.99 USD)",
+                "url": "https://www.amazon.com/dp/B08JNDW4DV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08JNDW4DV"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 437,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796459607,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbVrE8xX60IPH-udgAABejIfN-wL94oAAkkNaxsGVaFEjrzhAlGoSIgBAAMCAANzAAM9BA",
+              "file_unique_id": "AQADSQ1rGwZVoUR4",
+              "file_size": 1784,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbVrE8xX60IPH-udgAABejIfN-wL94oAAkkNaxsGVaFEjrzhAlGoSIgBAAMCAANtAAM9BA",
+              "file_unique_id": "AQADSQ1rGwZVoURy",
+              "file_size": 22976,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbVrE8xX60IPH-udgAABejIfN-wL94oAAkkNaxsGVaFEjrzhAlGoSIgBAAMCAAN4AAM9BA",
+              "file_unique_id": "AQADSQ1rGwZVoUR9",
+              "file_size": 95210,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbVrE8xX60IPH-udgAABejIfN-wL94oAAkkNaxsGVaFEjrzhAlGoSIgBAAMCAAN5AAM9BA",
+              "file_unique_id": "AQADSQ1rGwZVoUR-",
+              "file_size": 147518,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-33% OFF)\n📦 Cuisinart - Bandeja de descongelación para barbacoa, bandeja de\n\n💵 Precio Hoy: $19.99 USD (~$70.427 COP · TRM $3.523)\n📉 Más barato que antes: Antes $29.99 USD → Hoy -33% OFF · Ahorras $10.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $15.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 63,
+              "type": "bold"
+            },
+            {
+              "offset": 113,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 125,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 137,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 167,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 195,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 212,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 223,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 246,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 446,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 532,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 680,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 695,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 708,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($19.99 USD)",
+                  "url": "https://www.amazon.com/dp/B08JNDW4DV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08JNDW4DV"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B08JNDW4DV",
+        "title": "Cuisinart - Bandeja de descongelación para barbacoa, bandeja de",
+        "photo_url": "https://m.media-amazon.com/images/I/6192D2UQVnL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Cuisinart - Bandeja de descongelación para barbacoa, bandeja de</b>\n\n💵 <b>Precio Hoy:</b> <b>$19.99 USD</b> (<i>~$70.427 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($19.99 USD)",
+                "url": "https://www.amazon.com/dp/B08JNDW4DV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08JNDW4DV"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B08JNDW4DV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08JNDW4DV",
+        "deal_snapshot": {
+          "asin": "B08JNDW4DV",
+          "title": "Cuisinart - Bandeja de descongelación para barbacoa, bandeja de",
+          "price_usd": 19.99,
+          "reference_price_usd": 29.99,
+          "discount_pct": 33,
+          "price_cop": 70427,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B08JNDW4DV",
+      "title": "Cuisinart - Bandeja de descongelación para barbacoa, bandeja de",
+      "photo_url": "https://m.media-amazon.com/images/I/6192D2UQVnL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Cuisinart - Bandeja de descongelación para barbacoa, bandeja de</b>\n\n💵 <b>Precio Hoy:</b> <b>$19.99 USD</b> (<i>~$70.427 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($19.99 USD)",
+              "url": "https://www.amazon.com/dp/B08JNDW4DV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08JNDW4DV"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B08JNDW4DV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08JNDW4DV",
+      "deal_snapshot": {
+        "asin": "B08JNDW4DV",
+        "title": "Cuisinart - Bandeja de descongelación para barbacoa, bandeja de",
+        "price_usd": 19.99,
+        "reference_price_usd": 29.99,
+        "discount_pct": 33,
+        "price_cop": 70427,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B07GR37JY1",
     "title": "SAIJI Soporte para tableta, soporte de monitor portátil ajustable en altura, rotación de 360 grados, base de montaje de base de aleación de aluminio para pantalla de 4.7 a 15.6 pulgadas, iPhone,",
     "timestamp": "2026-12-04T15:43:01.516156+00:00",
