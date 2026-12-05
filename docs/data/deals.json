@@ -26,11 +26,11 @@
       ]
     },
     "zero_token_mode": true,
-    "monitored_products_count": 29,
+    "monitored_products_count": 30,
     "active_deals_count": 16,
     "new_price_drops_count": 0,
     "telegram_delivery_status": {
-      "checked_at": "2026-12-05T05:43:24.788148+00:00",
+      "checked_at": "2026-12-05T05:53:00.202717+00:00",
       "token_configured": true,
       "chat_id": "@pillepues",
       "source": "none",
@@ -45,16 +45,77 @@
       "require_live_detail": true,
       "require_colombia_confirmation": true,
       "allow_locker_deals": false,
-      "audited_count": 29,
-      "approved_count": 16,
-      "rejected_count": 13,
+      "audited_count": 30,
+      "approved_count": 0,
+      "rejected_count": 30,
       "rejected_reasons": {
-        "incoherent_price_or_discount": 5,
-        "colombia_shipping_unconfirmed:US_OR_UNKNOWN": 8
+        "colombia_shipping_unconfirmed:US_OR_UNKNOWN": 22,
+        "incoherent_price_or_discount": 7,
+        "requires_locker_excluded": 1
       },
       "rejected_samples": [
         {
+          "asin": "B0DXXYS4BJ",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0GHY4PR3N",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0DZHR44J9",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FMBTJLX6",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0DRM949PC",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FT995SPF",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0H7Z164PJ",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0F6D28F7R",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0GPFHCYK7",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0F2TQBG6T",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
           "asin": "B0H7VPCBGJ",
+          "reason": "incoherent_price_or_discount"
+        },
+        {
+          "asin": "B0F6TM5LJR",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0H4FKBVCJ",
+          "reason": "incoherent_price_or_discount"
+        },
+        {
+          "asin": "B0D6WD2QSQ",
+          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
+        },
+        {
+          "asin": "B0FGC43YCL",
+          "reason": "requires_locker_excluded"
+        },
+        {
+          "asin": "B0FX7T4H7D",
           "reason": "incoherent_price_or_discount"
         },
         {
@@ -62,47 +123,15 @@
           "reason": "incoherent_price_or_discount"
         },
         {
-          "asin": "B0BXGFFSL1",
+          "asin": "B0F7Y5J8L8",
           "reason": "incoherent_price_or_discount"
         },
         {
-          "asin": "B0D7NQN715",
+          "asin": "B0D635YLCT",
           "reason": "incoherent_price_or_discount"
         },
         {
-          "asin": "B07L4BM851",
-          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
-        },
-        {
-          "asin": "B0CP4XY9QC",
-          "reason": "incoherent_price_or_discount"
-        },
-        {
-          "asin": "B0GH8PVFHS",
-          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
-        },
-        {
-          "asin": "B0FWS575R9",
-          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
-        },
-        {
-          "asin": "B0CNY1YVDD",
-          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
-        },
-        {
-          "asin": "B089TP3K77",
-          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
-        },
-        {
-          "asin": "B00CH9QWOU",
-          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
-        },
-        {
-          "asin": "B0B358VDZJ",
-          "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
-        },
-        {
-          "asin": "B0D46SH7QG",
+          "asin": "B09ZTXVNVD",
           "reason": "colombia_shipping_unconfirmed:US_OR_UNKNOWN"
         }
       ]
@@ -113,14 +142,17 @@
       "max_live_asins": 60,
       "pre_verified_count": 0,
       "attempted_count": 60,
-      "parsed_ok_count": 60,
-      "live_verified_count": 29,
-      "fetch_failures_count": 0,
-      "outcome_counts": {},
-      "colombia_co_count": 21,
-      "blocked_co_count": 30,
-      "us_or_unknown_count": 9,
-      "missing_buybox_count": 30,
+      "parsed_ok_count": 30,
+      "live_verified_count": 30,
+      "fetch_failures_count": 30,
+      "outcome_counts": {
+        "curl_safari17_0:captcha": 29,
+        "curl_chrome124:captcha": 1
+      },
+      "colombia_co_count": 0,
+      "blocked_co_count": 1,
+      "us_or_unknown_count": 29,
+      "missing_buybox_count": 0,
       "aborted_early_reason": null,
       "attempted_asins": [
         "B0DXXYS4BJ",
@@ -188,80 +220,80 @@
         {
           "asin": "B0DXXYS4BJ",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 19.0,
+          "list_price_usd": 39.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0GHY4PR3N",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 29.95,
+          "list_price_usd": 59.95,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0DZHR44J9",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 167.0,
+          "list_price_usd": 359.0,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0FMBTJLX6",
           "outcome": "parsed_ok",
           "price_usd": 68.99,
           "list_price_usd": 140.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
           "has_buybox": true,
           "live_verified": true
         },
         {
           "asin": "B0DRM949PC",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 24.95,
+          "list_price_usd": 44.95,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0FT995SPF",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 92.99,
+          "list_price_usd": 149.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0H7Z164PJ",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 149.95,
+          "list_price_usd": 299.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
+          "has_buybox": true,
+          "live_verified": true
         },
         {
           "asin": "B0F6D28F7R",
           "outcome": "parsed_ok",
           "price_usd": 16.93,
           "list_price_usd": 29.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
           "has_buybox": true,
           "live_verified": true
         },
@@ -270,20 +302,20 @@
           "outcome": "parsed_ok",
           "price_usd": 99.89,
           "list_price_usd": 179.99,
-          "dest": "CO",
-          "ingress": "Colombia Enviar a Colombia",
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
           "has_buybox": true,
           "live_verified": true
         },
         {
           "asin": "B0F2TQBG6T",
           "outcome": "parsed_ok",
-          "price_usd": 0.0,
-          "list_price_usd": 0.0,
-          "dest": "BLOCKED_CO",
-          "ingress": "Colombia Enviar a Colombia",
-          "has_buybox": false,
-          "live_verified": false
+          "price_usd": 39.99,
+          "list_price_usd": 79.99,
+          "dest": "US_OR_UNKNOWN",
+          "ingress": "",
+          "has_buybox": true,
+          "live_verified": true
         }
       ],
       "glow_bootstrap": {
@@ -297,7 +329,8 @@
       },
       "discovery_new_asins": 27,
       "discovery_parsed_leads": 64
-    }
+    },
+    "last_live_check_at": "2026-12-05T05:50:20.890443+00:00"
   },
   "deals": [
     {
