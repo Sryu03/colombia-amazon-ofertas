@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B01LET2BFC",
+    "title": "TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina",
+    "timestamp": "2026-12-06T10:53:20.450731+00:00",
+    "timestamp_colombia": "2026-12-06T05:53:20.450731-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B01LET2BFC",
+      "title": "TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 9.49,
+      "list_price_usd": 12.99,
+      "avg_90d_usd": 12.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61zTuYpY6uL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 12.99,
+      "discount_pct": 26.9,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 26.9,
+      "price_vs_90d_badge": "📉 26.9% más barato que su promedio de 90 días ($12.99 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 21.44,
+      "price_cop": 33434,
+      "price_cop_formatted": "$33.434 COP",
+      "total_landed_cop": 75536,
+      "total_landed_cop_formatted": "$75.536 COP",
+      "savings_usd": 3.5,
+      "savings_cop": 12331,
+      "savings_cop_formatted": "$12.331 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $25.51 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B01LET2BFC?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B01LET2BFC",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-06T10:50:21.953042+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-27% OFF)</b>\n📦 <b>TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.49 USD</b> (<i>~$33.434 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$12.99 USD</s> → Hoy <b>-27% OFF</b> · <b>Ahorras $3.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.51 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61zTuYpY6uL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-27% OFF)</b>\n📦 <b>TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.49 USD</b> (<i>~$33.434 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$12.99 USD</s> → Hoy <b>-27% OFF</b> · <b>Ahorras $3.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.51 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.49 USD)",
+                "url": "https://www.amazon.com/dp/B01LET2BFC?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B01LET2BFC"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 440,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796554402,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbhrFT6ize2ix23dbLGSPvnIz9xRkAACNA5rGwZVqUQpPWfMUITMBgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADNA5rGwZVqUR4",
+              "file_size": 1702,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbhrFT6ize2ix23dbLGSPvnIz9xRkAACNA5rGwZVqUQpPWfMUITMBgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADNA5rGwZVqURy",
+              "file_size": 22037,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbhrFT6ize2ix23dbLGSPvnIz9xRkAACNA5rGwZVqUQpPWfMUITMBgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADNA5rGwZVqUR9",
+              "file_size": 86979,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbhrFT6ize2ix23dbLGSPvnIz9xRkAACNA5rGwZVqUQpPWfMUITMBgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADNA5rGwZVqUR-",
+              "file_size": 125487,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-27% OFF)\n📦 TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina\n\n💵 Precio Hoy: $9.49 USD (~$33.434 COP · TRM $3.523)\n📉 Más barato que antes: Antes $12.99 USD → Hoy -27% OFF · Ahorras $3.50 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $25.51 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 74,
+              "type": "bold"
+            },
+            {
+              "offset": 124,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 136,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 147,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 177,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 205,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 222,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 233,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 255,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 455,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 541,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 689,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 704,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 717,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($9.49 USD)",
+                  "url": "https://www.amazon.com/dp/B01LET2BFC?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B01LET2BFC"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B01LET2BFC",
+        "title": "TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina",
+        "photo_url": "https://m.media-amazon.com/images/I/61zTuYpY6uL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-27% OFF)</b>\n📦 <b>TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.49 USD</b> (<i>~$33.434 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$12.99 USD</s> → Hoy <b>-27% OFF</b> · <b>Ahorras $3.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.51 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.49 USD)",
+                "url": "https://www.amazon.com/dp/B01LET2BFC?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B01LET2BFC"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B01LET2BFC?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B01LET2BFC",
+        "deal_snapshot": {
+          "asin": "B01LET2BFC",
+          "title": "TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina",
+          "price_usd": 9.49,
+          "reference_price_usd": 12.99,
+          "discount_pct": 27,
+          "price_cop": 33434,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B01LET2BFC",
+      "title": "TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina",
+      "photo_url": "https://m.media-amazon.com/images/I/61zTuYpY6uL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-27% OFF)</b>\n📦 <b>TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.49 USD</b> (<i>~$33.434 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$12.99 USD</s> → Hoy <b>-27% OFF</b> · <b>Ahorras $3.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.51 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($9.49 USD)",
+              "url": "https://www.amazon.com/dp/B01LET2BFC?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B01LET2BFC"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B01LET2BFC?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B01LET2BFC",
+      "deal_snapshot": {
+        "asin": "B01LET2BFC",
+        "title": "TempPro TempSwift - Termómetro digital para carne de 1 segundo para cocina",
+        "price_usd": 9.49,
+        "reference_price_usd": 12.99,
+        "discount_pct": 27,
+        "price_cop": 33434,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0FCX5Q7VK",
     "title": "Alfombra de pasillo lavable de 8 pies de largo para pasillos, alfombra de pasillo de cocina gris claro y salvia, alfombra de pasillo de entrada para baño, antideslizante, decoración de suelo bohemio",
     "timestamp": "2026-12-06T08:33:31.120920+00:00",
