@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0D8R9QRWL",
+    "title": "Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro",
+    "timestamp": "2026-12-06T23:23:32.095072+00:00",
+    "timestamp_colombia": "2026-12-06T18:23:32.095072-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B0D8R9QRWL",
+      "title": "Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 9.99,
+      "list_price_usd": 20.99,
+      "avg_90d_usd": 20.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.84,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61k-oxeDo4L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 20.99,
+      "discount_pct": 52.4,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 52.4,
+      "price_vs_90d_badge": "📉 52.4% más barato que su promedio de 90 días ($20.99 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 21.94,
+      "price_cop": 35196,
+      "price_cop_formatted": "$35.196 COP",
+      "total_landed_cop": 77297,
+      "total_landed_cop_formatted": "$77.297 COP",
+      "savings_usd": 11.0,
+      "savings_cop": 38754,
+      "savings_cop_formatted": "$38.754 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0D8R9QRWL?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D8R9QRWL",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-06T23:20:21.186435+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-52% OFF)</b>\n📦 <b>Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$35.196 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$20.99 USD</s> → Hoy <b>-52% OFF</b> · <b>Ahorras $11.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61k-oxeDo4L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-52% OFF)</b>\n📦 <b>Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$35.196 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$20.99 USD</s> → Hoy <b>-52% OFF</b> · <b>Ahorras $11.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                "url": "https://www.amazon.com/dp/B0D8R9QRWL?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D8R9QRWL"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 442,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796599413,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbprFe51VHcyAUgMX9cRtw6csHoKLgAC8gxrGzUUqEQf3dKev8_-cAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD8gxrGzUUqER4",
+              "file_size": 1693,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbprFe51VHcyAUgMX9cRtw6csHoKLgAC8gxrGzUUqEQf3dKev8_-cAEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD8gxrGzUUqERy",
+              "file_size": 21456,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbprFe51VHcyAUgMX9cRtw6csHoKLgAC8gxrGzUUqEQf3dKev8_-cAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD8gxrGzUUqER9",
+              "file_size": 83782,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAbprFe51VHcyAUgMX9cRtw6csHoKLgAC8gxrGzUUqEQf3dKev8_-cAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD8gxrGzUUqER-",
+              "file_size": 121511,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-52% OFF)\n📦 Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro\n\n💵 Precio Hoy: $9.99 USD (~$35.196 COP · TRM $3.523)\n📉 Más barato que antes: Antes $20.99 USD → Hoy -52% OFF · Ahorras $11.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 75,
+              "type": "bold"
+            },
+            {
+              "offset": 131,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 143,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 154,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 184,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 212,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 229,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 240,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 263,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 463,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 549,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 697,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 712,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 725,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0D8R9QRWL?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D8R9QRWL"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0D8R9QRWL",
+        "title": "Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro",
+        "photo_url": "https://m.media-amazon.com/images/I/61k-oxeDo4L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-52% OFF)</b>\n📦 <b>Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$35.196 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$20.99 USD</s> → Hoy <b>-52% OFF</b> · <b>Ahorras $11.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                "url": "https://www.amazon.com/dp/B0D8R9QRWL?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D8R9QRWL"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0D8R9QRWL?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D8R9QRWL",
+        "deal_snapshot": {
+          "asin": "B0D8R9QRWL",
+          "title": "Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro",
+          "price_usd": 9.99,
+          "reference_price_usd": 20.99,
+          "discount_pct": 52,
+          "price_cop": 35196,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0D8R9QRWL",
+      "title": "Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro",
+      "photo_url": "https://m.media-amazon.com/images/I/61k-oxeDo4L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-52% OFF)</b>\n📦 <b>Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$35.196 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$20.99 USD</s> → Hoy <b>-52% OFF</b> · <b>Ahorras $11.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+              "url": "https://www.amazon.com/dp/B0D8R9QRWL?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D8R9QRWL"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0D8R9QRWL?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D8R9QRWL",
+      "deal_snapshot": {
+        "asin": "B0D8R9QRWL",
+        "title": "Zulay Kitchen - Abrelatas manual de acero inoxidable patentado, color negro",
+        "price_usd": 9.99,
+        "reference_price_usd": 20.99,
+        "discount_pct": 52,
+        "price_cop": 35196,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B07H2ZS1B5",
     "title": "UtechSmart Hub USB C, Adaptador Multipuerto USB C Ethernet, Concentrador 6 en 1 USB C a HDMI Compatible con Macbook Pro/Air, Chromebook, Dell XPS, HP y Dispositivos Tipo C (Ethernet Gigabit 100W PD",
     "timestamp": "2026-12-06T14:23:00.511687+00:00",
