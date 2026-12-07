@@ -1,5 +1,1570 @@
 [
   {
+    "asin": "B07BGSZPHZ",
+    "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+    "timestamp": "2026-12-07T07:13:46.255468+00:00",
+    "timestamp_colombia": "2026-12-07T02:13:46.255468-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B07BGSZPHZ",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 23.54,
+      "list_price_usd": 34.99,
+      "avg_90d_usd": 34.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71m4M3duUmL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 34.99,
+      "discount_pct": 32.7,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 32.7,
+      "price_vs_90d_badge": "📉 32.7% más barato que su promedio de 90 días ($34.99 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 35.49,
+      "price_cop": 82934,
+      "price_cop_formatted": "$82.934 COP",
+      "total_landed_cop": 125036,
+      "total_landed_cop_formatted": "$125.036 COP",
+      "savings_usd": 11.45,
+      "savings_cop": 40340,
+      "savings_cop_formatted": "$40.340 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B07BGSZPHZ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07BGSZPHZ",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-07T07:10:20.524510+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71m4M3duUmL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                "url": "https://www.amazon.com/dp/B07BGSZPHZ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07BGSZPHZ"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 451,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796627630,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcNrFlyupWbsZc8q01DXmoHe7CEohQACkA1rGzUUsERxDK-WtCA_ZgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADkA1rGzUUsER4",
+              "file_size": 1761,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcNrFlyupWbsZc8q01DXmoHe7CEohQACkA1rGzUUsERxDK-WtCA_ZgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADkA1rGzUUsERy",
+              "file_size": 23116,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcNrFlyupWbsZc8q01DXmoHe7CEohQACkA1rGzUUsERxDK-WtCA_ZgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADkA1rGzUUsER9",
+              "file_size": 91879,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcNrFlyupWbsZc8q01DXmoHe7CEohQACkA1rGzUUsERxDK-WtCA_ZgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADkA1rGzUUsER-",
+              "file_size": 136317,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-33% OFF)\n📦 Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y\n\n💵 Precio Hoy: $23.54 USD (~$82.934 COP · TRM $3.523)\n📉 Más barato que antes: Antes $34.99 USD → Hoy -33% OFF · Ahorras $11.45 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 72,
+              "type": "bold"
+            },
+            {
+              "offset": 122,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 134,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 146,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 176,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 204,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 221,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 232,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 255,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 455,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 541,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 689,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 704,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 717,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                  "url": "https://www.amazon.com/dp/B07BGSZPHZ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07BGSZPHZ"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B07BGSZPHZ",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+        "photo_url": "https://m.media-amazon.com/images/I/71m4M3duUmL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                "url": "https://www.amazon.com/dp/B07BGSZPHZ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07BGSZPHZ"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B07BGSZPHZ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07BGSZPHZ",
+        "deal_snapshot": {
+          "asin": "B07BGSZPHZ",
+          "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+          "price_usd": 23.54,
+          "reference_price_usd": 34.99,
+          "discount_pct": 33,
+          "price_cop": 82934,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B07BGSZPHZ",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+      "photo_url": "https://m.media-amazon.com/images/I/71m4M3duUmL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+              "url": "https://www.amazon.com/dp/B07BGSZPHZ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07BGSZPHZ"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B07BGSZPHZ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B07BGSZPHZ",
+      "deal_snapshot": {
+        "asin": "B07BGSZPHZ",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+        "price_usd": 23.54,
+        "reference_price_usd": 34.99,
+        "discount_pct": 33,
+        "price_cop": 82934,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B06X9GQHKD",
+    "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+    "timestamp": "2026-12-07T07:13:41.404437+00:00",
+    "timestamp_colombia": "2026-12-07T02:13:41.404437-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B06X9GQHKD",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 23.54,
+      "list_price_usd": 34.99,
+      "avg_90d_usd": 34.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71VsKwmATxL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 34.99,
+      "discount_pct": 32.7,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 32.7,
+      "price_vs_90d_badge": "📉 32.7% más barato que su promedio de 90 días ($34.99 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 35.49,
+      "price_cop": 82934,
+      "price_cop_formatted": "$82.934 COP",
+      "total_landed_cop": 125036,
+      "total_landed_cop_formatted": "$125.036 COP",
+      "savings_usd": 11.45,
+      "savings_cop": 40340,
+      "savings_cop_formatted": "$40.340 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B06X9GQHKD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9GQHKD",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-07T07:10:20.524510+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71VsKwmATxL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                "url": "https://www.amazon.com/dp/B06X9GQHKD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9GQHKD"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 450,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796627625,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcJrFlypKBDU6U7_L5I6nX9EjRkBwwACjw1rGzUUsESKZvRmxhrsmwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADjw1rGzUUsER4",
+              "file_size": 1755,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcJrFlypKBDU6U7_L5I6nX9EjRkBwwACjw1rGzUUsESKZvRmxhrsmwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADjw1rGzUUsERy",
+              "file_size": 23363,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcJrFlypKBDU6U7_L5I6nX9EjRkBwwACjw1rGzUUsESKZvRmxhrsmwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADjw1rGzUUsER9",
+              "file_size": 93690,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcJrFlypKBDU6U7_L5I6nX9EjRkBwwACjw1rGzUUsESKZvRmxhrsmwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADjw1rGzUUsER-",
+              "file_size": 139995,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-33% OFF)\n📦 Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y\n\n💵 Precio Hoy: $23.54 USD (~$82.934 COP · TRM $3.523)\n📉 Más barato que antes: Antes $34.99 USD → Hoy -33% OFF · Ahorras $11.45 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 72,
+              "type": "bold"
+            },
+            {
+              "offset": 122,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 134,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 146,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 176,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 204,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 221,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 232,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 255,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 455,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 541,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 689,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 704,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 717,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                  "url": "https://www.amazon.com/dp/B06X9GQHKD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9GQHKD"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B06X9GQHKD",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+        "photo_url": "https://m.media-amazon.com/images/I/71VsKwmATxL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                "url": "https://www.amazon.com/dp/B06X9GQHKD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9GQHKD"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B06X9GQHKD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9GQHKD",
+        "deal_snapshot": {
+          "asin": "B06X9GQHKD",
+          "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+          "price_usd": 23.54,
+          "reference_price_usd": 34.99,
+          "discount_pct": 33,
+          "price_cop": 82934,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B06X9GQHKD",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+      "photo_url": "https://m.media-amazon.com/images/I/71VsKwmATxL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+              "url": "https://www.amazon.com/dp/B06X9GQHKD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9GQHKD"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B06X9GQHKD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9GQHKD",
+      "deal_snapshot": {
+        "asin": "B06X9GQHKD",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, cómodas, transpirables y",
+        "price_usd": 23.54,
+        "reference_price_usd": 34.99,
+        "discount_pct": 33,
+        "price_cop": 82934,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B09JVWW7PG",
+    "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+    "timestamp": "2026-12-07T07:13:36.615831+00:00",
+    "timestamp_colombia": "2026-12-07T02:13:36.615831-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B09JVWW7PG",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 23.54,
+      "list_price_usd": 34.99,
+      "avg_90d_usd": 34.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71ztFdZFLnL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 34.99,
+      "discount_pct": 32.7,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 32.7,
+      "price_vs_90d_badge": "📉 32.7% más barato que su promedio de 90 días ($34.99 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 35.49,
+      "price_cop": 82934,
+      "price_cop_formatted": "$82.934 COP",
+      "total_landed_cop": 125036,
+      "total_landed_cop_formatted": "$125.036 COP",
+      "savings_usd": 11.45,
+      "savings_cop": 40340,
+      "savings_cop_formatted": "$40.340 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B09JVWW7PG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVWW7PG",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-07T07:10:20.524510+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71ztFdZFLnL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                "url": "https://www.amazon.com/dp/B09JVWW7PG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVWW7PG"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 449,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796627621,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcFrFlylclEO34ThFvbefaLHfQatGwACjg1rGzUUsES5a9mo9ZYK5AEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADjg1rGzUUsER4",
+              "file_size": 1747,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcFrFlylclEO34ThFvbefaLHfQatGwACjg1rGzUUsES5a9mo9ZYK5AEAAwIAA20AAz0E",
+              "file_unique_id": "AQADjg1rGzUUsERy",
+              "file_size": 23426,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcFrFlylclEO34ThFvbefaLHfQatGwACjg1rGzUUsES5a9mo9ZYK5AEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADjg1rGzUUsER9",
+              "file_size": 93833,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcFrFlylclEO34ThFvbefaLHfQatGwACjg1rGzUUsES5a9mo9ZYK5AEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADjg1rGzUUsER-",
+              "file_size": 140030,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-33% OFF)\n📦 Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y\n\n💵 Precio Hoy: $23.54 USD (~$82.934 COP · TRM $3.523)\n📉 Más barato que antes: Antes $34.99 USD → Hoy -33% OFF · Ahorras $11.45 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 71,
+              "type": "bold"
+            },
+            {
+              "offset": 121,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 133,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 145,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 175,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 203,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 220,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 231,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 254,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 454,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 540,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 688,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 703,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 716,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                  "url": "https://www.amazon.com/dp/B09JVWW7PG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVWW7PG"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B09JVWW7PG",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+        "photo_url": "https://m.media-amazon.com/images/I/71ztFdZFLnL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                "url": "https://www.amazon.com/dp/B09JVWW7PG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVWW7PG"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B09JVWW7PG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVWW7PG",
+        "deal_snapshot": {
+          "asin": "B09JVWW7PG",
+          "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+          "price_usd": 23.54,
+          "reference_price_usd": 34.99,
+          "discount_pct": 33,
+          "price_cop": 82934,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B09JVWW7PG",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+      "photo_url": "https://m.media-amazon.com/images/I/71ztFdZFLnL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+              "url": "https://www.amazon.com/dp/B09JVWW7PG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVWW7PG"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B09JVWW7PG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVWW7PG",
+      "deal_snapshot": {
+        "asin": "B09JVWW7PG",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+        "price_usd": 23.54,
+        "reference_price_usd": 34.99,
+        "discount_pct": 33,
+        "price_cop": 82934,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B06X9G9QJR",
+    "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+    "timestamp": "2026-12-07T07:13:31.822709+00:00",
+    "timestamp_colombia": "2026-12-07T02:13:31.822709-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B06X9G9QJR",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 23.54,
+      "list_price_usd": 34.99,
+      "avg_90d_usd": 34.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71cv8gQxXBL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 34.99,
+      "discount_pct": 32.7,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 32.7,
+      "price_vs_90d_badge": "📉 32.7% más barato que su promedio de 90 días ($34.99 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 35.49,
+      "price_cop": 82934,
+      "price_cop_formatted": "$82.934 COP",
+      "total_landed_cop": 125036,
+      "total_landed_cop_formatted": "$125.036 COP",
+      "savings_usd": 11.45,
+      "savings_cop": 40340,
+      "savings_cop_formatted": "$40.340 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B06X9G9QJR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9G9QJR",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-07T07:10:20.524510+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71cv8gQxXBL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                "url": "https://www.amazon.com/dp/B06X9G9QJR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9G9QJR"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 448,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796627616,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcBrFlygImPsN_o7ZAnyqZDC7k95JAACjQ1rGzUUsERHNZfY6-cvEgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADjQ1rGzUUsER4",
+              "file_size": 1740,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcBrFlygImPsN_o7ZAnyqZDC7k95JAACjQ1rGzUUsERHNZfY6-cvEgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADjQ1rGzUUsERy",
+              "file_size": 23391,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcBrFlygImPsN_o7ZAnyqZDC7k95JAACjQ1rGzUUsERHNZfY6-cvEgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADjQ1rGzUUsER9",
+              "file_size": 93587,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcBrFlygImPsN_o7ZAnyqZDC7k95JAACjQ1rGzUUsERHNZfY6-cvEgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADjQ1rGzUUsER-",
+              "file_size": 140053,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-33% OFF)\n📦 Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y\n\n💵 Precio Hoy: $23.54 USD (~$82.934 COP · TRM $3.523)\n📉 Más barato que antes: Antes $34.99 USD → Hoy -33% OFF · Ahorras $11.45 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 71,
+              "type": "bold"
+            },
+            {
+              "offset": 121,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 133,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 145,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 175,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 203,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 220,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 231,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 254,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 454,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 540,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 688,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 703,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 716,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                  "url": "https://www.amazon.com/dp/B06X9G9QJR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9G9QJR"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B06X9G9QJR",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+        "photo_url": "https://m.media-amazon.com/images/I/71cv8gQxXBL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+                "url": "https://www.amazon.com/dp/B06X9G9QJR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9G9QJR"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B06X9G9QJR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9G9QJR",
+        "deal_snapshot": {
+          "asin": "B06X9G9QJR",
+          "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+          "price_usd": 23.54,
+          "reference_price_usd": 34.99,
+          "discount_pct": 33,
+          "price_cop": 82934,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B06X9G9QJR",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+      "photo_url": "https://m.media-amazon.com/images/I/71cv8gQxXBL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$23.54 USD</b> (<i>~$82.934 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $11.45 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $11.46 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($23.54 USD)",
+              "url": "https://www.amazon.com/dp/B06X9G9QJR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9G9QJR"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B06X9G9QJR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B06X9G9QJR",
+      "deal_snapshot": {
+        "asin": "B06X9G9QJR",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+        "price_usd": 23.54,
+        "reference_price_usd": 34.99,
+        "discount_pct": 33,
+        "price_cop": 82934,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B09JVP2ZF7",
+    "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+    "timestamp": "2026-12-07T07:13:29.880467+00:00",
+    "timestamp_colombia": "2026-12-07T02:13:29.880467-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B09JVP2ZF7",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 20.64,
+      "list_price_usd": 34.99,
+      "avg_90d_usd": 34.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71QZXmb70nL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 34.99,
+      "discount_pct": 41.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 41.0,
+      "price_vs_90d_badge": "📉 41.0% más barato que su promedio de 90 días ($34.99 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 32.59,
+      "price_cop": 72717,
+      "price_cop_formatted": "$72.717 COP",
+      "total_landed_cop": 114818,
+      "total_landed_cop_formatted": "$114.818 COP",
+      "savings_usd": 14.35,
+      "savings_cop": 50557,
+      "savings_cop_formatted": "$50.557 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $14.36 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B09JVP2ZF7?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVP2ZF7",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-07T07:10:20.524510+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.64 USD</b> (<i>~$72.717 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-41% OFF</b> · <b>Ahorras $14.35 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $14.36 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71QZXmb70nL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.64 USD</b> (<i>~$72.717 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-41% OFF</b> · <b>Ahorras $14.35 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $14.36 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.64 USD)",
+                "url": "https://www.amazon.com/dp/B09JVP2ZF7?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVP2ZF7"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 447,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796627611,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAb9rFlybSXTwBwioAbLoRjFeGjCKJQACjA1rGzUUsESQEAiH8JnfAQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADjA1rGzUUsER4",
+              "file_size": 1746,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAb9rFlybSXTwBwioAbLoRjFeGjCKJQACjA1rGzUUsESQEAiH8JnfAQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADjA1rGzUUsERy",
+              "file_size": 23487,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAb9rFlybSXTwBwioAbLoRjFeGjCKJQACjA1rGzUUsESQEAiH8JnfAQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADjA1rGzUUsER9",
+              "file_size": 93442,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAb9rFlybSXTwBwioAbLoRjFeGjCKJQACjA1rGzUUsESQEAiH8JnfAQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADjA1rGzUUsER-",
+              "file_size": 139914,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)\n📦 Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y\n\n💵 Precio Hoy: $20.64 USD (~$72.717 COP · TRM $3.523)\n📉 Más barato que antes: Antes $34.99 USD → Hoy -41% OFF · Ahorras $14.35 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $14.36 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 71,
+              "type": "bold"
+            },
+            {
+              "offset": 127,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 139,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 151,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 181,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 209,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 226,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 237,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 260,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 460,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 546,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 694,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 709,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 722,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($20.64 USD)",
+                  "url": "https://www.amazon.com/dp/B09JVP2ZF7?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVP2ZF7"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B09JVP2ZF7",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+        "photo_url": "https://m.media-amazon.com/images/I/71QZXmb70nL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.64 USD</b> (<i>~$72.717 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-41% OFF</b> · <b>Ahorras $14.35 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $14.36 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.64 USD)",
+                "url": "https://www.amazon.com/dp/B09JVP2ZF7?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVP2ZF7"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B09JVP2ZF7?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVP2ZF7",
+        "deal_snapshot": {
+          "asin": "B09JVP2ZF7",
+          "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+          "price_usd": 20.64,
+          "reference_price_usd": 34.99,
+          "discount_pct": 41,
+          "price_cop": 72717,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B09JVP2ZF7",
+      "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+      "photo_url": "https://m.media-amazon.com/images/I/71QZXmb70nL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)</b>\n📦 <b>Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.64 USD</b> (<i>~$72.717 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-41% OFF</b> · <b>Ahorras $14.35 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $14.36 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($20.64 USD)",
+              "url": "https://www.amazon.com/dp/B09JVP2ZF7?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVP2ZF7"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B09JVP2ZF7?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09JVP2ZF7",
+      "deal_snapshot": {
+        "asin": "B09JVP2ZF7",
+        "title": "Juego de sábanas de 3 piezas tamaño individual, sábanas transpirables y",
+        "price_usd": 20.64,
+        "reference_price_usd": 34.99,
+        "discount_pct": 41,
+        "price_cop": 72717,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0DP542W7G",
     "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varita de Rizos para Olas de Playa, Rizador de Pelo Portátil, 500 Millones de Iónico, Voltaje Dual y Ligero para Viajes, Revestimiento Cerámico, 1",
     "timestamp": "2026-12-07T06:53:32.907585+00:00",
