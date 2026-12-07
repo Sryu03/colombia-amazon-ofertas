@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0CJZW65R3",
+    "title": "STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza",
+    "timestamp": "2026-12-07T21:03:52.225097+00:00",
+    "timestamp_colombia": "2026-12-07T16:03:52.225097-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CJZW65R3",
+      "title": "STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 22.5,
+      "list_price_usd": 45.0,
+      "avg_90d_usd": 45.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/41fVlf8ZJyL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 45.0,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($45.00 USD)",
+      "trm_cop": 3523.12,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42101,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.101 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 34.45,
+      "price_cop": 79270,
+      "price_cop_formatted": "$79.270 COP",
+      "total_landed_cop": 121371,
+      "total_landed_cop_formatted": "$121.371 COP",
+      "savings_usd": 22.5,
+      "savings_cop": 79270,
+      "savings_cop_formatted": "$79.270 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CJZW65R3",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-07T21:00:29.163656+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$79.270 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/41fVlf8ZJyL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$79.270 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                "url": "https://www.amazon.com/dp/B0CJZW65R3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CJZW65R3"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 455,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796677433,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcdrFx85D0L9fYKoPAMQjLMFL-sQ4QACPA1rGzUUuETbIoltFINB4AEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADPA1rGzUUuER4",
+              "file_size": 1627,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcdrFx85D0L9fYKoPAMQjLMFL-sQ4QACPA1rGzUUuETbIoltFINB4AEAAwIAA20AAz0E",
+              "file_unique_id": "AQADPA1rGzUUuERy",
+              "file_size": 21850,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcdrFx85D0L9fYKoPAMQjLMFL-sQ4QACPA1rGzUUuETbIoltFINB4AEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADPA1rGzUUuER9",
+              "file_size": 84212,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAcdrFx85D0L9fYKoPAMQjLMFL-sQ4QACPA1rGzUUuETbIoltFINB4AEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADPA1rGzUUuER-",
+              "file_size": 121884,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza\n\n💵 Precio Hoy: $22.50 USD (~$79.270 COP · TRM $3.523)\n📉 Más barato que antes: Antes $45.00 USD → Hoy -50% OFF · Ahorras $22.50 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 185,
+              "type": "bold"
+            },
+            {
+              "offset": 241,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 253,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 265,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 295,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 323,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 340,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 351,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 374,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 574,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 660,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 808,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 823,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 836,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                  "url": "https://www.amazon.com/dp/B0CJZW65R3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CJZW65R3"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CJZW65R3",
+        "title": "STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza",
+        "photo_url": "https://m.media-amazon.com/images/I/41fVlf8ZJyL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$79.270 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                "url": "https://www.amazon.com/dp/B0CJZW65R3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CJZW65R3"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CJZW65R3",
+        "deal_snapshot": {
+          "asin": "B0CJZW65R3",
+          "title": "STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza",
+          "price_usd": 22.5,
+          "reference_price_usd": 45.0,
+          "discount_pct": 50,
+          "price_cop": 79270,
+          "trm_cop": 3523.12,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CJZW65R3",
+      "title": "STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza",
+      "photo_url": "https://m.media-amazon.com/images/I/41fVlf8ZJyL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$79.270 COP</i> · TRM $3.523)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+              "url": "https://www.amazon.com/dp/B0CJZW65R3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CJZW65R3"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CJZW65R3",
+      "deal_snapshot": {
+        "asin": "B0CJZW65R3",
+        "title": "STANLEY Quencher H2.0 - Vaso con asa y pajilla, tapa de 3 posiciones Flowstate de 40 onzas, compatible con portavasos para viajes, vaso de acero inoxidable aislado sin BPA, color ceniza",
+        "price_usd": 22.5,
+        "reference_price_usd": 45.0,
+        "discount_pct": 50,
+        "price_cop": 79270,
+        "trm_cop": 3523.12,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B000UXZQ42",
     "title": "Logitech H390 Auriculares USB-A con cable con micrófono con cancelación de",
     "timestamp": "2026-12-07T19:03:39.359774+00:00",
