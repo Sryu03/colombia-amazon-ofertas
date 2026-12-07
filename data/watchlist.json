@@ -1,5 +1,25 @@
 [
   {
+    "asin": "B002G9UD8W",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B084TFWTH5",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B08141HYHG",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B08141GQQG",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0C8PR4W22",
+    "category": "Audio"
+  },
+  {
     "asin": "B09FT58QQP",
     "category": "Audio"
   },
@@ -480,123 +500,103 @@
     "category": "Audio"
   },
   {
-    "asin": "B0FCX5Q7VK",
+    "asin": "B0D4215HCX",
     "category": "Tecnología"
   },
   {
-    "asin": "B0GHY4PR3N",
+    "asin": "B0F6D28F7R",
     "category": "Tecnología"
   },
   {
-    "asin": "B0GGPBR4YP",
+    "asin": "B0FT995SPF",
     "category": "Tecnología"
   },
   {
-    "asin": "B0GMTNSFR3",
+    "asin": "B0H7VPCBGJ",
     "category": "Tecnología"
   },
   {
-    "asin": "B0DRM949PC",
+    "asin": "B0FW45F3ZJ",
     "category": "Tecnología"
   },
   {
-    "asin": "B0F6TM5LJR",
+    "asin": "B0DPKKMPBD",
     "category": "Tecnología"
   },
   {
-    "asin": "B0FPFF7JN8",
+    "asin": "B0FX7T4H7D",
     "category": "Tecnología"
   },
   {
-    "asin": "B07CMS5Q6P",
+    "asin": "B0H4FKBVCJ",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0D635YLCT",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B09ZTXVNVD",
     "category": "Computadores"
   },
   {
-    "asin": "B000UXZQ42",
+    "asin": "B0BXGFFSL1",
     "category": "Computadores"
   },
   {
-    "asin": "B0BZPKVYW1",
+    "asin": "B004YAVF8I",
     "category": "Computadores"
   },
   {
-    "asin": "B0C1QWWZR4",
+    "asin": "B081415GCS",
     "category": "Computadores"
   },
   {
-    "asin": "B015NBTAOW",
+    "asin": "B085TFF7M1",
     "category": "Computadores"
   },
   {
-    "asin": "B0F663CWT8",
+    "asin": "B07Z82895W",
     "category": "Gaming"
   },
   {
-    "asin": "B0C91MLPNG",
+    "asin": "B0D7NQN715",
     "category": "Gaming"
   },
   {
-    "asin": "B07CMS5Q6N",
+    "asin": "B0DKW9TJ23",
     "category": "Gaming"
   },
   {
-    "asin": "B0FY929QN1",
+    "asin": "B07NSSPV9S",
     "category": "Gaming"
   },
   {
-    "asin": "B0DYWSQ1BV",
+    "asin": "B0DKW2H52M",
     "category": "Gaming"
   },
   {
-    "asin": "B0DDPMQJVH",
+    "asin": "B07L4BM851",
     "category": "Gaming"
   },
   {
-    "asin": "B0GVM8N2CK",
+    "asin": "B08GHH697V",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0CYJBB2JQ",
     "category": "Hogar"
   },
   {
-    "asin": "B0F5X4FM3Q",
+    "asin": "B0CPLVLFK2",
     "category": "Hogar"
   },
   {
-    "asin": "B0C33CHG99",
+    "asin": "B07NWCGNDW",
     "category": "Hogar"
   },
   {
-    "asin": "B0FWS575R9",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0CJF94M8J",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0CP4XY9QC",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0CNY1YVDD",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B01L5XL49G",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0DQG2VHKJ",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0D4LX9Z3Q",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0D46SH7QG",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B08JNDW4DV",
+    "asin": "B0FT3G72LZ",
     "category": "Hogar"
   }
 ]
