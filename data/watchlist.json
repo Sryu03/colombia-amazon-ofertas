@@ -16,6 +16,10 @@
     "category": "Gaming"
   },
   {
+    "asin": "B0FT3G72LZ",
+    "category": "Hogar"
+  },
+  {
     "asin": "B0C8PR4W22",
     "category": "Audio"
   },
@@ -593,10 +597,6 @@
   },
   {
     "asin": "B07NWCGNDW",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0FT3G72LZ",
     "category": "Hogar"
   }
 ]
