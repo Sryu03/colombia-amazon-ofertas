@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0H48RXWRF",
+    "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone",
+    "timestamp": "2026-12-08T21:53:30.171265+00:00",
+    "timestamp_colombia": "2026-12-08T16:53:30.171265-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0H48RXWRF",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 20.0,
+      "list_price_usd": 40.0,
+      "avg_90d_usd": 40.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51uFzYBAplL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 40.0,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($40.00 USD)",
+      "trm_cop": 3490.52,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41712,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.712 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 31.95,
+      "price_cop": 69810,
+      "price_cop_formatted": "$69.810 COP",
+      "total_landed_cop": 111522,
+      "total_landed_cop_formatted": "$111.522 COP",
+      "savings_usd": 20.0,
+      "savings_cop": 69810,
+      "savings_cop_formatted": "$69.810 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0H48RXWRF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48RXWRF",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-08T21:50:18.926685+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$69.810 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51uFzYBAplL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$69.810 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                "url": "https://www.amazon.com/dp/B0H48RXWRF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48RXWRF"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 465,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796766811,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdFrGHxbh8mhunWBGw0WplKBCggSqQACVQ1rG7g0wEQGG1GgZBrhVgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADVQ1rG7g0wER4",
+              "file_size": 1526,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdFrGHxbh8mhunWBGw0WplKBCggSqQACVQ1rG7g0wEQGG1GgZBrhVgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADVQ1rG7g0wERy",
+              "file_size": 20410,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdFrGHxbh8mhunWBGw0WplKBCggSqQACVQ1rG7g0wEQGG1GgZBrhVgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADVQ1rG7g0wER9",
+              "file_size": 78848,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdFrGHxbh8mhunWBGw0WplKBCggSqQACVQ1rG7g0wEQGG1GgZBrhVgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADVQ1rG7g0wER-",
+              "file_size": 113578,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone\n\n💵 Precio Hoy: $20.00 USD (~$69.810 COP · TRM $3.491)\n📉 Más barato que antes: Antes $40.00 USD → Hoy -50% OFF · Ahorras $20.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 65,
+              "type": "bold"
+            },
+            {
+              "offset": 121,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 133,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 145,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 175,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 203,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 220,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 231,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 254,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 454,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 540,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 688,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 703,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 716,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                  "url": "https://www.amazon.com/dp/B0H48RXWRF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48RXWRF"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0H48RXWRF",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone",
+        "photo_url": "https://m.media-amazon.com/images/I/51uFzYBAplL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$69.810 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                "url": "https://www.amazon.com/dp/B0H48RXWRF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48RXWRF"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0H48RXWRF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48RXWRF",
+        "deal_snapshot": {
+          "asin": "B0H48RXWRF",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone",
+          "price_usd": 20.0,
+          "reference_price_usd": 40.0,
+          "discount_pct": 50,
+          "price_cop": 69810,
+          "trm_cop": 3490.52,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0H48RXWRF",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone",
+      "photo_url": "https://m.media-amazon.com/images/I/51uFzYBAplL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$69.810 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+              "url": "https://www.amazon.com/dp/B0H48RXWRF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48RXWRF"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0H48RXWRF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48RXWRF",
+      "deal_snapshot": {
+        "asin": "B0H48RXWRF",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Dream Stone",
+        "price_usd": 20.0,
+        "reference_price_usd": 40.0,
+        "discount_pct": 50,
+        "price_cop": 69810,
+        "trm_cop": 3490.52,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0FJX16F68",
     "title": "YIHUA 926 III Kit de estación de soldador con manos de ayuda 12 en 1, dispensador de soldadura, soldadura sin plomo, 6 puntas de soldadura, bomba de desoldadura",
     "timestamp": "2026-12-08T20:43:19.015507+00:00",
