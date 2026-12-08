@@ -1,5 +1,9 @@
 [
   {
+    "asin": "B0FB7XGQXG",
+    "category": "Tecnología"
+  },
+  {
     "asin": "B09DT48V16",
     "category": "Audio"
   },
@@ -594,9 +598,5 @@
   {
     "asin": "B0CPLVLFK2",
     "category": "Hogar"
-  },
-  {
-    "asin": "B0GF74ZGDZ",
-    "category": "Tecnología"
   }
 ]
