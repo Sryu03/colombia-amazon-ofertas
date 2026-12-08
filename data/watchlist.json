@@ -180,10 +180,6 @@
     "category": "Audio"
   },
   {
-    "asin": "B0CRTYZG5C",
-    "category": "Audio"
-  },
-  {
     "asin": "B09DT48V16",
     "category": "Audio"
   },
@@ -598,5 +594,9 @@
   {
     "asin": "B0CQVWW5QK",
     "category": "Hogar"
+  },
+  {
+    "asin": "B0CRTYZG5C",
+    "category": "Audio"
   }
 ]
