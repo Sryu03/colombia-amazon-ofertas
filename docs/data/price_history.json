@@ -246,7 +246,7 @@
     "avg_90d_usd": 24.7,
     "last_published_price_usd": null,
     "first_seen_at": "2026-11-14T06:16:24.315571+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.160500+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.502331+00:00",
     "last_published_at": null
   },
   "B0C5Z8VCHX": {
@@ -396,7 +396,7 @@
     "avg_90d_usd": 16.46,
     "last_published_price_usd": null,
     "first_seen_at": "2026-11-14T06:40:16.457683+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.110757+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.457608+00:00",
     "last_published_at": null
   },
   "B0CNTH3F7P": {
@@ -496,7 +496,7 @@
     "avg_90d_usd": 16.99,
     "last_published_price_usd": null,
     "first_seen_at": "2026-11-14T06:40:16.468597+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.121287+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.467045+00:00",
     "last_published_at": null
   },
   "B0HMKPPM6V": {
@@ -596,7 +596,7 @@
     "avg_90d_usd": 29.99,
     "last_published_price_usd": 22.97,
     "first_seen_at": "2026-11-14T06:40:16.479395+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.132033+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.477826+00:00",
     "last_published_at": "2026-11-14T19:53:42.313634+00:00"
   },
   "B0BXNR9DB6": {
@@ -776,7 +776,7 @@
     "avg_90d_usd": 13.99,
     "last_published_price_usd": null,
     "first_seen_at": "2026-11-14T06:40:16.500098+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.154300+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.500623+00:00",
     "last_published_at": null
   },
   "B0HPL7XTW4": {
@@ -1733,10 +1733,10 @@
     "asin": "B0H9SYK5Q7",
     "last_price_usd": 34.97,
     "min_price_seen_usd": 29.95,
-    "avg_90d_usd": 67.78,
+    "avg_90d_usd": 67.73,
     "last_published_price_usd": 29.99,
     "first_seen_at": "2026-11-15T08:03:17.151506+00:00",
-    "last_seen_at": "2026-12-09T11:23:10.489829+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.485230+00:00",
     "last_published_at": "2026-11-19T08:53:44.061551+00:00"
   },
   "B0H2JXTRBY": {
@@ -3206,7 +3206,7 @@
     "avg_90d_usd": 19.7,
     "last_published_price_usd": 14.24,
     "first_seen_at": "2026-11-19T08:03:38.558905+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.125314+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.470621+00:00",
     "last_published_at": "2026-11-19T08:23:45.581605+00:00"
   },
   "B0HHF2JT8G": {
@@ -3226,7 +3226,7 @@
     "avg_90d_usd": 136.88,
     "last_published_price_usd": 85.48,
     "first_seen_at": "2026-11-19T08:03:38.564008+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.115147+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.461469+00:00",
     "last_published_at": "2026-11-19T08:13:24.603152+00:00"
   },
   "B0HHXGQPML": {
@@ -3656,7 +3656,7 @@
     "avg_90d_usd": 14.91,
     "last_published_price_usd": null,
     "first_seen_at": "2026-11-19T08:53:22.136348+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.113082+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.459597+00:00",
     "last_published_at": null
   },
   "B0HCYX8QBJ": {
@@ -3666,7 +3666,7 @@
     "avg_90d_usd": 24.76,
     "last_published_price_usd": 18.69,
     "first_seen_at": "2026-11-19T08:53:22.141208+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.119406+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.465172+00:00",
     "last_published_at": "2026-11-30T09:43:22.340681+00:00"
   },
   "B0HFMFPPGG": {
@@ -3956,7 +3956,7 @@
     "avg_90d_usd": 9.94,
     "last_published_price_usd": 7.99,
     "first_seen_at": "2026-11-19T22:43:26.192786+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.127927+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.472438+00:00",
     "last_published_at": "2026-11-19T22:43:42.054903+00:00"
   },
   "B0H5FJXKRG": {
@@ -4026,7 +4026,7 @@
     "avg_90d_usd": 9.94,
     "last_published_price_usd": null,
     "first_seen_at": "2026-11-20T00:13:21.310744+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.123169+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.468845+00:00",
     "last_published_at": null
   },
   "B0002AHQWS": {
@@ -5061,12 +5061,12 @@
   },
   "B0DYMNJKSQ": {
     "asin": "B0DYMNJKSQ",
-    "last_price_usd": 49.99,
+    "last_price_usd": 53.99,
     "min_price_seen_usd": 49.99,
-    "avg_90d_usd": 59.99,
+    "avg_90d_usd": 59.69,
     "last_published_price_usd": null,
     "first_seen_at": "2026-11-25T06:23:30.349072+00:00",
-    "last_seen_at": "2026-11-25T06:23:30.349072+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.476174+00:00",
     "last_published_at": null
   },
   "B0H9YZPYR3": {
@@ -6006,7 +6006,7 @@
     "avg_90d_usd": 15.99,
     "last_published_price_usd": 8.99,
     "first_seen_at": "2026-12-01T08:03:37.407953+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.136143+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.481475+00:00",
     "last_published_at": "2026-12-01T08:23:53.984624+00:00"
   },
   "B0D6GZDYS3": {
@@ -6066,7 +6066,7 @@
     "avg_90d_usd": 29.99,
     "last_published_price_usd": 19.99,
     "first_seen_at": "2026-12-01T08:03:37.420511+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.138146+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.488065+00:00",
     "last_published_at": "2026-12-01T08:33:29.253606+00:00"
   },
   "B0FY929QN1": {
@@ -6076,7 +6076,7 @@
     "avg_90d_usd": 69.99,
     "last_published_price_usd": 39.99,
     "first_seen_at": "2026-12-01T08:03:37.425839+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.140153+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.489921+00:00",
     "last_published_at": "2026-12-01T08:23:59.211758+00:00"
   },
   "B0BJ7TXYDP": {
@@ -6096,7 +6096,7 @@
     "avg_90d_usd": 29.99,
     "last_published_price_usd": 12.99,
     "first_seen_at": "2026-12-01T08:03:37.430532+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.152004+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.498793+00:00",
     "last_published_at": "2026-12-01T08:03:44.671301+00:00"
   },
   "B0DKW9TJ23": {
@@ -6106,7 +6106,7 @@
     "avg_90d_usd": 29.99,
     "last_published_price_usd": 12.99,
     "first_seen_at": "2026-12-01T08:03:37.432735+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.148510+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.496941+00:00",
     "last_published_at": "2026-12-01T08:03:49.414019+00:00"
   },
   "B0DKWQ5WSZ": {
@@ -6156,7 +6156,7 @@
     "avg_90d_usd": 24.98,
     "last_published_price_usd": 19.99,
     "first_seen_at": "2026-12-01T08:03:37.443884+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.142517+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.491605+00:00",
     "last_published_at": "2026-12-01T08:53:01.418074+00:00"
   },
   "B00FLYWNYQ": {
@@ -6176,7 +6176,7 @@
     "avg_90d_usd": 119.99,
     "last_published_price_usd": 89.98,
     "first_seen_at": "2026-12-01T08:03:37.448013+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.170023+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.509483+00:00",
     "last_published_at": "2026-12-01T08:33:33.792440+00:00"
   },
   "B0CP4XY9QC": {
@@ -6603,10 +6603,10 @@
     "asin": "B0F663CWT8",
     "last_price_usd": 19.99,
     "min_price_seen_usd": 19.99,
-    "avg_90d_usd": 49.99,
+    "avg_90d_usd": 49.39,
     "last_published_price_usd": 19.99,
     "first_seen_at": "2026-12-01T11:43:19.645271+00:00",
-    "last_seen_at": "2026-12-07T19:03:39.342195+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.483380+00:00",
     "last_published_at": "2026-12-01T11:43:21.532714+00:00"
   },
   "B0GGRPGZKR": {
@@ -6626,7 +6626,7 @@
     "avg_90d_usd": 39.99,
     "last_published_price_usd": 23.99,
     "first_seen_at": "2026-12-01T11:53:12.517873+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.174631+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.512842+00:00",
     "last_published_at": "2026-12-01T11:53:14.422755+00:00"
   },
   "B0DSKHRZ2C": {
@@ -6696,7 +6696,7 @@
     "avg_90d_usd": 119.99,
     "last_published_price_usd": 59.99,
     "first_seen_at": "2026-12-01T13:43:18.055273+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.178640+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.516388+00:00",
     "last_published_at": "2026-12-01T13:43:19.997364+00:00"
   },
   "B0FPPP568C": {
@@ -7596,7 +7596,7 @@
     "avg_90d_usd": 24.99,
     "last_published_price_usd": 18.99,
     "first_seen_at": "2026-12-04T15:03:41.127805+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.134141+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.479612+00:00",
     "last_published_at": "2026-12-07T19:03:41.659386+00:00"
   },
   "B07CMS5Q6N": {
@@ -7906,7 +7906,7 @@
     "avg_90d_usd": 8.99,
     "last_published_price_usd": null,
     "first_seen_at": "2026-12-06T08:03:26.935339+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.167756+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.507571+00:00",
     "last_published_at": null
   },
   "B0FVM7Q6XD": {
@@ -8096,7 +8096,7 @@
     "avg_90d_usd": 9.99,
     "last_published_price_usd": null,
     "first_seen_at": "2026-12-07T06:53:25.724642+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.117382+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.463412+00:00",
     "last_published_at": null
   },
   "B0DP542W7G": {
@@ -8276,7 +8276,7 @@
     "avg_90d_usd": 12.99,
     "last_published_price_usd": null,
     "first_seen_at": "2026-12-07T08:03:30.896854+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.129818+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.474227+00:00",
     "last_published_at": null
   },
   "B07NW8RPYN": {
@@ -8296,7 +8296,7 @@
     "avg_90d_usd": 6.99,
     "last_published_price_usd": null,
     "first_seen_at": "2026-12-07T08:03:31.337499+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.172272+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.511214+00:00",
     "last_published_at": null
   },
   "B0FDQ3PWCX": {
@@ -8366,7 +8366,7 @@
     "avg_90d_usd": 39.99,
     "last_published_price_usd": 19.99,
     "first_seen_at": "2026-12-07T22:53:07.326774+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.146479+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.495266+00:00",
     "last_published_at": "2026-12-07T22:53:09.408773+00:00"
   },
   "B0FH6YL3XC": {
@@ -8376,7 +8376,7 @@
     "avg_90d_usd": 39.99,
     "last_published_price_usd": 24.98,
     "first_seen_at": "2026-12-08T08:03:17.799894+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.162962+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.504054+00:00",
     "last_published_at": "2026-12-08T08:03:33.455265+00:00"
   },
   "B0764HS4SL": {
@@ -8386,7 +8386,7 @@
     "avg_90d_usd": 49.99,
     "last_published_price_usd": 24.99,
     "first_seen_at": "2026-12-08T08:03:17.801003+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.165235+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.505837+00:00",
     "last_published_at": "2026-12-08T08:03:29.289540+00:00"
   },
   "B0B56CHMSC": {
@@ -8406,7 +8406,7 @@
     "avg_90d_usd": 27.99,
     "last_published_price_usd": null,
     "first_seen_at": "2026-12-08T08:03:17.810077+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.176632+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.514651+00:00",
     "last_published_at": null
   },
   "B08N9Q24M9": {
@@ -8616,7 +8616,7 @@
     "avg_90d_usd": 17.99,
     "last_published_price_usd": null,
     "first_seen_at": "2026-12-09T08:03:06.530592+00:00",
-    "last_seen_at": "2026-12-09T14:23:37.144460+00:00",
+    "last_seen_at": "2026-12-09T14:33:26.493563+00:00",
     "last_published_at": null
   },
   "B0C1MRSTTB": {
