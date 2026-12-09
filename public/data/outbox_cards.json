@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0CP9Z56SW",
+    "title": "STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0",
+    "timestamp": "2026-12-09T15:53:42.132839+00:00",
+    "timestamp_colombia": "2026-12-09T10:53:42.132839-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CP9Z56SW",
+      "title": "STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 22.5,
+      "list_price_usd": 45.0,
+      "avg_90d_usd": 45.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/41ryNvEnNCL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 45.0,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($45.00 USD)",
+      "trm_cop": 3490.52,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41712,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.712 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 34.45,
+      "price_cop": 78537,
+      "price_cop_formatted": "$78.537 COP",
+      "total_landed_cop": 120248,
+      "total_landed_cop_formatted": "$120.248 COP",
+      "savings_usd": 22.5,
+      "savings_cop": 78537,
+      "savings_cop_formatted": "$78.537 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0CP9Z56SW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9Z56SW",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-09T15:50:23.393826+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$78.537 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/41ryNvEnNCL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$78.537 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                "url": "https://www.amazon.com/dp/B0CP9Z56SW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9Z56SW"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 467,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796831624,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdNrGXmH41XIgFND5qltCh4bjA3gFwAC0QxrG7g0yETQghMmX3Se0gEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD0QxrG7g0yER4",
+              "file_size": 1503,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdNrGXmH41XIgFND5qltCh4bjA3gFwAC0QxrG7g0yETQghMmX3Se0gEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD0QxrG7g0yERy",
+              "file_size": 20127,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdNrGXmH41XIgFND5qltCh4bjA3gFwAC0QxrG7g0yETQghMmX3Se0gEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD0QxrG7g0yER9",
+              "file_size": 77854,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdNrGXmH41XIgFND5qltCh4bjA3gFwAC0QxrG7g0yETQghMmX3Se0gEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD0QxrG7g0yER-",
+              "file_size": 112726,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0\n\n💵 Precio Hoy: $22.50 USD (~$78.537 COP · TRM $3.491)\n📉 Más barato que antes: Antes $45.00 USD → Hoy -50% OFF · Ahorras $22.50 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 68,
+              "type": "bold"
+            },
+            {
+              "offset": 124,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 136,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 148,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 178,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 206,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 223,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 234,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 257,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 457,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 543,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 691,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 706,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 719,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                  "url": "https://www.amazon.com/dp/B0CP9Z56SW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9Z56SW"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CP9Z56SW",
+        "title": "STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0",
+        "photo_url": "https://m.media-amazon.com/images/I/41ryNvEnNCL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$78.537 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                "url": "https://www.amazon.com/dp/B0CP9Z56SW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9Z56SW"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CP9Z56SW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9Z56SW",
+        "deal_snapshot": {
+          "asin": "B0CP9Z56SW",
+          "title": "STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0",
+          "price_usd": 22.5,
+          "reference_price_usd": 45.0,
+          "discount_pct": 50,
+          "price_cop": 78537,
+          "trm_cop": 3490.52,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CP9Z56SW",
+      "title": "STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0",
+      "photo_url": "https://m.media-amazon.com/images/I/41ryNvEnNCL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$78.537 COP</i> · TRM $3.491)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+              "url": "https://www.amazon.com/dp/B0CP9Z56SW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9Z56SW"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CP9Z56SW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9Z56SW",
+      "deal_snapshot": {
+        "asin": "B0CP9Z56SW",
+        "title": "STANLEY Quencher H2.0 Flow State - Vaso de 40 onzas, cuarzo rosa 2.0",
+        "price_usd": 22.5,
+        "reference_price_usd": 45.0,
+        "discount_pct": 50,
+        "price_cop": 78537,
+        "trm_cop": 3490.52,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0HJ6XQN94",
     "title": "Classic Sonic Collection - Nintendo Switch",
     "timestamp": "2026-12-08T22:43:22.994842+00:00",
