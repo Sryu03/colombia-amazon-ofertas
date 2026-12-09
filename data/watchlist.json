@@ -1,5 +1,9 @@
 [
   {
+    "asin": "B0FB7XGQXG",
+    "category": "Tecnología"
+  },
+  {
     "asin": "B0FB7RPM1G",
     "category": "Tecnología"
   },
@@ -34,10 +38,6 @@
   {
     "asin": "B0FLB3D1M9",
     "category": "Tecnología"
-  },
-  {
-    "asin": "B0D4LX9Z3Q",
-    "category": "Hogar"
   },
   {
     "asin": "B0C1QNRGHC",
@@ -580,14 +580,6 @@
     "category": "Gaming"
   },
   {
-    "asin": "B07GQT8879",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B08FX35S7K",
-    "category": "Gaming"
-  },
-  {
     "asin": "B01L5XL49G",
     "category": "Hogar"
   },
@@ -597,6 +589,14 @@
   },
   {
     "asin": "B0CNY1YVDD",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B00MUEHPGQ",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0D4LX9Z3Q",
     "category": "Hogar"
   }
 ]
