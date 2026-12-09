@@ -1,7 +1,15 @@
 [
   {
-    "asin": "B0CPLVLFK2",
-    "category": "Hogar"
+    "asin": "B09B8V1LZ3",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B09B93ZDG4",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B09B94RL1R",
+    "category": "Tecnología"
   },
   {
     "asin": "B0CGHQYC5N",
@@ -484,10 +492,6 @@
     "category": "Tecnología"
   },
   {
-    "asin": "B0HKY4VQB7",
-    "category": "Tecnología"
-  },
-  {
     "asin": "B0H7VPCBGJ",
     "category": "Tecnología"
   },
@@ -593,10 +597,6 @@
   },
   {
     "asin": "B00MUEHPGQ",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0CNY1YVDD",
     "category": "Hogar"
   }
 ]
