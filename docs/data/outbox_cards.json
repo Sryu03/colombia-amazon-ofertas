@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0871K3769",
+    "title": "Pandora's Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)",
+    "timestamp": "2026-12-10T11:53:31.616843+00:00",
+    "timestamp_colombia": "2026-12-10T06:53:31.616843-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0871K3769",
+      "title": "Pandora's Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 119.99,
+      "list_price_usd": 149.99,
+      "avg_90d_usd": 149.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.14,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71xkRbKQbbL._AC_SL1488_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 149.99,
+      "discount_pct": 20.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 20.0,
+      "price_vs_90d_badge": "📉 20.0% más barato que su promedio de 90 días ($149.99 USD)",
+      "trm_cop": 3486.37,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 119.99,
+      "price_cop": 418330,
+      "price_cop_formatted": "$418.330 COP",
+      "total_landed_cop": 418330,
+      "total_landed_cop_formatted": "$418.330 COP",
+      "savings_usd": 30.0,
+      "savings_cop": 104591,
+      "savings_cop_formatted": "$104.591 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0871K3769?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0871K3769",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-10T11:50:19.896566+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Pandora&#x27;s Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)</b>\n\n💵 <b>Precio Hoy:</b> <b>$119.99 USD</b> (<i>~$418.330 COP</i> · TRM $3.486)\n📉 <b>Más barato que antes:</b> Antes <s>$149.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $30.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71xkRbKQbbL._AC_SL1488_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Pandora&#x27;s Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)</b>\n\n💵 <b>Precio Hoy:</b> <b>$119.99 USD</b> (<i>~$418.330 COP</i> · TRM $3.486)\n📉 <b>Más barato que antes:</b> Antes <s>$149.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $30.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($119.99 USD)",
+                "url": "https://www.amazon.com/dp/B0871K3769?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0871K3769"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 471,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796903613,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAddrGpK94AABVG-hIlHqEf9AEjOkW68AArwNaxsZvdFEDpm26-jaOYkBAAMCAANzAAM9BA",
+              "file_unique_id": "AQADvA1rGxm90UR4",
+              "file_size": 2024,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAddrGpK94AABVG-hIlHqEf9AEjOkW68AArwNaxsZvdFEDpm26-jaOYkBAAMCAANtAAM9BA",
+              "file_unique_id": "AQADvA1rGxm90URy",
+              "file_size": 29799,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAddrGpK94AABVG-hIlHqEf9AEjOkW68AArwNaxsZvdFEDpm26-jaOYkBAAMCAAN4AAM9BA",
+              "file_unique_id": "AQADvA1rGxm90UR9",
+              "file_size": 119658,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAddrGpK94AABVG-hIlHqEf9AEjOkW68AArwNaxsZvdFEDpm26-jaOYkBAAMCAAN5AAM9BA",
+              "file_unique_id": "AQADvA1rGxm90UR-",
+              "file_size": 179361,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-20% OFF)\n📦 Pandora's Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)\n\n💵 Precio Hoy: $119.99 USD (~$418.330 COP · TRM $3.486)\n📉 Más barato que antes: Antes $149.99 USD → Hoy -20% OFF · Ahorras $30.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 126,
+              "type": "bold"
+            },
+            {
+              "offset": 176,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 188,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 201,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 232,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 260,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 278,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 289,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 312,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 494,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 580,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 774,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 789,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 802,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($119.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0871K3769?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0871K3769"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0871K3769",
+        "title": "Pandora's Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)",
+        "photo_url": "https://m.media-amazon.com/images/I/71xkRbKQbbL._AC_SL1488_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Pandora&#x27;s Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)</b>\n\n💵 <b>Precio Hoy:</b> <b>$119.99 USD</b> (<i>~$418.330 COP</i> · TRM $3.486)\n📉 <b>Más barato que antes:</b> Antes <s>$149.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $30.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($119.99 USD)",
+                "url": "https://www.amazon.com/dp/B0871K3769?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0871K3769"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0871K3769?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0871K3769",
+        "deal_snapshot": {
+          "asin": "B0871K3769",
+          "title": "Pandora's Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)",
+          "price_usd": 119.99,
+          "reference_price_usd": 149.99,
+          "discount_pct": 20,
+          "price_cop": 418330,
+          "trm_cop": 3486.37,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0871K3769",
+      "title": "Pandora's Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)",
+      "photo_url": "https://m.media-amazon.com/images/I/71xkRbKQbbL._AC_SL1488_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Pandora&#x27;s Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)</b>\n\n💵 <b>Precio Hoy:</b> <b>$119.99 USD</b> (<i>~$418.330 COP</i> · TRM $3.486)\n📉 <b>Más barato que antes:</b> Antes <s>$149.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $30.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($119.99 USD)",
+              "url": "https://www.amazon.com/dp/B0871K3769?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0871K3769"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0871K3769?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0871K3769",
+      "deal_snapshot": {
+        "asin": "B0871K3769",
+        "title": "Pandora's Box 11 - Consola de juegos arcade, 60000 juegos, soporte 3D, CPU actualizada, 4 jugadores, lista de favoritos (azul)",
+        "price_usd": 119.99,
+        "reference_price_usd": 149.99,
+        "discount_pct": 20,
+        "price_cop": 418330,
+        "trm_cop": 3486.37,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0GTTTW5XH",
     "title": "70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remoto 4G LTE, seguimiento GPS, visión nocturna HDR, modo de estacionamiento 24H, control de",
     "timestamp": "2026-12-10T08:03:51.742478+00:00",
