@@ -1,5 +1,41 @@
 [
   {
+    "asin": "B0DC91H3JK",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0DLLSCVZW",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0DLLTJFJL",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0DLLSCVY2",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0GQMN8VLS",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0CP9Y3152",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0DC8ZMR1P",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0BG37HXNZ",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0C6Y8NYK1",
+    "category": "Hogar"
+  },
+  {
     "asin": "B09VHWC5YK",
     "category": "Gaming"
   },
@@ -88,20 +124,12 @@
     "category": "Tecnología"
   },
   {
-    "asin": "B0DQG2VHKJ",
-    "category": "Hogar"
-  },
-  {
     "asin": "B0CJZF9XZZ",
     "category": "Tecnología"
   },
   {
     "asin": "B0DQY96DM8",
     "category": "Tecnología"
-  },
-  {
-    "asin": "B08JNDW4DV",
-    "category": "Hogar"
   },
   {
     "asin": "B0BFJ4CRKD",
@@ -480,123 +508,95 @@
     "category": "Gaming"
   },
   {
-    "asin": "B0GXGTQ5RC",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0H4TKY7WG",
+    "asin": "B0GF74ZGDZ",
     "category": "Tecnología"
   },
   {
-    "asin": "B0H7VPCBGJ",
+    "asin": "B0GHY4PR3N",
     "category": "Tecnología"
   },
   {
-    "asin": "B0FX7T4H7D",
+    "asin": "B0GMTNSFR3",
     "category": "Tecnología"
   },
   {
-    "asin": "B0H5KF3BX6",
+    "asin": "B0GTTTW5XH",
     "category": "Tecnología"
   },
   {
-    "asin": "B0H4FKBVCJ",
+    "asin": "B0GVYMQ3GT",
     "category": "Tecnología"
   },
   {
-    "asin": "B0H1CVWC43",
+    "asin": "B0HCYX8QBJ",
     "category": "Tecnología"
   },
   {
-    "asin": "B0H5QGJLX8",
+    "asin": "B0G2LZPN6B",
     "category": "Tecnología"
   },
   {
-    "asin": "B0DSW7R4VN",
+    "asin": "B0HF3235QK",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0HGQK86HR",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0H6LB5DVH",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B07CMS5Q6P",
     "category": "Computadores"
   },
   {
-    "asin": "B08RHD97QY",
+    "asin": "B09ZTXVNVD",
     "category": "Computadores"
   },
   {
-    "asin": "B0DQ71G4G4",
+    "asin": "B0BWK8QVZ2",
     "category": "Computadores"
   },
   {
-    "asin": "B004YAVF8I",
-    "category": "Computadores"
+    "asin": "B00S93EQUK",
+    "category": "Hogar"
   },
   {
-    "asin": "B0BXGFFSL1",
-    "category": "Computadores"
+    "asin": "B0FH6YL3XC",
+    "category": "Hogar"
   },
   {
-    "asin": "B0BZPKVYW1",
-    "category": "Computadores"
+    "asin": "B0CYJBB2JQ",
+    "category": "Hogar"
   },
   {
-    "asin": "B081415GCS",
-    "category": "Computadores"
+    "asin": "B0F5X4FM3Q",
+    "category": "Hogar"
   },
   {
-    "asin": "B0CN3F9Y1Z",
-    "category": "Computadores"
+    "asin": "B0C33CHG99",
+    "category": "Hogar"
   },
   {
-    "asin": "B0DQNKM25Y",
-    "category": "Computadores"
+    "asin": "B07QVWJ6VN",
+    "category": "Hogar"
   },
   {
-    "asin": "B000UXZQ42",
-    "category": "Computadores"
+    "asin": "B0C5Z8VCHX",
+    "category": "Hogar"
   },
   {
-    "asin": "B0C91MLPNG",
-    "category": "Gaming"
+    "asin": "B08JKXDFQ9",
+    "category": "Hogar"
   },
   {
-    "asin": "B0F663CWT8",
-    "category": "Gaming"
+    "asin": "B0DQG2VHKJ",
+    "category": "Hogar"
   },
   {
-    "asin": "B07NSSPV9S",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0BB13V163",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0DDPMQJVH",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B07L4BM851",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0HJ6XQN94",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0DCBX86VD",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0HPL7XTW4",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0F49DHSHJ",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0HJH57M9R",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B016JBE8LU",
-    "category": "Gaming"
+    "asin": "B08JNDW4DV",
+    "category": "Hogar"
   }
 ]
