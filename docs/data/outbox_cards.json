@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0GTTTW5XH",
+    "title": "70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remoto 4G LTE, seguimiento GPS, visión nocturna HDR, modo de estacionamiento 24H, control de",
+    "timestamp": "2026-12-10T08:03:51.742478+00:00",
+    "timestamp_colombia": "2026-12-10T03:03:51.742478-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0GTTTW5XH",
+      "title": "70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remoto 4G LTE, seguimiento GPS, visión nocturna HDR, modo de estacionamiento 24H, control de",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 89.97,
+      "list_price_usd": 149.99,
+      "avg_90d_usd": 149.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71yjmxA9RpL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 149.99,
+      "discount_pct": 40.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 40.0,
+      "price_vs_90d_badge": "📉 40.0% más barato que su promedio de 90 días ($149.99 USD)",
+      "trm_cop": 3486.37,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 89.97,
+      "price_cop": 313669,
+      "price_cop_formatted": "$313.669 COP",
+      "total_landed_cop": 313669,
+      "total_landed_cop_formatted": "$313.669 COP",
+      "savings_usd": 60.02,
+      "savings_cop": 209252,
+      "savings_cop_formatted": "$209.252 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0GTTTW5XH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GTTTW5XH",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-10T08:00:27.337943+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remot...</b>\n\n💵 <b>Precio Hoy:</b> <b>$89.97 USD</b> (<i>~$313.669 COP</i> · TRM $3.486)\n📉 <b>Más barato que antes:</b> Antes <s>$149.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $60.02 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71yjmxA9RpL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remot...</b>\n\n💵 <b>Precio Hoy:</b> <b>$89.97 USD</b> (<i>~$313.669 COP</i> · TRM $3.486)\n📉 <b>Más barato que antes:</b> Antes <s>$149.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $60.02 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($89.97 USD)",
+                "url": "https://www.amazon.com/dp/B0GTTTW5XH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GTTTW5XH"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 470,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796889837,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdZrGlztX2BnFBJT9mRIidqz6Tj22AACnA1rGxm90UT-9v3IGV2qiAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADnA1rGxm90UR4",
+              "file_size": 2084,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdZrGlztX2BnFBJT9mRIidqz6Tj22AACnA1rGxm90UT-9v3IGV2qiAEAAwIAA20AAz0E",
+              "file_unique_id": "AQADnA1rGxm90URy",
+              "file_size": 30067,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdZrGlztX2BnFBJT9mRIidqz6Tj22AACnA1rGxm90UT-9v3IGV2qiAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADnA1rGxm90UR9",
+              "file_size": 119716,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdZrGlztX2BnFBJT9mRIidqz6Tj22AACnA1rGxm90UT-9v3IGV2qiAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADnA1rGxm90UR-",
+              "file_size": 181134,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)\n📦 70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remot...\n\n💵 Precio Hoy: $89.97 USD (~$313.669 COP · TRM $3.486)\n📉 Más barato que antes: Antes $149.99 USD → Hoy -40% OFF · Ahorras $60.02 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 113,
+              "type": "bold"
+            },
+            {
+              "offset": 169,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 181,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 193,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 224,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 252,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 270,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 281,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 304,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 486,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 508,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 702,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 717,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 730,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($89.97 USD)",
+                  "url": "https://www.amazon.com/dp/B0GTTTW5XH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GTTTW5XH"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0GTTTW5XH",
+        "title": "70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remoto 4G LTE, seguimiento GPS, visión nocturna HDR, modo de estacionamiento 24H, control de",
+        "photo_url": "https://m.media-amazon.com/images/I/71yjmxA9RpL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remot...</b>\n\n💵 <b>Precio Hoy:</b> <b>$89.97 USD</b> (<i>~$313.669 COP</i> · TRM $3.486)\n📉 <b>Más barato que antes:</b> Antes <s>$149.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $60.02 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($89.97 USD)",
+                "url": "https://www.amazon.com/dp/B0GTTTW5XH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GTTTW5XH"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0GTTTW5XH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GTTTW5XH",
+        "deal_snapshot": {
+          "asin": "B0GTTTW5XH",
+          "title": "70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remoto 4G LTE, seguimiento GPS, visión nocturna HDR, modo de estacionamiento 24H, control de",
+          "price_usd": 89.97,
+          "reference_price_usd": 149.99,
+          "discount_pct": 40,
+          "price_cop": 313669,
+          "trm_cop": 3486.37,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0GTTTW5XH",
+      "title": "70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remoto 4G LTE, seguimiento GPS, visión nocturna HDR, modo de estacionamiento 24H, control de",
+      "photo_url": "https://m.media-amazon.com/images/I/71yjmxA9RpL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remot...</b>\n\n💵 <b>Precio Hoy:</b> <b>$89.97 USD</b> (<i>~$313.669 COP</i> · TRM $3.486)\n📉 <b>Más barato que antes:</b> Antes <s>$149.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $60.02 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($89.97 USD)",
+              "url": "https://www.amazon.com/dp/B0GTTTW5XH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GTTTW5XH"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0GTTTW5XH?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0GTTTW5XH",
+      "deal_snapshot": {
+        "asin": "B0GTTTW5XH",
+        "title": "70mai Cámara de tablero A810 Lite 4K frontal y trasera, 5GHz Wi-Fi 6 DashCam, cámara de automóvil acceso remoto 4G LTE, seguimiento GPS, visión nocturna HDR, modo de estacionamiento 24H, control de",
+        "price_usd": 89.97,
+        "reference_price_usd": 149.99,
+        "discount_pct": 40,
+        "price_cop": 313669,
+        "trm_cop": 3486.37,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0G4WCNTFB",
     "title": "Combo de teclado y mouse inalámbricos, reposamuñecas magnéticas, teclas",
     "timestamp": "2026-12-10T03:43:42.258963+00:00",
