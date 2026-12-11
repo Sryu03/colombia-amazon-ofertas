@@ -1,5 +1,631 @@
 [
   {
+    "asin": "B0FBHCYKXX",
+    "title": "007 First Light - Specialist Edition - PlayStation 5",
+    "timestamp": "2026-12-11T22:33:37.641478+00:00",
+    "timestamp_colombia": "2026-12-11T17:33:37.641478-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0FBHCYKXX",
+      "title": "007 First Light - Specialist Edition - PlayStation 5",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 50.07,
+      "list_price_usd": 69.99,
+      "avg_90d_usd": 69.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/81G59YFhmsL._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 69.99,
+      "discount_pct": 28.5,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 28.5,
+      "price_vs_90d_badge": "📉 28.5% más barato que su promedio de 90 días ($69.99 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 50.07,
+      "price_cop": 207790,
+      "price_cop_formatted": "$207.790 COP",
+      "total_landed_cop": 207790,
+      "total_landed_cop_formatted": "$207.790 COP",
+      "savings_usd": 19.92,
+      "savings_cop": 82668,
+      "savings_cop_formatted": "$82.668 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0FBHCYKXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FBHCYKXX",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-11T22:30:28.767970+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>007 First Light - Specialist Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$50.07 USD</b> (<i>~$207.790 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $19.92 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/81G59YFhmsL._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>007 First Light - Specialist Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$50.07 USD</b> (<i>~$207.790 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $19.92 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($50.07 USD)",
+                "url": "https://www.amazon.com/dp/B0FBHCYKXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FBHCYKXX"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 486,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797028422,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeZrHHpG2zQ2uc_tDIrpd2HIBa-TCAAC0w1rGxAD4ER1WSY7_AilMwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD0w1rGxAD4ER4",
+              "file_size": 1813,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeZrHHpG2zQ2uc_tDIrpd2HIBa-TCAAC0w1rGxAD4ER1WSY7_AilMwEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD0w1rGxAD4ERy",
+              "file_size": 25548,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeZrHHpG2zQ2uc_tDIrpd2HIBa-TCAAC0w1rGxAD4ER1WSY7_AilMwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD0w1rGxAD4ER9",
+              "file_size": 100657,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeZrHHpG2zQ2uc_tDIrpd2HIBa-TCAAC0w1rGxAD4ER1WSY7_AilMwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD0w1rGxAD4ER-",
+              "file_size": 149941,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-28% OFF)\n📦 007 First Light - Specialist Edition - PlayStation 5\n\n💵 Precio Hoy: $50.07 USD (~$207.790 COP · TRM $4.150)\n📉 Más barato que antes: Antes $69.99 USD → Hoy -28% OFF · Ahorras $19.92 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 52,
+              "type": "bold"
+            },
+            {
+              "offset": 102,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 114,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 126,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 157,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 185,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 202,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 213,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 236,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 418,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 504,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 698,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 713,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 726,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($50.07 USD)",
+                  "url": "https://www.amazon.com/dp/B0FBHCYKXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FBHCYKXX"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0FBHCYKXX",
+        "title": "007 First Light - Specialist Edition - PlayStation 5",
+        "photo_url": "https://m.media-amazon.com/images/I/81G59YFhmsL._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>007 First Light - Specialist Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$50.07 USD</b> (<i>~$207.790 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $19.92 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($50.07 USD)",
+                "url": "https://www.amazon.com/dp/B0FBHCYKXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FBHCYKXX"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0FBHCYKXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FBHCYKXX",
+        "deal_snapshot": {
+          "asin": "B0FBHCYKXX",
+          "title": "007 First Light - Specialist Edition - PlayStation 5",
+          "price_usd": 50.07,
+          "reference_price_usd": 69.99,
+          "discount_pct": 28,
+          "price_cop": 207790,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0FBHCYKXX",
+      "title": "007 First Light - Specialist Edition - PlayStation 5",
+      "photo_url": "https://m.media-amazon.com/images/I/81G59YFhmsL._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>007 First Light - Specialist Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$50.07 USD</b> (<i>~$207.790 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $19.92 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($50.07 USD)",
+              "url": "https://www.amazon.com/dp/B0FBHCYKXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FBHCYKXX"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0FBHCYKXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FBHCYKXX",
+      "deal_snapshot": {
+        "asin": "B0FBHCYKXX",
+        "title": "007 First Light - Specialist Edition - PlayStation 5",
+        "price_usd": 50.07,
+        "reference_price_usd": 69.99,
+        "discount_pct": 28,
+        "price_cop": 207790,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0D2JGYX3F",
+    "title": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates",
+    "timestamp": "2026-12-11T22:33:35.402576+00:00",
+    "timestamp_colombia": "2026-12-11T17:33:35.402576-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0D2JGYX3F",
+      "title": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 199.0,
+      "list_price_usd": 299.0,
+      "avg_90d_usd": 299.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61Pg7ofgYHL._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 299.0,
+      "discount_pct": 33.4,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 33.4,
+      "price_vs_90d_badge": "📉 33.4% más barato que su promedio de 90 días ($299.00 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 199.0,
+      "price_cop": 825850,
+      "price_cop_formatted": "$825.850 COP",
+      "total_landed_cop": 825850,
+      "total_landed_cop_formatted": "$825.850 COP",
+      "savings_usd": 100.0,
+      "savings_cop": 415000,
+      "savings_cop_formatted": "$415.000 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0D2JGYX3F?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D2JGYX3F",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-11T22:30:28.767970+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families Where Indoor Physical Activity Meets Interactive F...</b>\n\n💵 <b>Precio Hoy:</b> <b>$199.00 USD</b> (<i>~$825.850 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.00 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61Pg7ofgYHL._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families Where Indoor Physical Activity Meets Interactive F...</b>\n\n💵 <b>Precio Hoy:</b> <b>$199.00 USD</b> (<i>~$825.850 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.00 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($199.00 USD)",
+                "url": "https://www.amazon.com/dp/B0D2JGYX3F?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D2JGYX3F"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 485,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797028417,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeVrHHpBzePKEE4BDamJiBGTbKf3aAAC0g1rGxAD4ET6uyForBweMAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD0g1rGxAD4ER4",
+              "file_size": 1799,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeVrHHpBzePKEE4BDamJiBGTbKf3aAAC0g1rGxAD4ET6uyForBweMAEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD0g1rGxAD4ERy",
+              "file_size": 25211,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeVrHHpBzePKEE4BDamJiBGTbKf3aAAC0g1rGxAD4ET6uyForBweMAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD0g1rGxAD4ER9",
+              "file_size": 97775,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeVrHHpBzePKEE4BDamJiBGTbKf3aAAC0g1rGxAD4ET6uyForBweMAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD0g1rGxAD4ER-",
+              "file_size": 146973,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-33% OFF)\n📦 Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive F...\n\n💵 Precio Hoy: $199.00 USD (~$825.850 COP · TRM $4.150)\n📉 Más barato que antes: Antes $299.00 USD → Hoy -33% OFF · Ahorras $100.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 113,
+              "type": "bold"
+            },
+            {
+              "offset": 163,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 175,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 188,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 219,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 247,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 265,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 276,
+              "length": 19,
+              "type": "bold"
+            },
+            {
+              "offset": 300,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 482,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 504,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 698,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 713,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 726,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($199.00 USD)",
+                  "url": "https://www.amazon.com/dp/B0D2JGYX3F?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D2JGYX3F"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0D2JGYX3F",
+        "title": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates",
+        "photo_url": "https://m.media-amazon.com/images/I/61Pg7ofgYHL._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families Where Indoor Physical Activity Meets Interactive F...</b>\n\n💵 <b>Precio Hoy:</b> <b>$199.00 USD</b> (<i>~$825.850 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.00 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($199.00 USD)",
+                "url": "https://www.amazon.com/dp/B0D2JGYX3F?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D2JGYX3F"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0D2JGYX3F?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D2JGYX3F",
+        "deal_snapshot": {
+          "asin": "B0D2JGYX3F",
+          "title": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates",
+          "price_usd": 199.0,
+          "reference_price_usd": 299.0,
+          "discount_pct": 33,
+          "price_cop": 825850,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0D2JGYX3F",
+      "title": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates",
+      "photo_url": "https://m.media-amazon.com/images/I/61Pg7ofgYHL._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-33% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families Where Indoor Physical Activity Meets Interactive F...</b>\n\n💵 <b>Precio Hoy:</b> <b>$199.00 USD</b> (<i>~$825.850 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.00 USD</s> → Hoy <b>-33% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($199.00 USD)",
+              "url": "https://www.amazon.com/dp/B0D2JGYX3F?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D2JGYX3F"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0D2JGYX3F?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0D2JGYX3F",
+      "deal_snapshot": {
+        "asin": "B0D2JGYX3F",
+        "title": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates",
+        "price_usd": 199.0,
+        "reference_price_usd": 299.0,
+        "discount_pct": 33,
+        "price_cop": 825850,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0DKW9TJ23",
     "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
     "timestamp": "2026-12-11T16:43:27.087287+00:00",
