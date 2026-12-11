@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0DKW9TJ23",
+    "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
+    "timestamp": "2026-12-11T16:43:27.087287+00:00",
+    "timestamp_colombia": "2026-12-11T11:43:27.087287-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0DKW9TJ23",
+      "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 11.99,
+      "list_price_usd": 29.99,
+      "avg_90d_usd": 29.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.84,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71v1iegFUaL._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 29.99,
+      "discount_pct": 60.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 60.0,
+      "price_vs_90d_badge": "📉 60.0% más barato que su promedio de 90 días ($29.99 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 49592,
+      "shipping_cost_formatted": "+$11.95 USD (~$49.592 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 23.94,
+      "price_cop": 49758,
+      "price_cop_formatted": "$49.758 COP",
+      "total_landed_cop": 99351,
+      "total_landed_cop_formatted": "$99.351 COP",
+      "savings_usd": 18.0,
+      "savings_cop": 74700,
+      "savings_cop_formatted": "$74.700 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23",
+      "is_new_price_drop": true,
+      "previous_price_usd": 13.49,
+      "verified_at": "2026-12-11T16:40:25.140406+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)</b>\n📦 <b>Resident Evil 7 biohazard Gold Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$11.99 USD</b> (<i>~$49.758 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-60% OFF</b> · <b>Ahorras $18.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71v1iegFUaL._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)</b>\n📦 <b>Resident Evil 7 biohazard Gold Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$11.99 USD</b> (<i>~$49.758 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-60% OFF</b> · <b>Ahorras $18.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($11.99 USD)",
+                "url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 484,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797007408,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeRrHCgw1EvvjtLhHgfm6xTHWIQRigACuQ1rGxAD4ERYmRXsiYo8KwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADuQ1rGxAD4ER4",
+              "file_size": 1789,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeRrHCgw1EvvjtLhHgfm6xTHWIQRigACuQ1rGxAD4ERYmRXsiYo8KwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADuQ1rGxAD4ERy",
+              "file_size": 24487,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeRrHCgw1EvvjtLhHgfm6xTHWIQRigACuQ1rGxAD4ERYmRXsiYo8KwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADuQ1rGxAD4ER9",
+              "file_size": 95807,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeRrHCgw1EvvjtLhHgfm6xTHWIQRigACuQ1rGxAD4ERYmRXsiYo8KwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADuQ1rGxAD4ER-",
+              "file_size": 144526,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)\n📦 Resident Evil 7 biohazard Gold Edition - PlayStation 5\n\n💵 Precio Hoy: $11.99 USD (~$49.758 COP · TRM $4.150)\n📉 Más barato que antes: Antes $29.99 USD → Hoy -60% OFF · Ahorras $18.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 54,
+              "type": "bold"
+            },
+            {
+              "offset": 110,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 122,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 134,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 164,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 192,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 209,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 220,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 243,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 443,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 529,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 677,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 692,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 705,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($11.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0DKW9TJ23",
+        "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
+        "photo_url": "https://m.media-amazon.com/images/I/71v1iegFUaL._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)</b>\n📦 <b>Resident Evil 7 biohazard Gold Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$11.99 USD</b> (<i>~$49.758 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-60% OFF</b> · <b>Ahorras $18.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($11.99 USD)",
+                "url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23",
+        "deal_snapshot": {
+          "asin": "B0DKW9TJ23",
+          "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
+          "price_usd": 11.99,
+          "reference_price_usd": 29.99,
+          "discount_pct": 60,
+          "price_cop": 49758,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0DKW9TJ23",
+      "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
+      "photo_url": "https://m.media-amazon.com/images/I/71v1iegFUaL._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-60% OFF)</b>\n📦 <b>Resident Evil 7 biohazard Gold Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$11.99 USD</b> (<i>~$49.758 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-60% OFF</b> · <b>Ahorras $18.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($11.99 USD)",
+              "url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23",
+      "deal_snapshot": {
+        "asin": "B0DKW9TJ23",
+        "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
+        "price_usd": 11.99,
+        "reference_price_usd": 29.99,
+        "discount_pct": 60,
+        "price_cop": 49758,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0F3YXTMPF",
     "title": "Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)",
     "timestamp": "2026-12-11T12:53:32.761372+00:00",
@@ -31919,319 +32232,6 @@
       "deal_snapshot": {
         "asin": "B0DKWQ5WSZ",
         "title": "Resident Evil 3 - PlayStation 5",
-        "price_usd": 12.99,
-        "reference_price_usd": 29.99,
-        "discount_pct": 57,
-        "price_cop": 45410,
-        "trm_cop": 3495.77,
-        "ships_to_colombia": true,
-        "free_shipping_co": false,
-        "requires_locker": false,
-        "tax_free_colombia": true
-      }
-    }
-  },
-  {
-    "asin": "B0DKW9TJ23",
-    "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
-    "timestamp": "2026-12-01T08:03:44.673145+00:00",
-    "timestamp_colombia": "2026-12-01T03:03:44.673145-05:00",
-    "is_colombia_peak_hour": false,
-    "deal": {
-      "asin": "B0DKW9TJ23",
-      "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
-      "category": "Gaming",
-      "brand": "",
-      "price_usd": 12.99,
-      "list_price_usd": 29.99,
-      "avg_90d_usd": 29.99,
-      "ships_to_colombia": true,
-      "free_shipping_co": false,
-      "shipping_cost_usd": 11.95,
-      "requires_locker": false,
-      "rating": 4.84,
-      "reviews_count": 100,
-      "image_url": "https://m.media-amazon.com/images/I/71v1iegFUaL._AC_SL1200_.jpg",
-      "live_verified": true,
-      "detail_verified": true,
-      "has_buybox": true,
-      "delivery_country_confirmed": "CO",
-      "highlights": [
-        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
-        "Elegible para envío internacional AmazonGlobal hacia Colombia",
-        "Garantía de compra directa en Amazon.com"
-      ],
-      "reference_price_usd": 29.99,
-      "discount_pct": 56.7,
-      "cheaper_than_before": true,
-      "vs_avg_90d_pct": 56.7,
-      "price_vs_90d_badge": "📉 56.7% más barato que su promedio de 90 días ($29.99 USD)",
-      "trm_cop": 3495.77,
-      "tax_free_colombia": true,
-      "estimated_import_tax_usd": 0.0,
-      "shipping_cost_cop": 41774,
-      "shipping_cost_formatted": "+$11.95 USD (~$41.774 COP)",
-      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
-      "total_landed_usd": 24.94,
-      "price_cop": 45410,
-      "price_cop_formatted": "$45.410 COP",
-      "total_landed_cop": 87185,
-      "total_landed_cop_formatted": "$87.185 COP",
-      "savings_usd": 17.0,
-      "savings_cop": 59428,
-      "savings_cop_formatted": "$59.428 COP",
-      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
-      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
-      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
-      "approved_for_colombia": true,
-      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $22.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
-      "affiliate_url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23",
-      "is_new_price_drop": true,
-      "previous_price_usd": null,
-      "verified_at": "2026-12-01T08:00:32.691538+00:00",
-      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-57% OFF)</b>\n📦 <b>Resident Evil 7 biohazard Gold Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$12.99 USD</b> (<i>~$45.410 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-57% OFF</b> · <b>Ahorras $17.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $22.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "audited_by": "verificador-colombia-auditor"
-    },
-    "telegram": {
-      "channel": "telegram",
-      "mode": "live",
-      "status": "sent",
-      "token_configured": true,
-      "upload_mode": "rendered_pillepues_card",
-      "http_status": 200,
-      "api_method": "sendPhoto",
-      "payload": {
-        "chat_id": "@pillepues",
-        "photo": "https://m.media-amazon.com/images/I/71v1iegFUaL._AC_SL1200_.jpg",
-        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-57% OFF)</b>\n📦 <b>Resident Evil 7 biohazard Gold Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$12.99 USD</b> (<i>~$45.410 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-57% OFF</b> · <b>Ahorras $17.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $22.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($12.99 USD)",
-                "url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23"
-              }
-            ]
-          ]
-        }
-      },
-      "response": {
-        "ok": true,
-        "result": {
-          "message_id": 377,
-          "sender_chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "date": 1796112229,
-          "photo": [
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAXlrDn9kR1yhfPT3kg2EQsez5iJVoAACgAxrG_jHeERFiwqWsTeUOwEAAwIAA3MAAz0E",
-              "file_unique_id": "AQADgAxrG_jHeER4",
-              "file_size": 1790,
-              "width": 90,
-              "height": 90
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAXlrDn9kR1yhfPT3kg2EQsez5iJVoAACgAxrG_jHeERFiwqWsTeUOwEAAwIAA20AAz0E",
-              "file_unique_id": "AQADgAxrG_jHeERy",
-              "file_size": 24503,
-              "width": 320,
-              "height": 320
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAXlrDn9kR1yhfPT3kg2EQsez5iJVoAACgAxrG_jHeERFiwqWsTeUOwEAAwIAA3gAAz0E",
-              "file_unique_id": "AQADgAxrG_jHeER9",
-              "file_size": 95875,
-              "width": 800,
-              "height": 800
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAXlrDn9kR1yhfPT3kg2EQsez5iJVoAACgAxrG_jHeERFiwqWsTeUOwEAAwIAA3kAAz0E",
-              "file_unique_id": "AQADgAxrG_jHeER-",
-              "file_size": 144580,
-              "width": 1080,
-              "height": 1080
-            }
-          ],
-          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-57% OFF)\n📦 Resident Evil 7 biohazard Gold Edition - PlayStation 5\n\n💵 Precio Hoy: $12.99 USD (~$45.410 COP · TRM $3.496)\n📉 Más barato que antes: Antes $29.99 USD → Hoy -57% OFF · Ahorras $17.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $22.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
-          "caption_entities": [
-            {
-              "offset": 3,
-              "length": 44,
-              "type": "bold"
-            },
-            {
-              "offset": 51,
-              "length": 54,
-              "type": "bold"
-            },
-            {
-              "offset": 110,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 122,
-              "length": 10,
-              "type": "bold"
-            },
-            {
-              "offset": 134,
-              "length": 12,
-              "type": "italic"
-            },
-            {
-              "offset": 164,
-              "length": 21,
-              "type": "bold"
-            },
-            {
-              "offset": 192,
-              "length": 10,
-              "type": "strikethrough"
-            },
-            {
-              "offset": 209,
-              "length": 8,
-              "type": "bold"
-            },
-            {
-              "offset": 220,
-              "length": 18,
-              "type": "bold"
-            },
-            {
-              "offset": 243,
-              "length": 6,
-              "type": "bold"
-            },
-            {
-              "offset": 443,
-              "length": 10,
-              "type": "url"
-            },
-            {
-              "offset": 529,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 677,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 692,
-              "length": 10,
-              "type": "mention"
-            },
-            {
-              "offset": 705,
-              "length": 94,
-              "type": "italic"
-            }
-          ],
-          "reply_markup": {
-            "inline_keyboard": [
-              [
-                {
-                  "text": "🛒 Comprar en Amazon.com ($12.99 USD)",
-                  "url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-                }
-              ],
-              [
-                {
-                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23"
-                }
-              ]
-            ]
-          }
-        }
-      },
-      "card": {
-        "asin": "B0DKW9TJ23",
-        "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
-        "photo_url": "https://m.media-amazon.com/images/I/71v1iegFUaL._AC_SL1200_.jpg",
-        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-57% OFF)</b>\n📦 <b>Resident Evil 7 biohazard Gold Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$12.99 USD</b> (<i>~$45.410 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-57% OFF</b> · <b>Ahorras $17.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $22.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($12.99 USD)",
-                "url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23"
-              }
-            ]
-          ]
-        },
-        "affiliate_url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23",
-        "deal_snapshot": {
-          "asin": "B0DKW9TJ23",
-          "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
-          "price_usd": 12.99,
-          "reference_price_usd": 29.99,
-          "discount_pct": 57,
-          "price_cop": 45410,
-          "trm_cop": 3495.77,
-          "ships_to_colombia": true,
-          "free_shipping_co": false,
-          "requires_locker": false,
-          "tax_free_colombia": true
-        }
-      }
-    },
-    "telegram_card": {
-      "asin": "B0DKW9TJ23",
-      "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
-      "photo_url": "https://m.media-amazon.com/images/I/71v1iegFUaL._AC_SL1200_.jpg",
-      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-57% OFF)</b>\n📦 <b>Resident Evil 7 biohazard Gold Edition - PlayStation 5</b>\n\n💵 <b>Precio Hoy:</b> <b>$12.99 USD</b> (<i>~$45.410 COP</i> · TRM $3.496)\n📉 <b>Más barato que antes:</b> Antes <s>$29.99 USD</s> → Hoy <b>-57% OFF</b> · <b>Ahorras $17.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $22.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "parse_mode": "HTML",
-      "reply_markup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Comprar en Amazon.com ($12.99 USD)",
-              "url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-            }
-          ],
-          [
-            {
-              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23"
-            }
-          ]
-        ]
-      },
-      "affiliate_url": "https://www.amazon.com/dp/B0DKW9TJ23?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DKW9TJ23",
-      "deal_snapshot": {
-        "asin": "B0DKW9TJ23",
-        "title": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
         "price_usd": 12.99,
         "reference_price_usd": 29.99,
         "discount_pct": 57,
