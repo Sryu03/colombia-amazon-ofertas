@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0F5W7BQ2G",
+    "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
+    "timestamp": "2026-12-11T12:33:38.957823+00:00",
+    "timestamp_colombia": "2026-12-11T07:33:38.957823-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B0F5W7BQ2G",
+      "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 275.49,
+      "list_price_usd": 388.0,
+      "avg_90d_usd": 387.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.84,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61PwJJzOJ-L._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 387.99,
+      "discount_pct": 29.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 29.0,
+      "price_vs_90d_badge": "📉 29.0% más barato que su promedio de 90 días ($387.99 USD)",
+      "trm_cop": 3530.93,
+      "tax_free_colombia": false,
+      "estimated_import_tax_usd": 52.34,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 327.83,
+      "price_cop": 972736,
+      "price_cop_formatted": "$972.736 COP",
+      "total_landed_cop": 1157545,
+      "total_landed_cop_formatted": "$1.157.545 COP",
+      "savings_usd": 112.5,
+      "savings_cop": 397230,
+      "savings_cop_formatted": "$397.230 COP",
+      "tax_badge_co": "⚠️ Paga IVA Importación (> $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.",
+      "affiliate_url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G",
+      "is_new_price_drop": true,
+      "previous_price_usd": 288.0,
+      "verified_at": "2026-12-11T12:30:25.538553+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families + 12-Month Play Pass Bundle</b>\n\n💵 <b>Precio Hoy:</b> <b>$275.49 USD</b> (<i>~$972.736 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$387.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $112.50 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61PwJJzOJ-L._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families + 12-Month Play Pass Bundle</b>\n\n💵 <b>Precio Hoy:</b> <b>$275.49 USD</b> (<i>~$972.736 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$387.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $112.50 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($275.49 USD)",
+                "url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 482,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796992420,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeJrG-2kJBitbBYxMmmHkgnesUafzgACqAxrGxAD4EQAAaB4D-MuVpMBAAMCAANzAAM9BA",
+              "file_unique_id": "AQADqAxrGxAD4ER4",
+              "file_size": 2148,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeJrG-2kJBitbBYxMmmHkgnesUafzgACqAxrGxAD4EQAAaB4D-MuVpMBAAMCAANtAAM9BA",
+              "file_unique_id": "AQADqAxrGxAD4ERy",
+              "file_size": 27300,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeJrG-2kJBitbBYxMmmHkgnesUafzgACqAxrGxAD4EQAAaB4D-MuVpMBAAMCAAN4AAM9BA",
+              "file_unique_id": "AQADqAxrGxAD4ER9",
+              "file_size": 103140,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeJrG-2kJBitbBYxMmmHkgnesUafzgACqAxrGxAD4EQAAaB4D-MuVpMBAAMCAAN5AAM9BA",
+              "file_unique_id": "AQADqAxrGxAD4ER-",
+              "file_size": 151517,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-29% OFF)\n📦 Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle\n\n💵 Precio Hoy: $275.49 USD (~$972.736 COP · TRM $3.531)\n📉 Más barato que antes: Antes $387.99 USD → Hoy -29% OFF · Ahorras $112.50 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (> $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 87,
+              "type": "bold"
+            },
+            {
+              "offset": 137,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 149,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 162,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 193,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 221,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 239,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 250,
+              "length": 19,
+              "type": "bold"
+            },
+            {
+              "offset": 274,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 458,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 544,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 709,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 724,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 737,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($275.49 USD)",
+                  "url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0F5W7BQ2G",
+        "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
+        "photo_url": "https://m.media-amazon.com/images/I/61PwJJzOJ-L._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families + 12-Month Play Pass Bundle</b>\n\n💵 <b>Precio Hoy:</b> <b>$275.49 USD</b> (<i>~$972.736 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$387.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $112.50 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($275.49 USD)",
+                "url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G",
+        "deal_snapshot": {
+          "asin": "B0F5W7BQ2G",
+          "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
+          "price_usd": 275.49,
+          "reference_price_usd": 387.99,
+          "discount_pct": 29,
+          "price_cop": 972736,
+          "trm_cop": 3530.93,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": false
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0F5W7BQ2G",
+      "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
+      "photo_url": "https://m.media-amazon.com/images/I/61PwJJzOJ-L._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families + 12-Month Play Pass Bundle</b>\n\n💵 <b>Precio Hoy:</b> <b>$275.49 USD</b> (<i>~$972.736 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$387.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $112.50 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($275.49 USD)",
+              "url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G",
+      "deal_snapshot": {
+        "asin": "B0F5W7BQ2G",
+        "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
+        "price_usd": 275.49,
+        "reference_price_usd": 387.99,
+        "discount_pct": 29,
+        "price_cop": 972736,
+        "trm_cop": 3530.93,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": false
+      }
+    }
+  },
+  {
     "asin": "B0CRHCYHW3",
     "title": "Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escritorio Grande de 42.5 pulgadas con Cajón, Organizador de Escritorio de Madera y Acrílico de 2",
     "timestamp": "2026-12-11T11:23:30.925108+00:00",
@@ -1561,319 +1874,6 @@
         "free_shipping_co": false,
         "requires_locker": false,
         "tax_free_colombia": true
-      }
-    }
-  },
-  {
-    "asin": "B0F5W7BQ2G",
-    "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
-    "timestamp": "2026-12-11T02:23:20.196470+00:00",
-    "timestamp_colombia": "2026-12-10T21:23:20.196470-05:00",
-    "is_colombia_peak_hour": true,
-    "deal": {
-      "asin": "B0F5W7BQ2G",
-      "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
-      "category": "Gaming",
-      "brand": "",
-      "price_usd": 288.0,
-      "list_price_usd": 388.0,
-      "avg_90d_usd": 388.0,
-      "ships_to_colombia": true,
-      "free_shipping_co": true,
-      "shipping_cost_usd": 0.0,
-      "requires_locker": false,
-      "rating": 4.84,
-      "reviews_count": 100,
-      "image_url": "https://m.media-amazon.com/images/I/61PwJJzOJ-L._AC_SL1200_.jpg",
-      "live_verified": true,
-      "detail_verified": true,
-      "has_buybox": true,
-      "delivery_country_confirmed": "CO",
-      "highlights": [
-        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
-        "Elegible para envío internacional AmazonGlobal hacia Colombia",
-        "Garantía de compra directa en Amazon.com"
-      ],
-      "reference_price_usd": 388.0,
-      "discount_pct": 25.8,
-      "cheaper_than_before": true,
-      "vs_avg_90d_pct": 25.8,
-      "price_vs_90d_badge": "📉 25.8% más barato que su promedio de 90 días ($388.00 USD)",
-      "trm_cop": 3530.93,
-      "tax_free_colombia": false,
-      "estimated_import_tax_usd": 54.72,
-      "shipping_cost_cop": 0,
-      "shipping_cost_formatted": "GRATIS ($0 USD)",
-      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
-      "total_landed_usd": 342.72,
-      "price_cop": 1016908,
-      "price_cop_formatted": "$1.016.908 COP",
-      "total_landed_cop": 1210120,
-      "total_landed_cop_formatted": "$1.210.120 COP",
-      "savings_usd": 100.0,
-      "savings_cop": 353093,
-      "savings_cop_formatted": "$353.093 COP",
-      "tax_badge_co": "⚠️ Paga IVA Importación (> $200 USD)",
-      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
-      "deal_tier": "⚡ GRAN OFERTA",
-      "approved_for_colombia": true,
-      "colombia_tip": "Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.",
-      "affiliate_url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G",
-      "is_new_price_drop": true,
-      "previous_price_usd": null,
-      "verified_at": "2026-12-11T02:20:19.302100+00:00",
-      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-26% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families + 12-Month Play Pass Bundle</b>\n\n💵 <b>Precio Hoy:</b> <b>$288.00 USD</b> (<i>~$1.016.908 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$388.00 USD</s> → Hoy <b>-26% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "audited_by": "verificador-colombia-auditor"
-    },
-    "telegram": {
-      "channel": "telegram",
-      "mode": "live",
-      "status": "sent",
-      "token_configured": true,
-      "upload_mode": "rendered_pillepues_card",
-      "http_status": 200,
-      "api_method": "sendPhoto",
-      "payload": {
-        "chat_id": "@pillepues",
-        "photo": "https://m.media-amazon.com/images/I/61PwJJzOJ-L._AC_SL1200_.jpg",
-        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-26% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families + 12-Month Play Pass Bundle</b>\n\n💵 <b>Precio Hoy:</b> <b>$288.00 USD</b> (<i>~$1.016.908 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$388.00 USD</s> → Hoy <b>-26% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($288.00 USD)",
-                "url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G"
-              }
-            ]
-          ]
-        }
-      },
-      "response": {
-        "ok": true,
-        "result": {
-          "message_id": 476,
-          "sender_chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "date": 1796955802,
-          "photo": [
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdxrG16a4Je2oKdfFdhsZolZtWzjbQACAg5rGxm92UQTwIJnc_QjIQEAAwIAA3MAAz0E",
-              "file_unique_id": "AQADAg5rGxm92UR4",
-              "file_size": 2156,
-              "width": 90,
-              "height": 90
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdxrG16a4Je2oKdfFdhsZolZtWzjbQACAg5rGxm92UQTwIJnc_QjIQEAAwIAA20AAz0E",
-              "file_unique_id": "AQADAg5rGxm92URy",
-              "file_size": 27351,
-              "width": 320,
-              "height": 320
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdxrG16a4Je2oKdfFdhsZolZtWzjbQACAg5rGxm92UQTwIJnc_QjIQEAAwIAA3gAAz0E",
-              "file_unique_id": "AQADAg5rGxm92UR9",
-              "file_size": 103616,
-              "width": 800,
-              "height": 800
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAdxrG16a4Je2oKdfFdhsZolZtWzjbQACAg5rGxm92UQTwIJnc_QjIQEAAwIAA3kAAz0E",
-              "file_unique_id": "AQADAg5rGxm92UR-",
-              "file_size": 152223,
-              "width": 1080,
-              "height": 1080
-            }
-          ],
-          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-26% OFF)\n📦 Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle\n\n💵 Precio Hoy: $288.00 USD (~$1.016.908 COP · TRM $3.531)\n📉 Más barato que antes: Antes $388.00 USD → Hoy -26% OFF · Ahorras $100.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (> $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
-          "caption_entities": [
-            {
-              "offset": 3,
-              "length": 38,
-              "type": "bold"
-            },
-            {
-              "offset": 45,
-              "length": 87,
-              "type": "bold"
-            },
-            {
-              "offset": 137,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 149,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 162,
-              "length": 15,
-              "type": "italic"
-            },
-            {
-              "offset": 195,
-              "length": 21,
-              "type": "bold"
-            },
-            {
-              "offset": 223,
-              "length": 11,
-              "type": "strikethrough"
-            },
-            {
-              "offset": 241,
-              "length": 8,
-              "type": "bold"
-            },
-            {
-              "offset": 252,
-              "length": 19,
-              "type": "bold"
-            },
-            {
-              "offset": 276,
-              "length": 6,
-              "type": "bold"
-            },
-            {
-              "offset": 460,
-              "length": 10,
-              "type": "url"
-            },
-            {
-              "offset": 546,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 711,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 726,
-              "length": 10,
-              "type": "mention"
-            },
-            {
-              "offset": 739,
-              "length": 94,
-              "type": "italic"
-            }
-          ],
-          "reply_markup": {
-            "inline_keyboard": [
-              [
-                {
-                  "text": "🛒 Comprar en Amazon.com ($288.00 USD)",
-                  "url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-                }
-              ],
-              [
-                {
-                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G"
-                }
-              ]
-            ]
-          }
-        }
-      },
-      "card": {
-        "asin": "B0F5W7BQ2G",
-        "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
-        "photo_url": "https://m.media-amazon.com/images/I/61PwJJzOJ-L._AC_SL1200_.jpg",
-        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-26% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families + 12-Month Play Pass Bundle</b>\n\n💵 <b>Precio Hoy:</b> <b>$288.00 USD</b> (<i>~$1.016.908 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$388.00 USD</s> → Hoy <b>-26% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($288.00 USD)",
-                "url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G"
-              }
-            ]
-          ]
-        },
-        "affiliate_url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G",
-        "deal_snapshot": {
-          "asin": "B0F5W7BQ2G",
-          "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
-          "price_usd": 288.0,
-          "reference_price_usd": 388.0,
-          "discount_pct": 26,
-          "price_cop": 1016908,
-          "trm_cop": 3530.93,
-          "ships_to_colombia": true,
-          "free_shipping_co": true,
-          "requires_locker": false,
-          "tax_free_colombia": false
-        }
-      }
-    },
-    "telegram_card": {
-      "asin": "B0F5W7BQ2G",
-      "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
-      "photo_url": "https://m.media-amazon.com/images/I/61PwJJzOJ-L._AC_SL1200_.jpg",
-      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-26% OFF)</b>\n📦 <b>Nex Playground - The Active Play System for Kids &amp; Families + 12-Month Play Pass Bundle</b>\n\n💵 <b>Precio Hoy:</b> <b>$288.00 USD</b> (<i>~$1.016.908 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$388.00 USD</s> → Hoy <b>-26% OFF</b> · <b>Ahorras $100.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "parse_mode": "HTML",
-      "reply_markup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Comprar en Amazon.com ($288.00 USD)",
-              "url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-            }
-          ],
-          [
-            {
-              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G"
-            }
-          ]
-        ]
-      },
-      "affiliate_url": "https://www.amazon.com/dp/B0F5W7BQ2G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F5W7BQ2G",
-      "deal_snapshot": {
-        "asin": "B0F5W7BQ2G",
-        "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
-        "price_usd": 288.0,
-        "reference_price_usd": 388.0,
-        "discount_pct": 26,
-        "price_cop": 1016908,
-        "trm_cop": 3530.93,
-        "ships_to_colombia": true,
-        "free_shipping_co": true,
-        "requires_locker": false,
-        "tax_free_colombia": false
       }
     }
   },
