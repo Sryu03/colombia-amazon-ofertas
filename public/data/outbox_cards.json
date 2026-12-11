@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0F3YXTMPF",
+    "title": "Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)",
+    "timestamp": "2026-12-11T12:53:32.761372+00:00",
+    "timestamp_colombia": "2026-12-11T07:53:32.761372-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B0F3YXTMPF",
+      "title": "Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 18.99,
+      "list_price_usd": 26.99,
+      "avg_90d_usd": 26.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.84,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/81Cox3ZdaoL._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 26.99,
+      "discount_pct": 29.6,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 29.6,
+      "price_vs_90d_badge": "📉 29.6% más barato que su promedio de 90 días ($26.99 USD)",
+      "trm_cop": 3530.93,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42195,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.195 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 30.94,
+      "price_cop": 67052,
+      "price_cop_formatted": "$67.052 COP",
+      "total_landed_cop": 109247,
+      "total_landed_cop_formatted": "$109.247 COP",
+      "savings_usd": 8.0,
+      "savings_cop": 28247,
+      "savings_cop_formatted": "$28.247 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0F3YXTMPF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F3YXTMPF",
+      "is_new_price_drop": true,
+      "previous_price_usd": 26.99,
+      "verified_at": "2026-12-11T12:50:25.837785+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-30% OFF)</b>\n📦 <b>Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)</b>\n\n💵 <b>Precio Hoy:</b> <b>$18.99 USD</b> (<i>~$67.052 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$26.99 USD</s> → Hoy <b>-30% OFF</b> · <b>Ahorras $8.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/81Cox3ZdaoL._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-30% OFF)</b>\n📦 <b>Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)</b>\n\n💵 <b>Precio Hoy:</b> <b>$18.99 USD</b> (<i>~$67.052 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$26.99 USD</s> → Hoy <b>-30% OFF</b> · <b>Ahorras $8.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($18.99 USD)",
+                "url": "https://www.amazon.com/dp/B0F3YXTMPF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F3YXTMPF"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 483,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796993615,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeNrG_JOTNzvlz9ZJx1GVSDzhIdaPQACqwxrGxAD4ERVFszCqaS8uQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADqwxrGxAD4ER4",
+              "file_size": 2176,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeNrG_JOTNzvlz9ZJx1GVSDzhIdaPQACqwxrGxAD4ERVFszCqaS8uQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADqwxrGxAD4ERy",
+              "file_size": 31819,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeNrG_JOTNzvlz9ZJx1GVSDzhIdaPQACqwxrGxAD4ERVFszCqaS8uQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADqwxrGxAD4ER9",
+              "file_size": 141333,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeNrG_JOTNzvlz9ZJx1GVSDzhIdaPQACqwxrGxAD4ERVFszCqaS8uQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADqwxrGxAD4ER-",
+              "file_size": 221244,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-30% OFF)\n📦 Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)\n\n💵 Precio Hoy: $18.99 USD (~$67.052 COP · TRM $3.531)\n📉 Más barato que antes: Antes $26.99 USD → Hoy -30% OFF · Ahorras $8.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 151,
+              "type": "bold"
+            },
+            {
+              "offset": 201,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 213,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 225,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 255,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 283,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 300,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 311,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 333,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 533,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 619,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 767,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 782,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 795,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($18.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0F3YXTMPF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F3YXTMPF"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0F3YXTMPF",
+        "title": "Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)",
+        "photo_url": "https://m.media-amazon.com/images/I/81Cox3ZdaoL._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-30% OFF)</b>\n📦 <b>Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)</b>\n\n💵 <b>Precio Hoy:</b> <b>$18.99 USD</b> (<i>~$67.052 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$26.99 USD</s> → Hoy <b>-30% OFF</b> · <b>Ahorras $8.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($18.99 USD)",
+                "url": "https://www.amazon.com/dp/B0F3YXTMPF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F3YXTMPF"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0F3YXTMPF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F3YXTMPF",
+        "deal_snapshot": {
+          "asin": "B0F3YXTMPF",
+          "title": "Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)",
+          "price_usd": 18.99,
+          "reference_price_usd": 26.99,
+          "discount_pct": 30,
+          "price_cop": 67052,
+          "trm_cop": 3530.93,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0F3YXTMPF",
+      "title": "Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)",
+      "photo_url": "https://m.media-amazon.com/images/I/81Cox3ZdaoL._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-30% OFF)</b>\n📦 <b>Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)</b>\n\n💵 <b>Precio Hoy:</b> <b>$18.99 USD</b> (<i>~$67.052 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$26.99 USD</s> → Hoy <b>-30% OFF</b> · <b>Ahorras $8.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $16.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($18.99 USD)",
+              "url": "https://www.amazon.com/dp/B0F3YXTMPF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F3YXTMPF"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0F3YXTMPF?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F3YXTMPF",
+      "deal_snapshot": {
+        "asin": "B0F3YXTMPF",
+        "title": "Game Traveler Deluxe - Funda de viaje con licencia para Nintendo Switch, Nintendo Switch 2, OLED, color negro mediano - R.D.S. INDUSTRIES, INC. (NS230)",
+        "price_usd": 18.99,
+        "reference_price_usd": 26.99,
+        "discount_pct": 30,
+        "price_cop": 67052,
+        "trm_cop": 3530.93,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0F5W7BQ2G",
     "title": "Nex Playground - The Active Play System for Kids & Families + 12-Month Play Pass Bundle",
     "timestamp": "2026-12-11T12:33:38.957823+00:00",
