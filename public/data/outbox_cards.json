@@ -1,5 +1,944 @@
 [
   {
+    "asin": "B0C6Y8NYK1",
+    "title": "Revestimientos para freidora de aire desechables, accesorios para freidoras",
+    "timestamp": "2026-12-11T10:53:46.388040+00:00",
+    "timestamp_colombia": "2026-12-11T05:53:46.388040-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0C6Y8NYK1",
+      "title": "Revestimientos para freidora de aire desechables, accesorios para freidoras",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 9.98,
+      "list_price_usd": 16.99,
+      "avg_90d_usd": 16.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/81j+CmE0rWL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 16.99,
+      "discount_pct": 41.3,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 41.3,
+      "price_vs_90d_badge": "📉 41.3% más barato que su promedio de 90 días ($16.99 USD)",
+      "trm_cop": 3530.93,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42195,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.195 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 21.93,
+      "price_cop": 35239,
+      "price_cop_formatted": "$35.239 COP",
+      "total_landed_cop": 77433,
+      "total_landed_cop_formatted": "$77.433 COP",
+      "savings_usd": 7.01,
+      "savings_cop": 24752,
+      "savings_cop_formatted": "$24.752 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0C6Y8NYK1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0C6Y8NYK1",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-11T10:50:24.755760+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)</b>\n📦 <b>Revestimientos para freidora de aire desechables, accesorios para freidoras</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.98 USD</b> (<i>~$35.239 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$16.99 USD</s> → Hoy <b>-41% OFF</b> · <b>Ahorras $7.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/81j+CmE0rWL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)</b>\n📦 <b>Revestimientos para freidora de aire desechables, accesorios para freidoras</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.98 USD</b> (<i>~$35.239 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$16.99 USD</s> → Hoy <b>-41% OFF</b> · <b>Ahorras $7.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.98 USD)",
+                "url": "https://www.amazon.com/dp/B0C6Y8NYK1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0C6Y8NYK1"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 480,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796986430,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeBrG9Y-kfUkDNNcX4SssVz7ubOAQgACOQ1rGxAD2ER6bnJqZ54ULQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADOQ1rGxAD2ER4",
+              "file_size": 1867,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeBrG9Y-kfUkDNNcX4SssVz7ubOAQgACOQ1rGxAD2ER6bnJqZ54ULQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADOQ1rGxAD2ERy",
+              "file_size": 27434,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeBrG9Y-kfUkDNNcX4SssVz7ubOAQgACOQ1rGxAD2ER6bnJqZ54ULQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADOQ1rGxAD2ER9",
+              "file_size": 111088,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeBrG9Y-kfUkDNNcX4SssVz7ubOAQgACOQ1rGxAD2ER6bnJqZ54ULQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADOQ1rGxAD2ER-",
+              "file_size": 164929,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)\n📦 Revestimientos para freidora de aire desechables, accesorios para freidoras\n\n💵 Precio Hoy: $9.98 USD (~$35.239 COP · TRM $3.531)\n📉 Más barato que antes: Antes $16.99 USD → Hoy -41% OFF · Ahorras $7.01 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 75,
+              "type": "bold"
+            },
+            {
+              "offset": 131,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 143,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 154,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 184,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 212,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 229,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 240,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 262,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 462,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 548,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 696,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 711,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 724,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($9.98 USD)",
+                  "url": "https://www.amazon.com/dp/B0C6Y8NYK1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0C6Y8NYK1"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0C6Y8NYK1",
+        "title": "Revestimientos para freidora de aire desechables, accesorios para freidoras",
+        "photo_url": "https://m.media-amazon.com/images/I/81j+CmE0rWL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)</b>\n📦 <b>Revestimientos para freidora de aire desechables, accesorios para freidoras</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.98 USD</b> (<i>~$35.239 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$16.99 USD</s> → Hoy <b>-41% OFF</b> · <b>Ahorras $7.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.98 USD)",
+                "url": "https://www.amazon.com/dp/B0C6Y8NYK1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0C6Y8NYK1"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0C6Y8NYK1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0C6Y8NYK1",
+        "deal_snapshot": {
+          "asin": "B0C6Y8NYK1",
+          "title": "Revestimientos para freidora de aire desechables, accesorios para freidoras",
+          "price_usd": 9.98,
+          "reference_price_usd": 16.99,
+          "discount_pct": 41,
+          "price_cop": 35239,
+          "trm_cop": 3530.93,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0C6Y8NYK1",
+      "title": "Revestimientos para freidora de aire desechables, accesorios para freidoras",
+      "photo_url": "https://m.media-amazon.com/images/I/81j+CmE0rWL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-41% OFF)</b>\n📦 <b>Revestimientos para freidora de aire desechables, accesorios para freidoras</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.98 USD</b> (<i>~$35.239 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$16.99 USD</s> → Hoy <b>-41% OFF</b> · <b>Ahorras $7.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($9.98 USD)",
+              "url": "https://www.amazon.com/dp/B0C6Y8NYK1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0C6Y8NYK1"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0C6Y8NYK1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0C6Y8NYK1",
+      "deal_snapshot": {
+        "asin": "B0C6Y8NYK1",
+        "title": "Revestimientos para freidora de aire desechables, accesorios para freidoras",
+        "price_usd": 9.98,
+        "reference_price_usd": 16.99,
+        "discount_pct": 41,
+        "price_cop": 35239,
+        "trm_cop": 3530.93,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0FB7RPM1G",
+    "title": "STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano",
+    "timestamp": "2026-12-11T10:53:41.574390+00:00",
+    "timestamp_colombia": "2026-12-11T05:53:41.574390-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0FB7RPM1G",
+      "title": "STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 20.0,
+      "list_price_usd": 40.0,
+      "avg_90d_usd": 40.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51HRm3dHMhL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 40.0,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($40.00 USD)",
+      "trm_cop": 3530.93,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42195,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.195 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 31.95,
+      "price_cop": 70619,
+      "price_cop_formatted": "$70.619 COP",
+      "total_landed_cop": 112813,
+      "total_landed_cop_formatted": "$112.813 COP",
+      "savings_usd": 20.0,
+      "savings_cop": 70619,
+      "savings_cop_formatted": "$70.619 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0FB7RPM1G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FB7RPM1G",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-11T10:50:24.755760+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$70.619 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51HRm3dHMhL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$70.619 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                "url": "https://www.amazon.com/dp/B0FB7RPM1G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FB7RPM1G"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 479,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796986426,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAd9rG9Y5Bu9imY9VGm9eD0l-forExgACOA1rGxAD2ERc3JSOOmU83QEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADOA1rGxAD2ER4",
+              "file_size": 1607,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAd9rG9Y5Bu9imY9VGm9eD0l-forExgACOA1rGxAD2ERc3JSOOmU83QEAAwIAA20AAz0E",
+              "file_unique_id": "AQADOA1rGxAD2ERy",
+              "file_size": 20547,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAd9rG9Y5Bu9imY9VGm9eD0l-forExgACOA1rGxAD2ERc3JSOOmU83QEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADOA1rGxAD2ER9",
+              "file_size": 79264,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAd9rG9Y5Bu9imY9VGm9eD0l-forExgACOA1rGxAD2ERc3JSOOmU83QEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADOA1rGxAD2ER-",
+              "file_size": 114544,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano\n\n💵 Precio Hoy: $20.00 USD (~$70.619 COP · TRM $3.531)\n📉 Más barato que antes: Antes $40.00 USD → Hoy -50% OFF · Ahorras $20.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 61,
+              "type": "bold"
+            },
+            {
+              "offset": 117,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 129,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 141,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 171,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 199,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 216,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 227,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 250,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 450,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 536,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 684,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 699,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 712,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                  "url": "https://www.amazon.com/dp/B0FB7RPM1G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FB7RPM1G"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0FB7RPM1G",
+        "title": "STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano",
+        "photo_url": "https://m.media-amazon.com/images/I/51HRm3dHMhL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$70.619 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                "url": "https://www.amazon.com/dp/B0FB7RPM1G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FB7RPM1G"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0FB7RPM1G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FB7RPM1G",
+        "deal_snapshot": {
+          "asin": "B0FB7RPM1G",
+          "title": "STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano",
+          "price_usd": 20.0,
+          "reference_price_usd": 40.0,
+          "discount_pct": 50,
+          "price_cop": 70619,
+          "trm_cop": 3530.93,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0FB7RPM1G",
+      "title": "STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano",
+      "photo_url": "https://m.media-amazon.com/images/I/51HRm3dHMhL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$70.619 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+              "url": "https://www.amazon.com/dp/B0FB7RPM1G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FB7RPM1G"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0FB7RPM1G?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0FB7RPM1G",
+      "deal_snapshot": {
+        "asin": "B0FB7RPM1G",
+        "title": "STANLEY Quencher H2.0 Flow State - Vaso de 30 onzas, arándano",
+        "price_usd": 20.0,
+        "reference_price_usd": 40.0,
+        "discount_pct": 50,
+        "price_cop": 70619,
+        "trm_cop": 3530.93,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0H48DW4T8",
+    "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral",
+    "timestamp": "2026-12-11T10:53:39.570816+00:00",
+    "timestamp_colombia": "2026-12-11T05:53:39.570816-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0H48DW4T8",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 22.5,
+      "list_price_usd": 45.0,
+      "avg_90d_usd": 45.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51Zahtt+stL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 45.0,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($45.00 USD)",
+      "trm_cop": 3530.93,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 42195,
+      "shipping_cost_formatted": "+$11.95 USD (~$42.195 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 34.45,
+      "price_cop": 79446,
+      "price_cop_formatted": "$79.446 COP",
+      "total_landed_cop": 121641,
+      "total_landed_cop_formatted": "$121.641 COP",
+      "savings_usd": 22.5,
+      "savings_cop": 79446,
+      "savings_cop_formatted": "$79.446 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0H48DW4T8?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48DW4T8",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-11T10:50:24.755760+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$79.446 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51Zahtt+stL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$79.446 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                "url": "https://www.amazon.com/dp/B0H48DW4T8?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48DW4T8"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 478,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796986421,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAd5rG9Y1kqQIwyMFxQ3myVV5HCo2gAACNw1rGxAD2EShU2ivW1YgcQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADNw1rGxAD2ER4",
+              "file_size": 1561,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAd5rG9Y1kqQIwyMFxQ3myVV5HCo2gAACNw1rGxAD2EShU2ivW1YgcQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADNw1rGxAD2ERy",
+              "file_size": 20467,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAd5rG9Y1kqQIwyMFxQ3myVV5HCo2gAACNw1rGxAD2EShU2ivW1YgcQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADNw1rGxAD2ER9",
+              "file_size": 79354,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAd5rG9Y1kqQIwyMFxQ3myVV5HCo2gAACNw1rGxAD2EShU2ivW1YgcQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADNw1rGxAD2ER-",
+              "file_size": 114431,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral\n\n💵 Precio Hoy: $22.50 USD (~$79.446 COP · TRM $3.531)\n📉 Más barato que antes: Antes $45.00 USD → Hoy -50% OFF · Ahorras $22.50 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 62,
+              "type": "bold"
+            },
+            {
+              "offset": 118,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 130,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 142,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 172,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 200,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 217,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 228,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 251,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 451,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 537,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 685,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 700,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 713,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                  "url": "https://www.amazon.com/dp/B0H48DW4T8?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48DW4T8"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0H48DW4T8",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral",
+        "photo_url": "https://m.media-amazon.com/images/I/51Zahtt+stL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$79.446 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                "url": "https://www.amazon.com/dp/B0H48DW4T8?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48DW4T8"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0H48DW4T8?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48DW4T8",
+        "deal_snapshot": {
+          "asin": "B0H48DW4T8",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral",
+          "price_usd": 22.5,
+          "reference_price_usd": 45.0,
+          "discount_pct": 50,
+          "price_cop": 79446,
+          "trm_cop": 3530.93,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0H48DW4T8",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral",
+      "photo_url": "https://m.media-amazon.com/images/I/51Zahtt+stL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$79.446 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+              "url": "https://www.amazon.com/dp/B0H48DW4T8?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48DW4T8"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0H48DW4T8?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48DW4T8",
+      "deal_snapshot": {
+        "asin": "B0H48DW4T8",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Sunset Spiral",
+        "price_usd": 22.5,
+        "reference_price_usd": 45.0,
+        "discount_pct": 50,
+        "price_cop": 79446,
+        "trm_cop": 3530.93,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B004YAVF8I",
     "title": "Logitech Ratón inalámbrico ambidiestro compacto M185 de 2,4 GHz - Gris",
     "timestamp": "2026-12-11T08:33:05.745327+00:00",
