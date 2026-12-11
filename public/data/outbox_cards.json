@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B0CRHCYHW3",
+    "title": "Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escritorio Grande de 42.5 pulgadas con Cajón, Organizador de Escritorio de Madera y Acrílico de 2",
+    "timestamp": "2026-12-11T11:23:30.925108+00:00",
+    "timestamp_colombia": "2026-12-11T06:23:30.925108-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CRHCYHW3",
+      "title": "Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escritorio Grande de 42.5 pulgadas con Cajón, Organizador de Escritorio de Madera y Acrílico de 2",
+      "category": "Computadores",
+      "brand": "",
+      "price_usd": 79.98,
+      "list_price_usd": 99.99,
+      "avg_90d_usd": 99.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71UugQ8-r9L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 99.99,
+      "discount_pct": 20.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 20.0,
+      "price_vs_90d_badge": "📉 20.0% más barato que su promedio de 90 días ($99.99 USD)",
+      "trm_cop": 3530.93,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 79.98,
+      "price_cop": 282404,
+      "price_cop_formatted": "$282.404 COP",
+      "total_landed_cop": 282404,
+      "total_landed_cop_formatted": "$282.404 COP",
+      "savings_usd": 20.01,
+      "savings_cop": 70654,
+      "savings_cop_formatted": "$70.654 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0CRHCYHW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CRHCYHW3",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-11T11:20:20.848142+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escrito...</b>\n\n💵 <b>Precio Hoy:</b> <b>$79.98 USD</b> (<i>~$282.404 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$99.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $20.01 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71UugQ8-r9L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escrito...</b>\n\n💵 <b>Precio Hoy:</b> <b>$79.98 USD</b> (<i>~$282.404 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$99.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $20.01 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($79.98 USD)",
+                "url": "https://www.amazon.com/dp/B0CRHCYHW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CRHCYHW3"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 481,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1796988212,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeFrG9002L1knG6wDaiVV6GGkUUmcAACogxrGxAD4ESVkkqOR_rAcwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADogxrGxAD4ER4",
+              "file_size": 2025,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeFrG9002L1knG6wDaiVV6GGkUUmcAACogxrGxAD4ESVkkqOR_rAcwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADogxrGxAD4ERy",
+              "file_size": 28489,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeFrG9002L1knG6wDaiVV6GGkUUmcAACogxrGxAD4ESVkkqOR_rAcwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADogxrGxAD4ER9",
+              "file_size": 112813,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAeFrG9002L1knG6wDaiVV6GGkUUmcAACogxrGxAD4ESVkkqOR_rAcwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADogxrGxAD4ER-",
+              "file_size": 174404,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-20% OFF)\n📦 Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escrito...\n\n💵 Precio Hoy: $79.98 USD (~$282.404 COP · TRM $3.531)\n📉 Más barato que antes: Antes $99.99 USD → Hoy -20% OFF · Ahorras $20.01 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 113,
+              "type": "bold"
+            },
+            {
+              "offset": 163,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 175,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 187,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 218,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 246,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 263,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 274,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 297,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 479,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 501,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 695,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 710,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 723,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($79.98 USD)",
+                  "url": "https://www.amazon.com/dp/B0CRHCYHW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CRHCYHW3"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CRHCYHW3",
+        "title": "Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escritorio Grande de 42.5 pulgadas con Cajón, Organizador de Escritorio de Madera y Acrílico de 2",
+        "photo_url": "https://m.media-amazon.com/images/I/71UugQ8-r9L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escrito...</b>\n\n💵 <b>Precio Hoy:</b> <b>$79.98 USD</b> (<i>~$282.404 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$99.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $20.01 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($79.98 USD)",
+                "url": "https://www.amazon.com/dp/B0CRHCYHW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CRHCYHW3"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CRHCYHW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CRHCYHW3",
+        "deal_snapshot": {
+          "asin": "B0CRHCYHW3",
+          "title": "Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escritorio Grande de 42.5 pulgadas con Cajón, Organizador de Escritorio de Madera y Acrílico de 2",
+          "price_usd": 79.98,
+          "reference_price_usd": 99.99,
+          "discount_pct": 20,
+          "price_cop": 282404,
+          "trm_cop": 3530.93,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CRHCYHW3",
+      "title": "Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escritorio Grande de 42.5 pulgadas con Cajón, Organizador de Escritorio de Madera y Acrílico de 2",
+      "photo_url": "https://m.media-amazon.com/images/I/71UugQ8-r9L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escrito...</b>\n\n💵 <b>Precio Hoy:</b> <b>$79.98 USD</b> (<i>~$282.404 COP</i> · TRM $3.531)\n📉 <b>Más barato que antes:</b> Antes <s>$99.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $20.01 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($79.98 USD)",
+              "url": "https://www.amazon.com/dp/B0CRHCYHW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CRHCYHW3"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CRHCYHW3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CRHCYHW3",
+      "deal_snapshot": {
+        "asin": "B0CRHCYHW3",
+        "title": "Fenge Soporte para Monitor, Elevador de Monitor Doble, Soporte Elevador para Monitor de Computadora de Escritorio Grande de 42.5 pulgadas con Cajón, Organizador de Escritorio de Madera y Acrílico de 2",
+        "price_usd": 79.98,
+        "reference_price_usd": 99.99,
+        "discount_pct": 20,
+        "price_cop": 282404,
+        "trm_cop": 3530.93,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0C6Y8NYK1",
     "title": "Revestimientos para freidora de aire desechables, accesorios para freidoras",
     "timestamp": "2026-12-11T10:53:46.388040+00:00",
