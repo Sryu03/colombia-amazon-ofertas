@@ -1,5 +1,1570 @@
 [
   {
+    "asin": "B0H48P8N36",
+    "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone",
+    "timestamp": "2026-12-12T11:33:55.905364+00:00",
+    "timestamp_colombia": "2026-12-12T06:33:55.905364-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0H48P8N36",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 17.5,
+      "list_price_usd": 35.0,
+      "avg_90d_usd": 35.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51VTLcFcH7L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 35.0,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($35.00 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 49592,
+      "shipping_cost_formatted": "+$11.95 USD (~$49.592 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 29.45,
+      "price_cop": 72625,
+      "price_cop_formatted": "$72.625 COP",
+      "total_landed_cop": 122218,
+      "total_landed_cop_formatted": "$122.218 COP",
+      "savings_usd": 17.5,
+      "savings_cop": 72625,
+      "savings_cop_formatted": "$72.625 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $17.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0H48P8N36?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48P8N36",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-12T11:30:26.924464+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$17.50 USD</b> (<i>~$72.625 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$35.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $17.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $17.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51VTLcFcH7L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$17.50 USD</b> (<i>~$72.625 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$35.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $17.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $17.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($17.50 USD)",
+                "url": "https://www.amazon.com/dp/B0H48P8N36?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48P8N36"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 500,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797075239,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfRrHTEnVb2FMlBAIuv-GAsqL_FURAACIA5rGxAD6EThs0Yfy9JNZQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADIA5rGxAD6ER4",
+              "file_size": 1539,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfRrHTEnVb2FMlBAIuv-GAsqL_FURAACIA5rGxAD6EThs0Yfy9JNZQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADIA5rGxAD6ERy",
+              "file_size": 20592,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfRrHTEnVb2FMlBAIuv-GAsqL_FURAACIA5rGxAD6EThs0Yfy9JNZQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADIA5rGxAD6ER9",
+              "file_size": 79190,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfRrHTEnVb2FMlBAIuv-GAsqL_FURAACIA5rGxAD6EThs0Yfy9JNZQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADIA5rGxAD6ER-",
+              "file_size": 114610,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone\n\n💵 Precio Hoy: $17.50 USD (~$72.625 COP · TRM $4.150)\n📉 Más barato que antes: Antes $35.00 USD → Hoy -50% OFF · Ahorras $17.50 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $17.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 65,
+              "type": "bold"
+            },
+            {
+              "offset": 121,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 133,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 145,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 175,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 203,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 220,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 231,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 254,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 454,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 540,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 688,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 703,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 716,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($17.50 USD)",
+                  "url": "https://www.amazon.com/dp/B0H48P8N36?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48P8N36"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0H48P8N36",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone",
+        "photo_url": "https://m.media-amazon.com/images/I/51VTLcFcH7L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$17.50 USD</b> (<i>~$72.625 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$35.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $17.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $17.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($17.50 USD)",
+                "url": "https://www.amazon.com/dp/B0H48P8N36?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48P8N36"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0H48P8N36?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48P8N36",
+        "deal_snapshot": {
+          "asin": "B0H48P8N36",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone",
+          "price_usd": 17.5,
+          "reference_price_usd": 35.0,
+          "discount_pct": 50,
+          "price_cop": 72625,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0H48P8N36",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone",
+      "photo_url": "https://m.media-amazon.com/images/I/51VTLcFcH7L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$17.50 USD</b> (<i>~$72.625 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$35.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $17.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $17.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($17.50 USD)",
+              "url": "https://www.amazon.com/dp/B0H48P8N36?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48P8N36"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0H48P8N36?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H48P8N36",
+      "deal_snapshot": {
+        "asin": "B0H48P8N36",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone",
+        "price_usd": 17.5,
+        "reference_price_usd": 35.0,
+        "discount_pct": 50,
+        "price_cop": 72625,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0H47ZFKG9",
+    "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
+    "timestamp": "2026-12-12T11:33:51.877643+00:00",
+    "timestamp_colombia": "2026-12-12T06:33:51.877643-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0H47ZFKG9",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 20.0,
+      "list_price_usd": 40.0,
+      "avg_90d_usd": 39.98,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/31XFSZ-63eL._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 39.98,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($39.98 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 49592,
+      "shipping_cost_formatted": "+$11.95 USD (~$49.592 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 31.95,
+      "price_cop": 83000,
+      "price_cop_formatted": "$83.000 COP",
+      "total_landed_cop": 132592,
+      "total_landed_cop_formatted": "$132.592 COP",
+      "savings_usd": 19.98,
+      "savings_cop": 82917,
+      "savings_cop_formatted": "$82.917 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9",
+      "is_new_price_drop": true,
+      "previous_price_usd": 30.0,
+      "verified_at": "2026-12-12T11:30:26.924464+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$83.000 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$39.98 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $19.98 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/31XFSZ-63eL._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$83.000 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$39.98 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $19.98 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                "url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 499,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797075235,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfNrHTEjJKZHpId06F7fuQz46ws6MwACHw5rGxAD6ET0asJ8nRQOhQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADHw5rGxAD6ER4",
+              "file_size": 1509,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfNrHTEjJKZHpId06F7fuQz46ws6MwACHw5rGxAD6ET0asJ8nRQOhQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADHw5rGxAD6ERy",
+              "file_size": 19910,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfNrHTEjJKZHpId06F7fuQz46ws6MwACHw5rGxAD6ET0asJ8nRQOhQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADHw5rGxAD6ER9",
+              "file_size": 77446,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfNrHTEjJKZHpId06F7fuQz46ws6MwACHw5rGxAD6ET0asJ8nRQOhQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADHw5rGxAD6ER-",
+              "file_size": 111724,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne\n\n💵 Precio Hoy: $20.00 USD (~$83.000 COP · TRM $4.150)\n📉 Más barato que antes: Antes $39.98 USD → Hoy -50% OFF · Ahorras $19.98 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 58,
+              "type": "bold"
+            },
+            {
+              "offset": 114,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 126,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 138,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 168,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 196,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 213,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 224,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 247,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 447,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 533,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 681,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 696,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 709,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                  "url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0H47ZFKG9",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
+        "photo_url": "https://m.media-amazon.com/images/I/31XFSZ-63eL._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$83.000 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$39.98 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $19.98 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                "url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9",
+        "deal_snapshot": {
+          "asin": "B0H47ZFKG9",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
+          "price_usd": 20.0,
+          "reference_price_usd": 39.98,
+          "discount_pct": 50,
+          "price_cop": 83000,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0H47ZFKG9",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
+      "photo_url": "https://m.media-amazon.com/images/I/31XFSZ-63eL._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$83.000 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$39.98 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $19.98 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+              "url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9",
+      "deal_snapshot": {
+        "asin": "B0H47ZFKG9",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
+        "price_usd": 20.0,
+        "reference_price_usd": 39.98,
+        "discount_pct": 50,
+        "price_cop": 83000,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0CP9YBWMG",
+    "title": "STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0",
+    "timestamp": "2026-12-12T11:33:47.528660+00:00",
+    "timestamp_colombia": "2026-12-12T06:33:47.528660-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CP9YBWMG",
+      "title": "STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 20.0,
+      "list_price_usd": 40.0,
+      "avg_90d_usd": 40.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51eyeg7R2gL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 40.0,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($40.00 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 49592,
+      "shipping_cost_formatted": "+$11.95 USD (~$49.592 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 31.95,
+      "price_cop": 83000,
+      "price_cop_formatted": "$83.000 COP",
+      "total_landed_cop": 132592,
+      "total_landed_cop_formatted": "$132.592 COP",
+      "savings_usd": 20.0,
+      "savings_cop": 83000,
+      "savings_cop_formatted": "$83.000 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0CP9YBWMG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9YBWMG",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-12T11:30:26.924464+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$83.000 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51eyeg7R2gL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$83.000 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                "url": "https://www.amazon.com/dp/B0CP9YBWMG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9YBWMG"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 498,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797075231,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfJrHTEfOyK_6-bNpyz3T7zqq-gWYgACHg5rGxAD6EQ9HQFePw6oMwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADHg5rGxAD6ER4",
+              "file_size": 1569,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfJrHTEfOyK_6-bNpyz3T7zqq-gWYgACHg5rGxAD6EQ9HQFePw6oMwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADHg5rGxAD6ERy",
+              "file_size": 21647,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfJrHTEfOyK_6-bNpyz3T7zqq-gWYgACHg5rGxAD6EQ9HQFePw6oMwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADHg5rGxAD6ER9",
+              "file_size": 83561,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfJrHTEfOyK_6-bNpyz3T7zqq-gWYgACHg5rGxAD6EQ9HQFePw6oMwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADHg5rGxAD6ER-",
+              "file_size": 121334,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0\n\n💵 Precio Hoy: $20.00 USD (~$83.000 COP · TRM $4.150)\n📉 Más barato que antes: Antes $40.00 USD → Hoy -50% OFF · Ahorras $20.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 193,
+              "type": "bold"
+            },
+            {
+              "offset": 249,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 261,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 273,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 303,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 331,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 348,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 359,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 382,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 582,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 668,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 816,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 831,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 844,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                  "url": "https://www.amazon.com/dp/B0CP9YBWMG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9YBWMG"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CP9YBWMG",
+        "title": "STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0",
+        "photo_url": "https://m.media-amazon.com/images/I/51eyeg7R2gL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$83.000 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+                "url": "https://www.amazon.com/dp/B0CP9YBWMG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9YBWMG"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CP9YBWMG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9YBWMG",
+        "deal_snapshot": {
+          "asin": "B0CP9YBWMG",
+          "title": "STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0",
+          "price_usd": 20.0,
+          "reference_price_usd": 40.0,
+          "discount_pct": 50,
+          "price_cop": 83000,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CP9YBWMG",
+      "title": "STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0",
+      "photo_url": "https://m.media-amazon.com/images/I/51eyeg7R2gL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0</b>\n\n💵 <b>Precio Hoy:</b> <b>$20.00 USD</b> (<i>~$83.000 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $15.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($20.00 USD)",
+              "url": "https://www.amazon.com/dp/B0CP9YBWMG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9YBWMG"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CP9YBWMG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CP9YBWMG",
+      "deal_snapshot": {
+        "asin": "B0CP9YBWMG",
+        "title": "STANLEY Quencher H2.0 - Vaso con asa y popote de 30 onzas | Tapa de 3 posiciones Flowstate | Compatible con portavasos para viajes | Taza de acero inoxidable aislante | Libre de BPA | Crema 2.0",
+        "price_usd": 20.0,
+        "reference_price_usd": 40.0,
+        "discount_pct": 50,
+        "price_cop": 83000,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0BC27MM5Z",
+    "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color negro",
+    "timestamp": "2026-12-12T11:33:42.913385+00:00",
+    "timestamp_colombia": "2026-12-12T06:33:42.913385-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0BC27MM5Z",
+      "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color negro",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 149.99,
+      "list_price_usd": 299.99,
+      "avg_90d_usd": 299.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/815nga8GBqL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 299.99,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($299.99 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 149.99,
+      "price_cop": 622458,
+      "price_cop_formatted": "$622.458 COP",
+      "total_landed_cop": 622458,
+      "total_landed_cop_formatted": "$622.458 COP",
+      "savings_usd": 150.0,
+      "savings_cop": 622500,
+      "savings_cop_formatted": "$622.500 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0BC27MM5Z?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BC27MM5Z",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-12T11:30:26.924464+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Marshall Acton III - Altavoz Bluetooth para el hogar, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$622.458 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $150.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/815nga8GBqL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Marshall Acton III - Altavoz Bluetooth para el hogar, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$622.458 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $150.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                "url": "https://www.amazon.com/dp/B0BC27MM5Z?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BC27MM5Z"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 497,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797075227,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfFrHTEbijP-79t1iQe3Wktyw4A7AQACHQ5rGxAD6ESHG61O-AGUbgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADHQ5rGxAD6ER4",
+              "file_size": 1752,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfFrHTEbijP-79t1iQe3Wktyw4A7AQACHQ5rGxAD6ESHG61O-AGUbgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADHQ5rGxAD6ERy",
+              "file_size": 27708,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfFrHTEbijP-79t1iQe3Wktyw4A7AQACHQ5rGxAD6ESHG61O-AGUbgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADHQ5rGxAD6ER9",
+              "file_size": 130680,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfFrHTEbijP-79t1iQe3Wktyw4A7AQACHQ5rGxAD6ESHG61O-AGUbgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADHQ5rGxAD6ER-",
+              "file_size": 207983,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 Marshall Acton III - Altavoz Bluetooth para el hogar, color negro\n\n💵 Precio Hoy: $149.99 USD (~$622.458 COP · TRM $4.150)\n📉 Más barato que antes: Antes $299.99 USD → Hoy -50% OFF · Ahorras $150.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 65,
+              "type": "bold"
+            },
+            {
+              "offset": 121,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 133,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 146,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 177,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 205,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 223,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 234,
+              "length": 19,
+              "type": "bold"
+            },
+            {
+              "offset": 258,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 440,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 526,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 720,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 735,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 748,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0BC27MM5Z?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BC27MM5Z"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0BC27MM5Z",
+        "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color negro",
+        "photo_url": "https://m.media-amazon.com/images/I/815nga8GBqL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Marshall Acton III - Altavoz Bluetooth para el hogar, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$622.458 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $150.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                "url": "https://www.amazon.com/dp/B0BC27MM5Z?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BC27MM5Z"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0BC27MM5Z?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BC27MM5Z",
+        "deal_snapshot": {
+          "asin": "B0BC27MM5Z",
+          "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color negro",
+          "price_usd": 149.99,
+          "reference_price_usd": 299.99,
+          "discount_pct": 50,
+          "price_cop": 622458,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0BC27MM5Z",
+      "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color negro",
+      "photo_url": "https://m.media-amazon.com/images/I/815nga8GBqL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Marshall Acton III - Altavoz Bluetooth para el hogar, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$622.458 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $150.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+              "url": "https://www.amazon.com/dp/B0BC27MM5Z?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BC27MM5Z"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0BC27MM5Z?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BC27MM5Z",
+      "deal_snapshot": {
+        "asin": "B0BC27MM5Z",
+        "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color negro",
+        "price_usd": 149.99,
+        "reference_price_usd": 299.99,
+        "discount_pct": 50,
+        "price_cop": 622458,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0BBYF2SXX",
+    "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color crema",
+    "timestamp": "2026-12-12T11:33:40.756918+00:00",
+    "timestamp_colombia": "2026-12-12T06:33:40.756918-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0BBYF2SXX",
+      "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color crema",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 149.99,
+      "list_price_usd": 299.99,
+      "avg_90d_usd": 299.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/910OcKeMw1L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 299.99,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($299.99 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 149.99,
+      "price_cop": 622458,
+      "price_cop_formatted": "$622.458 COP",
+      "total_landed_cop": 622458,
+      "total_landed_cop_formatted": "$622.458 COP",
+      "savings_usd": 150.0,
+      "savings_cop": 622500,
+      "savings_cop_formatted": "$622.500 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0BBYF2SXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BBYF2SXX",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-12T11:30:26.924464+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Marshall Acton III - Altavoz Bluetooth para el hogar, color crema</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$622.458 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $150.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/910OcKeMw1L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Marshall Acton III - Altavoz Bluetooth para el hogar, color crema</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$622.458 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $150.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                "url": "https://www.amazon.com/dp/B0BBYF2SXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BBYF2SXX"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 496,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797075222,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfBrHTEW0W5lZiaL4DfG-cCpavZQEwACHA5rGxAD6ESMRaufoj0qEAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADHA5rGxAD6ER4",
+              "file_size": 1739,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfBrHTEW0W5lZiaL4DfG-cCpavZQEwACHA5rGxAD6ESMRaufoj0qEAEAAwIAA20AAz0E",
+              "file_unique_id": "AQADHA5rGxAD6ERy",
+              "file_size": 28881,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfBrHTEW0W5lZiaL4DfG-cCpavZQEwACHA5rGxAD6ESMRaufoj0qEAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADHA5rGxAD6ER9",
+              "file_size": 139740,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfBrHTEW0W5lZiaL4DfG-cCpavZQEwACHA5rGxAD6ESMRaufoj0qEAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADHA5rGxAD6ER-",
+              "file_size": 224936,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 Marshall Acton III - Altavoz Bluetooth para el hogar, color crema\n\n💵 Precio Hoy: $149.99 USD (~$622.458 COP · TRM $4.150)\n📉 Más barato que antes: Antes $299.99 USD → Hoy -50% OFF · Ahorras $150.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 65,
+              "type": "bold"
+            },
+            {
+              "offset": 121,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 133,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 146,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 177,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 205,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 223,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 234,
+              "length": 19,
+              "type": "bold"
+            },
+            {
+              "offset": 258,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 440,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 526,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 720,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 735,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 748,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0BBYF2SXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BBYF2SXX"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0BBYF2SXX",
+        "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color crema",
+        "photo_url": "https://m.media-amazon.com/images/I/910OcKeMw1L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Marshall Acton III - Altavoz Bluetooth para el hogar, color crema</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$622.458 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $150.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+                "url": "https://www.amazon.com/dp/B0BBYF2SXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BBYF2SXX"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0BBYF2SXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BBYF2SXX",
+        "deal_snapshot": {
+          "asin": "B0BBYF2SXX",
+          "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color crema",
+          "price_usd": 149.99,
+          "reference_price_usd": 299.99,
+          "discount_pct": 50,
+          "price_cop": 622458,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0BBYF2SXX",
+      "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color crema",
+      "photo_url": "https://m.media-amazon.com/images/I/910OcKeMw1L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Marshall Acton III - Altavoz Bluetooth para el hogar, color crema</b>\n\n💵 <b>Precio Hoy:</b> <b>$149.99 USD</b> (<i>~$622.458 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$299.99 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $150.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($149.99 USD)",
+              "url": "https://www.amazon.com/dp/B0BBYF2SXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BBYF2SXX"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0BBYF2SXX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BBYF2SXX",
+      "deal_snapshot": {
+        "asin": "B0BBYF2SXX",
+        "title": "Marshall Acton III - Altavoz Bluetooth para el hogar, color crema",
+        "price_usd": 149.99,
+        "reference_price_usd": 299.99,
+        "discount_pct": 50,
+        "price_cop": 622458,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0F2J66QKG",
     "title": "Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes",
     "timestamp": "2026-12-12T10:50:03.187976+00:00",
@@ -96942,319 +98507,6 @@
         "discount_pct": 50,
         "price_cop": 83000,
         "trm_cop": 4150.0,
-        "ships_to_colombia": true,
-        "free_shipping_co": false,
-        "requires_locker": false,
-        "tax_free_colombia": true
-      }
-    }
-  },
-  {
-    "asin": "B0H47ZFKG9",
-    "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
-    "timestamp": "2026-11-17T03:53:55.233427+00:00",
-    "timestamp_colombia": "2026-11-16T22:53:55.233427-05:00",
-    "is_colombia_peak_hour": false,
-    "deal": {
-      "asin": "B0H47ZFKG9",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
-      "category": "Tecnología",
-      "brand": "",
-      "price_usd": 30.0,
-      "list_price_usd": 40.0,
-      "avg_90d_usd": 40.0,
-      "ships_to_colombia": true,
-      "free_shipping_co": false,
-      "shipping_cost_usd": 11.95,
-      "requires_locker": false,
-      "rating": 4.74,
-      "reviews_count": 100,
-      "image_url": "https://m.media-amazon.com/images/I/31XFSZ-63eL._AC_SL1200_.jpg",
-      "live_verified": true,
-      "detail_verified": true,
-      "has_buybox": true,
-      "delivery_country_confirmed": "CO",
-      "highlights": [
-        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
-        "Elegible para envío internacional AmazonGlobal hacia Colombia",
-        "Garantía de compra directa en Amazon.com"
-      ],
-      "reference_price_usd": 40.0,
-      "discount_pct": 25.0,
-      "cheaper_than_before": true,
-      "vs_avg_90d_pct": 25.0,
-      "price_vs_90d_badge": "📉 25.0% más barato que su promedio de 90 días ($40.00 USD)",
-      "trm_cop": 3316.7,
-      "tax_free_colombia": true,
-      "estimated_import_tax_usd": 0.0,
-      "shipping_cost_cop": 39635,
-      "shipping_cost_formatted": "+$11.95 USD (~$39.635 COP)",
-      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
-      "total_landed_usd": 41.95,
-      "price_cop": 99501,
-      "price_cop_formatted": "$99.501 COP",
-      "total_landed_cop": 139136,
-      "total_landed_cop_formatted": "$139.136 COP",
-      "savings_usd": 10.0,
-      "savings_cop": 33167,
-      "savings_cop_formatted": "$33.167 COP",
-      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
-      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
-      "deal_tier": "⚡ GRAN OFERTA",
-      "approved_for_colombia": true,
-      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $5.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
-      "affiliate_url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9",
-      "is_new_price_drop": true,
-      "previous_price_usd": null,
-      "verified_at": "2026-11-17T03:50:26.509910+00:00",
-      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne</b>\n\n💵 <b>Precio Hoy:</b> <b>$30.00 USD</b> (<i>~$99.501 COP</i> · TRM $3.317)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "audited_by": "verificador-colombia-auditor"
-    },
-    "telegram": {
-      "channel": "telegram",
-      "mode": "live",
-      "status": "sent",
-      "token_configured": true,
-      "upload_mode": "rendered_pillepues_card",
-      "http_status": 200,
-      "api_method": "sendPhoto",
-      "payload": {
-        "chat_id": "@pillepues",
-        "photo": "https://m.media-amazon.com/images/I/31XFSZ-63eL._AC_SL1200_.jpg",
-        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne</b>\n\n💵 <b>Precio Hoy:</b> <b>$30.00 USD</b> (<i>~$99.501 COP</i> · TRM $3.317)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($30.00 USD)",
-                "url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9"
-              }
-            ]
-          ]
-        }
-      },
-      "response": {
-        "ok": true,
-        "result": {
-          "message_id": 147,
-          "sender_chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "date": 1794887639,
-          "photo": [
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADk2r7z9eHA54Tmj3jogvhai9ekstYAAJBDWsbl7_hR4Smb2fW4F6wAQADAgADcwADPQQ",
-              "file_unique_id": "AQADQQ1rG5e_4Ud4",
-              "file_size": 1503,
-              "width": 90,
-              "height": 90
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADk2r7z9eHA54Tmj3jogvhai9ekstYAAJBDWsbl7_hR4Smb2fW4F6wAQADAgADbQADPQQ",
-              "file_unique_id": "AQADQQ1rG5e_4Udy",
-              "file_size": 19936,
-              "width": 320,
-              "height": 320
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADk2r7z9eHA54Tmj3jogvhai9ekstYAAJBDWsbl7_hR4Smb2fW4F6wAQADAgADeAADPQQ",
-              "file_unique_id": "AQADQQ1rG5e_4Ud9",
-              "file_size": 77545,
-              "width": 800,
-              "height": 800
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADk2r7z9eHA54Tmj3jogvhai9ekstYAAJBDWsbl7_hR4Smb2fW4F6wAQADAgADeQADPQQ",
-              "file_unique_id": "AQADQQ1rG5e_4Ud-",
-              "file_size": 111733,
-              "width": 1080,
-              "height": 1080
-            }
-          ],
-          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-25% OFF)\n📦 STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne\n\n💵 Precio Hoy: $30.00 USD (~$99.501 COP · TRM $3.317)\n📉 Más barato que antes: Antes $40.00 USD → Hoy -25% OFF · Ahorras $10.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $5.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
-          "caption_entities": [
-            {
-              "offset": 3,
-              "length": 38,
-              "type": "bold"
-            },
-            {
-              "offset": 45,
-              "length": 58,
-              "type": "bold"
-            },
-            {
-              "offset": 108,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 120,
-              "length": 10,
-              "type": "bold"
-            },
-            {
-              "offset": 132,
-              "length": 12,
-              "type": "italic"
-            },
-            {
-              "offset": 162,
-              "length": 21,
-              "type": "bold"
-            },
-            {
-              "offset": 190,
-              "length": 10,
-              "type": "strikethrough"
-            },
-            {
-              "offset": 207,
-              "length": 8,
-              "type": "bold"
-            },
-            {
-              "offset": 218,
-              "length": 18,
-              "type": "bold"
-            },
-            {
-              "offset": 241,
-              "length": 6,
-              "type": "bold"
-            },
-            {
-              "offset": 441,
-              "length": 10,
-              "type": "url"
-            },
-            {
-              "offset": 527,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 674,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 689,
-              "length": 10,
-              "type": "mention"
-            },
-            {
-              "offset": 702,
-              "length": 94,
-              "type": "italic"
-            }
-          ],
-          "reply_markup": {
-            "inline_keyboard": [
-              [
-                {
-                  "text": "🛒 Comprar en Amazon.com ($30.00 USD)",
-                  "url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-                }
-              ],
-              [
-                {
-                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9"
-                }
-              ]
-            ]
-          }
-        }
-      },
-      "card": {
-        "asin": "B0H47ZFKG9",
-        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
-        "photo_url": "https://m.media-amazon.com/images/I/31XFSZ-63eL._AC_SL1200_.jpg",
-        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne</b>\n\n💵 <b>Precio Hoy:</b> <b>$30.00 USD</b> (<i>~$99.501 COP</i> · TRM $3.317)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($30.00 USD)",
-                "url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9"
-              }
-            ]
-          ]
-        },
-        "affiliate_url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9",
-        "deal_snapshot": {
-          "asin": "B0H47ZFKG9",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
-          "price_usd": 30.0,
-          "reference_price_usd": 40.0,
-          "discount_pct": 25,
-          "price_cop": 99501,
-          "trm_cop": 3316.7,
-          "ships_to_colombia": true,
-          "free_shipping_co": false,
-          "requires_locker": false,
-          "tax_free_colombia": true
-        }
-      }
-    },
-    "telegram_card": {
-      "asin": "B0H47ZFKG9",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
-      "photo_url": "https://m.media-amazon.com/images/I/31XFSZ-63eL._AC_SL1200_.jpg",
-      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne</b>\n\n💵 <b>Precio Hoy:</b> <b>$30.00 USD</b> (<i>~$99.501 COP</i> · TRM $3.317)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "parse_mode": "HTML",
-      "reply_markup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Comprar en Amazon.com ($30.00 USD)",
-              "url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-            }
-          ],
-          [
-            {
-              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9"
-            }
-          ]
-        ]
-      },
-      "affiliate_url": "https://www.amazon.com/dp/B0H47ZFKG9?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H47ZFKG9",
-      "deal_snapshot": {
-        "asin": "B0H47ZFKG9",
-        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne",
-        "price_usd": 30.0,
-        "reference_price_usd": 40.0,
-        "discount_pct": 25,
-        "price_cop": 99501,
-        "trm_cop": 3316.7,
         "ships_to_colombia": true,
         "free_shipping_co": false,
         "requires_locker": false,
