@@ -1,5 +1,944 @@
 [
   {
+    "asin": "B0F2J66QKG",
+    "title": "Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes",
+    "timestamp": "2026-12-12T10:50:03.187976+00:00",
+    "timestamp_colombia": "2026-12-12T05:50:03.187976-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0F2J66QKG",
+      "title": "Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 6.29,
+      "list_price_usd": 7.99,
+      "avg_90d_usd": 7.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51ujcTDrtNL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 7.99,
+      "discount_pct": 21.3,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 21.3,
+      "price_vs_90d_badge": "📉 21.3% más barato que su promedio de 90 días ($7.99 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 49592,
+      "shipping_cost_formatted": "+$11.95 USD (~$49.592 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 18.24,
+      "price_cop": 26104,
+      "price_cop_formatted": "$26.104 COP",
+      "total_landed_cop": 75696,
+      "total_landed_cop_formatted": "$75.696 COP",
+      "savings_usd": 1.7,
+      "savings_cop": 7055,
+      "savings_cop_formatted": "$7.055 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $28.71 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0F2J66QKG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F2J66QKG",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-12T10:47:06.051626+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-21% OFF)</b>\n📦 <b>Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes</b>\n\n💵 <b>Precio Hoy:</b> <b>$6.29 USD</b> (<i>~$26.104 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$7.99 USD</s> → Hoy <b>-21% OFF</b> · <b>Ahorras $1.70 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $28.71 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51ujcTDrtNL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-21% OFF)</b>\n📦 <b>Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes</b>\n\n💵 <b>Precio Hoy:</b> <b>$6.29 USD</b> (<i>~$26.104 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$7.99 USD</s> → Hoy <b>-21% OFF</b> · <b>Ahorras $1.70 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $28.71 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($6.29 USD)",
+                "url": "https://www.amazon.com/dp/B0F2J66QKG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F2J66QKG"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 495,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797072607,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe9rHSbf43MehWh-sA_JeDZaFEo9RwACGQ5rGxAD6ESYKeZ54bYpxAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADGQ5rGxAD6ER4",
+              "file_size": 1611,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe9rHSbf43MehWh-sA_JeDZaFEo9RwACGQ5rGxAD6ESYKeZ54bYpxAEAAwIAA20AAz0E",
+              "file_unique_id": "AQADGQ5rGxAD6ERy",
+              "file_size": 21792,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe9rHSbf43MehWh-sA_JeDZaFEo9RwACGQ5rGxAD6ESYKeZ54bYpxAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADGQ5rGxAD6ER9",
+              "file_size": 85061,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe9rHSbf43MehWh-sA_JeDZaFEo9RwACGQ5rGxAD6ESYKeZ54bYpxAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADGQ5rGxAD6ER-",
+              "file_size": 124862,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-21% OFF)\n📦 Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes\n\n💵 Precio Hoy: $6.29 USD (~$26.104 COP · TRM $4.150)\n📉 Más barato que antes: Antes $7.99 USD → Hoy -21% OFF · Ahorras $1.70 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $28.71 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 72,
+              "type": "bold"
+            },
+            {
+              "offset": 122,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 134,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 145,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 175,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 203,
+              "length": 9,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 219,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 230,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 252,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 452,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 538,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 686,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 701,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 714,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($6.29 USD)",
+                  "url": "https://www.amazon.com/dp/B0F2J66QKG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F2J66QKG"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0F2J66QKG",
+        "title": "Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes",
+        "photo_url": "https://m.media-amazon.com/images/I/51ujcTDrtNL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-21% OFF)</b>\n📦 <b>Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes</b>\n\n💵 <b>Precio Hoy:</b> <b>$6.29 USD</b> (<i>~$26.104 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$7.99 USD</s> → Hoy <b>-21% OFF</b> · <b>Ahorras $1.70 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $28.71 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($6.29 USD)",
+                "url": "https://www.amazon.com/dp/B0F2J66QKG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F2J66QKG"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0F2J66QKG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F2J66QKG",
+        "deal_snapshot": {
+          "asin": "B0F2J66QKG",
+          "title": "Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes",
+          "price_usd": 6.29,
+          "reference_price_usd": 7.99,
+          "discount_pct": 21,
+          "price_cop": 26104,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0F2J66QKG",
+      "title": "Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes",
+      "photo_url": "https://m.media-amazon.com/images/I/51ujcTDrtNL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-21% OFF)</b>\n📦 <b>Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes</b>\n\n💵 <b>Precio Hoy:</b> <b>$6.29 USD</b> (<i>~$26.104 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$7.99 USD</s> → Hoy <b>-21% OFF</b> · <b>Ahorras $1.70 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $28.71 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($6.29 USD)",
+              "url": "https://www.amazon.com/dp/B0F2J66QKG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F2J66QKG"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0F2J66QKG?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0F2J66QKG",
+      "deal_snapshot": {
+        "asin": "B0F2J66QKG",
+        "title": "Cargador de pared USB,Adaptador de enchufe de doble puerto de 4 paquetes",
+        "price_usd": 6.29,
+        "reference_price_usd": 7.99,
+        "discount_pct": 21,
+        "price_cop": 26104,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0HLRKY1MX",
+    "title": "TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]",
+    "timestamp": "2026-12-12T10:49:58.403051+00:00",
+    "timestamp_colombia": "2026-12-12T05:49:58.403051-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0HLRKY1MX",
+      "title": "TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 143.99,
+      "list_price_usd": 203.99,
+      "avg_90d_usd": 203.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.04,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71eKybuh+9L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 203.99,
+      "discount_pct": 29.4,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 29.4,
+      "price_vs_90d_badge": "📉 29.4% más barato que su promedio de 90 días ($203.99 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 143.99,
+      "price_cop": 597558,
+      "price_cop_formatted": "$597.558 COP",
+      "total_landed_cop": 597558,
+      "total_landed_cop_formatted": "$597.558 COP",
+      "savings_usd": 60.0,
+      "savings_cop": 249000,
+      "savings_cop_formatted": "$249.000 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0HLRKY1MX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRKY1MX",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-12T10:47:06.051626+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]</b>\n\n💵 <b>Precio Hoy:</b> <b>$143.99 USD</b> (<i>~$597.558 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$203.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $60.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71eKybuh+9L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]</b>\n\n💵 <b>Precio Hoy:</b> <b>$143.99 USD</b> (<i>~$597.558 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$203.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $60.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($143.99 USD)",
+                "url": "https://www.amazon.com/dp/B0HLRKY1MX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRKY1MX"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 494,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797072602,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe5rHSba-_fUd-Lo1zX3BFFVvDmmKgACGA5rGxAD6ERZvMSeDIgYrgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADGA5rGxAD6ER4",
+              "file_size": 1977,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe5rHSba-_fUd-Lo1zX3BFFVvDmmKgACGA5rGxAD6ERZvMSeDIgYrgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADGA5rGxAD6ERy",
+              "file_size": 26099,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe5rHSba-_fUd-Lo1zX3BFFVvDmmKgACGA5rGxAD6ERZvMSeDIgYrgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADGA5rGxAD6ER9",
+              "file_size": 98448,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe5rHSba-_fUd-Lo1zX3BFFVvDmmKgACGA5rGxAD6ERZvMSeDIgYrgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADGA5rGxAD6ER-",
+              "file_size": 140163,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-29% OFF)\n📦 TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]\n\n💵 Precio Hoy: $143.99 USD (~$597.558 COP · TRM $4.150)\n📉 Más barato que antes: Antes $203.99 USD → Hoy -29% OFF · Ahorras $60.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 77,
+              "type": "bold"
+            },
+            {
+              "offset": 127,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 139,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 152,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 183,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 211,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 229,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 240,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 263,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 445,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 531,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 725,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 740,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 753,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($143.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0HLRKY1MX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRKY1MX"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0HLRKY1MX",
+        "title": "TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]",
+        "photo_url": "https://m.media-amazon.com/images/I/71eKybuh+9L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]</b>\n\n💵 <b>Precio Hoy:</b> <b>$143.99 USD</b> (<i>~$597.558 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$203.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $60.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($143.99 USD)",
+                "url": "https://www.amazon.com/dp/B0HLRKY1MX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRKY1MX"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0HLRKY1MX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRKY1MX",
+        "deal_snapshot": {
+          "asin": "B0HLRKY1MX",
+          "title": "TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]",
+          "price_usd": 143.99,
+          "reference_price_usd": 203.99,
+          "discount_pct": 29,
+          "price_cop": 597558,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0HLRKY1MX",
+      "title": "TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]",
+      "photo_url": "https://m.media-amazon.com/images/I/71eKybuh+9L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]</b>\n\n💵 <b>Precio Hoy:</b> <b>$143.99 USD</b> (<i>~$597.558 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$203.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $60.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($143.99 USD)",
+              "url": "https://www.amazon.com/dp/B0HLRKY1MX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRKY1MX"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0HLRKY1MX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRKY1MX",
+      "deal_snapshot": {
+        "asin": "B0HLRKY1MX",
+        "title": "TurboTax Business 2026, Federal Tax Returns [Win11 Download] [PC Online Code]",
+        "price_usd": 143.99,
+        "reference_price_usd": 203.99,
+        "discount_pct": 29,
+        "price_cop": 597558,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0HLRSYG7J",
+    "title": "TurboTax Premier 2026, Federal & State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]",
+    "timestamp": "2026-12-12T10:49:56.339153+00:00",
+    "timestamp_colombia": "2026-12-12T05:49:56.339153-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0HLRSYG7J",
+      "title": "TurboTax Premier 2026, Federal & State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 82.99,
+      "list_price_usd": 128.99,
+      "avg_90d_usd": 128.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/712c4fFhZkL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 128.99,
+      "discount_pct": 35.7,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 35.7,
+      "price_vs_90d_badge": "📉 35.7% más barato que su promedio de 90 días ($128.99 USD)",
+      "trm_cop": 4150.0,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 82.99,
+      "price_cop": 344408,
+      "price_cop_formatted": "$344.408 COP",
+      "total_landed_cop": 344408,
+      "total_landed_cop_formatted": "$344.408 COP",
+      "savings_usd": 46.0,
+      "savings_cop": 190900,
+      "savings_cop_formatted": "$190.900 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0HLRSYG7J?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRSYG7J",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-12T10:47:06.051626+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)</b>\n📦 <b>TurboTax Premier 2026, Federal &amp; State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]</b>\n\n💵 <b>Precio Hoy:</b> <b>$82.99 USD</b> (<i>~$344.408 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$128.99 USD</s> → Hoy <b>-36% OFF</b> · <b>Ahorras $46.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/712c4fFhZkL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)</b>\n📦 <b>TurboTax Premier 2026, Federal &amp; State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]</b>\n\n💵 <b>Precio Hoy:</b> <b>$82.99 USD</b> (<i>~$344.408 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$128.99 USD</s> → Hoy <b>-36% OFF</b> · <b>Ahorras $46.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($82.99 USD)",
+                "url": "https://www.amazon.com/dp/B0HLRSYG7J?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRSYG7J"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 493,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797072598,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe1rHSbVqkKK3vthKP6x7hbn5l4CFgACFw5rGxAD6EQTikzusNEFcgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADFw5rGxAD6ER4",
+              "file_size": 2053,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe1rHSbVqkKK3vthKP6x7hbn5l4CFgACFw5rGxAD6EQTikzusNEFcgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADFw5rGxAD6ERy",
+              "file_size": 27545,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe1rHSbVqkKK3vthKP6x7hbn5l4CFgACFw5rGxAD6EQTikzusNEFcgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADFw5rGxAD6ER9",
+              "file_size": 102901,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAe1rHSbVqkKK3vthKP6x7hbn5l4CFgACFw5rGxAD6EQTikzusNEFcgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADFw5rGxAD6ER-",
+              "file_size": 146843,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)\n📦 TurboTax Premier 2026, Federal & State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]\n\n💵 Precio Hoy: $82.99 USD (~$344.408 COP · TRM $4.150)\n📉 Más barato que antes: Antes $128.99 USD → Hoy -36% OFF · Ahorras $46.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 93,
+              "type": "bold"
+            },
+            {
+              "offset": 149,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 161,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 173,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 204,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 232,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 250,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 261,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 284,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 466,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 552,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 746,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 761,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 774,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($82.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0HLRSYG7J?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRSYG7J"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0HLRSYG7J",
+        "title": "TurboTax Premier 2026, Federal & State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]",
+        "photo_url": "https://m.media-amazon.com/images/I/712c4fFhZkL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)</b>\n📦 <b>TurboTax Premier 2026, Federal &amp; State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]</b>\n\n💵 <b>Precio Hoy:</b> <b>$82.99 USD</b> (<i>~$344.408 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$128.99 USD</s> → Hoy <b>-36% OFF</b> · <b>Ahorras $46.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($82.99 USD)",
+                "url": "https://www.amazon.com/dp/B0HLRSYG7J?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRSYG7J"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0HLRSYG7J?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRSYG7J",
+        "deal_snapshot": {
+          "asin": "B0HLRSYG7J",
+          "title": "TurboTax Premier 2026, Federal & State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]",
+          "price_usd": 82.99,
+          "reference_price_usd": 128.99,
+          "discount_pct": 36,
+          "price_cop": 344408,
+          "trm_cop": 4150.0,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0HLRSYG7J",
+      "title": "TurboTax Premier 2026, Federal & State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]",
+      "photo_url": "https://m.media-amazon.com/images/I/712c4fFhZkL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-36% OFF)</b>\n📦 <b>TurboTax Premier 2026, Federal &amp; State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]</b>\n\n💵 <b>Precio Hoy:</b> <b>$82.99 USD</b> (<i>~$344.408 COP</i> · TRM $4.150)\n📉 <b>Más barato que antes:</b> Antes <s>$128.99 USD</s> → Hoy <b>-36% OFF</b> · <b>Ahorras $46.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($82.99 USD)",
+              "url": "https://www.amazon.com/dp/B0HLRSYG7J?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRSYG7J"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0HLRSYG7J?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HLRSYG7J",
+      "deal_snapshot": {
+        "asin": "B0HLRSYG7J",
+        "title": "TurboTax Premier 2026, Federal & State Tax Returns[Win11/Mac15 Download] [PC/Mac Online Code]",
+        "price_usd": 82.99,
+        "reference_price_usd": 128.99,
+        "discount_pct": 36,
+        "price_cop": 344408,
+        "trm_cop": 4150.0,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B00YXO5UKY",
     "title": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5, Xbox, PC",
     "timestamp": "2026-12-12T09:43:36.264185+00:00",
