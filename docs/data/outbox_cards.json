@@ -1,5 +1,944 @@
 [
   {
+    "asin": "B0DCJS5WFX",
+    "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónico, Voltaje Dual y Ligero para Viajes, Recubrimiento Cerámico, 1 Pulgada, Oro Rosa",
+    "timestamp": "2026-12-13T07:34:04.242951+00:00",
+    "timestamp_colombia": "2026-12-13T02:34:04.242951-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0DCJS5WFX",
+      "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónico, Voltaje Dual y Ligero para Viajes, Recubrimiento Cerámico, 1 Pulgada, Oro Rosa",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 49.86,
+      "list_price_usd": 69.99,
+      "avg_90d_usd": 69.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.24,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61q+bU24iKL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 69.99,
+      "discount_pct": 28.8,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 28.8,
+      "price_vs_90d_badge": "📉 28.8% más barato que su promedio de 90 días ($69.99 USD)",
+      "trm_cop": 3507.07,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 49.86,
+      "price_cop": 174863,
+      "price_cop_formatted": "$174.863 COP",
+      "total_landed_cop": 174863,
+      "total_landed_cop_formatted": "$174.863 COP",
+      "savings_usd": 20.13,
+      "savings_cop": 70597,
+      "savings_cop_formatted": "$70.597 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0DCJS5WFX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DCJS5WFX",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-13T07:30:25.247969+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.86 USD</b> (<i>~$174.863 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $20.13 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61q+bU24iKL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.86 USD</b> (<i>~$174.863 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $20.13 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($49.86 USD)",
+                "url": "https://www.amazon.com/dp/B0DCJS5WFX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DCJS5WFX"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 506,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797147248,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfprHkpwTCijyNpN_q-DIwjRKJFehAACmgxrG4OK8EQSEIRS7dadpQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADmgxrG4OK8ER4",
+              "file_size": 1744,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfprHkpwTCijyNpN_q-DIwjRKJFehAACmgxrG4OK8EQSEIRS7dadpQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADmgxrG4OK8ERy",
+              "file_size": 24074,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfprHkpwTCijyNpN_q-DIwjRKJFehAACmgxrG4OK8EQSEIRS7dadpQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADmgxrG4OK8ER9",
+              "file_size": 92527,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfprHkpwTCijyNpN_q-DIwjRKJFehAACmgxrG4OK8EQSEIRS7dadpQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADmgxrG4OK8ER-",
+              "file_size": 134083,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-29% OFF)\n📦 TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...\n\n💵 Precio Hoy: $49.86 USD (~$174.863 COP · TRM $3.507)\n📉 Más barato que antes: Antes $69.99 USD → Hoy -29% OFF · Ahorras $20.13 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 113,
+              "type": "bold"
+            },
+            {
+              "offset": 163,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 175,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 187,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 218,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 246,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 263,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 274,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 297,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 479,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 501,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 695,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 710,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 723,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($49.86 USD)",
+                  "url": "https://www.amazon.com/dp/B0DCJS5WFX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DCJS5WFX"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0DCJS5WFX",
+        "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónico, Voltaje Dual y Ligero para Viajes, Recubrimiento Cerámico, 1 Pulgada, Oro Rosa",
+        "photo_url": "https://m.media-amazon.com/images/I/61q+bU24iKL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.86 USD</b> (<i>~$174.863 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $20.13 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($49.86 USD)",
+                "url": "https://www.amazon.com/dp/B0DCJS5WFX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DCJS5WFX"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0DCJS5WFX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DCJS5WFX",
+        "deal_snapshot": {
+          "asin": "B0DCJS5WFX",
+          "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónico, Voltaje Dual y Ligero para Viajes, Recubrimiento Cerámico, 1 Pulgada, Oro Rosa",
+          "price_usd": 49.86,
+          "reference_price_usd": 69.99,
+          "discount_pct": 29,
+          "price_cop": 174863,
+          "trm_cop": 3507.07,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0DCJS5WFX",
+      "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónico, Voltaje Dual y Ligero para Viajes, Recubrimiento Cerámico, 1 Pulgada, Oro Rosa",
+      "photo_url": "https://m.media-amazon.com/images/I/61q+bU24iKL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.86 USD</b> (<i>~$174.863 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $20.13 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($49.86 USD)",
+              "url": "https://www.amazon.com/dp/B0DCJS5WFX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DCJS5WFX"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0DCJS5WFX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DCJS5WFX",
+      "deal_snapshot": {
+        "asin": "B0DCJS5WFX",
+        "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónico, Voltaje Dual y Ligero para Viajes, Recubrimiento Cerámico, 1 Pulgada, Oro Rosa",
+        "price_usd": 49.86,
+        "reference_price_usd": 69.99,
+        "discount_pct": 29,
+        "price_cop": 174863,
+        "trm_cop": 3507.07,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0HF2NGLQ1",
+    "title": "STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic",
+    "timestamp": "2026-12-13T07:33:59.210642+00:00",
+    "timestamp_colombia": "2026-12-13T02:33:59.210642-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0HF2NGLQ1",
+      "title": "STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 27.6,
+      "list_price_usd": 40.0,
+      "avg_90d_usd": 40.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/615vqQRzm9L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 40.0,
+      "discount_pct": 31.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 31.0,
+      "price_vs_90d_badge": "📉 31.0% más barato que su promedio de 90 días ($40.00 USD)",
+      "trm_cop": 3507.07,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41909,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.909 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 39.55,
+      "price_cop": 96795,
+      "price_cop_formatted": "$96.795 COP",
+      "total_landed_cop": 138705,
+      "total_landed_cop_formatted": "$138.705 COP",
+      "savings_usd": 12.4,
+      "savings_cop": 43488,
+      "savings_cop_formatted": "$43.488 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $7.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0HF2NGLQ1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HF2NGLQ1",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-13T07:30:25.247969+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-31% OFF)</b>\n📦 <b>STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic</b>\n\n💵 <b>Precio Hoy:</b> <b>$27.60 USD</b> (<i>~$96.795 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-31% OFF</b> · <b>Ahorras $12.40 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $7.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/615vqQRzm9L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-31% OFF)</b>\n📦 <b>STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic</b>\n\n💵 <b>Precio Hoy:</b> <b>$27.60 USD</b> (<i>~$96.795 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-31% OFF</b> · <b>Ahorras $12.40 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $7.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($27.60 USD)",
+                "url": "https://www.amazon.com/dp/B0HF2NGLQ1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HF2NGLQ1"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 505,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797147243,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAflrHkprp9INI-jiNHMLPNrvaPoiYAACmQxrG4OK8ERMXEgcJ3a69AEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADmQxrG4OK8ER4",
+              "file_size": 1661,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAflrHkprp9INI-jiNHMLPNrvaPoiYAACmQxrG4OK8ERMXEgcJ3a69AEAAwIAA20AAz0E",
+              "file_unique_id": "AQADmQxrG4OK8ERy",
+              "file_size": 23044,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAflrHkprp9INI-jiNHMLPNrvaPoiYAACmQxrG4OK8ERMXEgcJ3a69AEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADmQxrG4OK8ER9",
+              "file_size": 91743,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAflrHkprp9INI-jiNHMLPNrvaPoiYAACmQxrG4OK8ERMXEgcJ3a69AEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADmQxrG4OK8ER-",
+              "file_size": 133848,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-31% OFF)\n📦 STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic\n\n💵 Precio Hoy: $27.60 USD (~$96.795 COP · TRM $3.507)\n📉 Más barato que antes: Antes $40.00 USD → Hoy -31% OFF · Ahorras $12.40 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $7.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 70,
+              "type": "bold"
+            },
+            {
+              "offset": 120,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 132,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 144,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 174,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 202,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 219,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 230,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 253,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 453,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 539,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 686,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 701,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 714,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($27.60 USD)",
+                  "url": "https://www.amazon.com/dp/B0HF2NGLQ1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HF2NGLQ1"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0HF2NGLQ1",
+        "title": "STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic",
+        "photo_url": "https://m.media-amazon.com/images/I/615vqQRzm9L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-31% OFF)</b>\n📦 <b>STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic</b>\n\n💵 <b>Precio Hoy:</b> <b>$27.60 USD</b> (<i>~$96.795 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-31% OFF</b> · <b>Ahorras $12.40 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $7.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($27.60 USD)",
+                "url": "https://www.amazon.com/dp/B0HF2NGLQ1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HF2NGLQ1"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0HF2NGLQ1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HF2NGLQ1",
+        "deal_snapshot": {
+          "asin": "B0HF2NGLQ1",
+          "title": "STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic",
+          "price_usd": 27.6,
+          "reference_price_usd": 40.0,
+          "discount_pct": 31,
+          "price_cop": 96795,
+          "trm_cop": 3507.07,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0HF2NGLQ1",
+      "title": "STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic",
+      "photo_url": "https://m.media-amazon.com/images/I/615vqQRzm9L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-31% OFF)</b>\n📦 <b>STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic</b>\n\n💵 <b>Precio Hoy:</b> <b>$27.60 USD</b> (<i>~$96.795 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$40.00 USD</s> → Hoy <b>-31% OFF</b> · <b>Ahorras $12.40 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $7.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($27.60 USD)",
+              "url": "https://www.amazon.com/dp/B0HF2NGLQ1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HF2NGLQ1"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0HF2NGLQ1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0HF2NGLQ1",
+      "deal_snapshot": {
+        "asin": "B0HF2NGLQ1",
+        "title": "STANLEY Halloween Quencher H2.0 Flow State Tumbler, 20 oz, Black Magic",
+        "price_usd": 27.6,
+        "reference_price_usd": 40.0,
+        "discount_pct": 31,
+        "price_cop": 96795,
+        "trm_cop": 3507.07,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0H487FD7L",
+    "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone",
+    "timestamp": "2026-12-13T07:33:49.491180+00:00",
+    "timestamp_colombia": "2026-12-13T02:33:49.491180-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0H487FD7L",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 22.5,
+      "list_price_usd": 45.0,
+      "avg_90d_usd": 45.0,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51jGTVnDKwL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 45.0,
+      "discount_pct": 50.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 50.0,
+      "price_vs_90d_badge": "📉 50.0% más barato que su promedio de 90 días ($45.00 USD)",
+      "trm_cop": 3507.07,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41909,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.909 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 34.45,
+      "price_cop": 78909,
+      "price_cop_formatted": "$78.909 COP",
+      "total_landed_cop": 120819,
+      "total_landed_cop_formatted": "$120.819 COP",
+      "savings_usd": 22.5,
+      "savings_cop": 78909,
+      "savings_cop_formatted": "$78.909 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0H487FD7L?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H487FD7L",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-13T07:30:25.247969+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$78.909 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51jGTVnDKwL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$78.909 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                "url": "https://www.amazon.com/dp/B0H487FD7L?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H487FD7L"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 504,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797147238,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfhrHkpmSxb1dUZZ8xDOrJ0sA44HeAACmAxrG4OK8ETzrynQkxldRgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADmAxrG4OK8ER4",
+              "file_size": 1525,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfhrHkpmSxb1dUZZ8xDOrJ0sA44HeAACmAxrG4OK8ETzrynQkxldRgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADmAxrG4OK8ERy",
+              "file_size": 20327,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfhrHkpmSxb1dUZZ8xDOrJ0sA44HeAACmAxrG4OK8ETzrynQkxldRgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADmAxrG4OK8ER9",
+              "file_size": 78301,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAfhrHkpmSxb1dUZZ8xDOrJ0sA44HeAACmAxrG4OK8ETzrynQkxldRgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADmAxrG4OK8ER-",
+              "file_size": 113269,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone\n\n💵 Precio Hoy: $22.50 USD (~$78.909 COP · TRM $3.507)\n📉 Más barato que antes: Antes $45.00 USD → Hoy -50% OFF · Ahorras $22.50 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 65,
+              "type": "bold"
+            },
+            {
+              "offset": 121,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 133,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 145,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 175,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 203,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 220,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 231,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 254,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 454,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 540,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 688,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 703,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 716,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                  "url": "https://www.amazon.com/dp/B0H487FD7L?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H487FD7L"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0H487FD7L",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone",
+        "photo_url": "https://m.media-amazon.com/images/I/51jGTVnDKwL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$78.909 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+                "url": "https://www.amazon.com/dp/B0H487FD7L?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H487FD7L"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0H487FD7L?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H487FD7L",
+        "deal_snapshot": {
+          "asin": "B0H487FD7L",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone",
+          "price_usd": 22.5,
+          "reference_price_usd": 45.0,
+          "discount_pct": 50,
+          "price_cop": 78909,
+          "trm_cop": 3507.07,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0H487FD7L",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone",
+      "photo_url": "https://m.media-amazon.com/images/I/51jGTVnDKwL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone</b>\n\n💵 <b>Precio Hoy:</b> <b>$22.50 USD</b> (<i>~$78.909 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$45.00 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $22.50 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $12.50 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($22.50 USD)",
+              "url": "https://www.amazon.com/dp/B0H487FD7L?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H487FD7L"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0H487FD7L?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H487FD7L",
+      "deal_snapshot": {
+        "asin": "B0H487FD7L",
+        "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Blue Dream Stone",
+        "price_usd": 22.5,
+        "reference_price_usd": 45.0,
+        "discount_pct": 50,
+        "price_cop": 78909,
+        "trm_cop": 3507.07,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0GWB28TPR",
     "title": "Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch 2",
     "timestamp": "2026-12-12T22:43:37.673005+00:00",
