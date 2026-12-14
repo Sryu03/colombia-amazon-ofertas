@@ -1,5 +1,944 @@
 [
   {
+    "asin": "B0DBZS6MHK",
+    "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónicos, Voltaje Dual y Ligero para Viajar, Recubrimiento Cerámico, 1 Pulgada, Gris",
+    "timestamp": "2026-12-14T07:03:53.043551+00:00",
+    "timestamp_colombia": "2026-12-14T02:03:53.043551-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0DBZS6MHK",
+      "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónicos, Voltaje Dual y Ligero para Viajar, Recubrimiento Cerámico, 1 Pulgada, Gris",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 49.86,
+      "list_price_usd": 69.99,
+      "avg_90d_usd": 69.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.24,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51Pevx2OW5L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 69.99,
+      "discount_pct": 28.8,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 28.8,
+      "price_vs_90d_badge": "📉 28.8% más barato que su promedio de 90 días ($69.99 USD)",
+      "trm_cop": 3507.07,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 49.86,
+      "price_cop": 174863,
+      "price_cop_formatted": "$174.863 COP",
+      "total_landed_cop": 174863,
+      "total_landed_cop_formatted": "$174.863 COP",
+      "savings_usd": 20.13,
+      "savings_cop": 70597,
+      "savings_cop_formatted": "$70.597 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0DBZS6MHK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DBZS6MHK",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-14T07:00:25.580734+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.86 USD</b> (<i>~$174.863 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $20.13 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51Pevx2OW5L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.86 USD</b> (<i>~$174.863 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $20.13 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($49.86 USD)",
+                "url": "https://www.amazon.com/dp/B0DBZS6MHK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DBZS6MHK"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 521,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797231837,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAglrH5TdIE7x0EtW6UMKVuQyteMW9wACOQ1rG4OK-ETS2VfB10jH_wEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADOQ1rG4OK-ER4",
+              "file_size": 1783,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAglrH5TdIE7x0EtW6UMKVuQyteMW9wACOQ1rG4OK-ETS2VfB10jH_wEAAwIAA20AAz0E",
+              "file_unique_id": "AQADOQ1rG4OK-ERy",
+              "file_size": 24483,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAglrH5TdIE7x0EtW6UMKVuQyteMW9wACOQ1rG4OK-ETS2VfB10jH_wEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADOQ1rG4OK-ER9",
+              "file_size": 92709,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAglrH5TdIE7x0EtW6UMKVuQyteMW9wACOQ1rG4OK-ETS2VfB10jH_wEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADOQ1rG4OK-ER-",
+              "file_size": 133175,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-29% OFF)\n📦 TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...\n\n💵 Precio Hoy: $49.86 USD (~$174.863 COP · TRM $3.507)\n📉 Más barato que antes: Antes $69.99 USD → Hoy -29% OFF · Ahorras $20.13 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 113,
+              "type": "bold"
+            },
+            {
+              "offset": 163,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 175,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 187,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 218,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 246,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 263,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 274,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 297,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 479,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 501,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 695,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 710,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 723,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($49.86 USD)",
+                  "url": "https://www.amazon.com/dp/B0DBZS6MHK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DBZS6MHK"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0DBZS6MHK",
+        "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónicos, Voltaje Dual y Ligero para Viajar, Recubrimiento Cerámico, 1 Pulgada, Gris",
+        "photo_url": "https://m.media-amazon.com/images/I/51Pevx2OW5L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.86 USD</b> (<i>~$174.863 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $20.13 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($49.86 USD)",
+                "url": "https://www.amazon.com/dp/B0DBZS6MHK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DBZS6MHK"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0DBZS6MHK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DBZS6MHK",
+        "deal_snapshot": {
+          "asin": "B0DBZS6MHK",
+          "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónicos, Voltaje Dual y Ligero para Viajar, Recubrimiento Cerámico, 1 Pulgada, Gris",
+          "price_usd": 49.86,
+          "reference_price_usd": 69.99,
+          "discount_pct": 29,
+          "price_cop": 174863,
+          "trm_cop": 3507.07,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0DBZS6MHK",
+      "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónicos, Voltaje Dual y Ligero para Viajar, Recubrimiento Cerámico, 1 Pulgada, Gris",
+      "photo_url": "https://m.media-amazon.com/images/I/51Pevx2OW5L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de ...</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.86 USD</b> (<i>~$174.863 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$69.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $20.13 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($49.86 USD)",
+              "url": "https://www.amazon.com/dp/B0DBZS6MHK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DBZS6MHK"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0DBZS6MHK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DBZS6MHK",
+      "deal_snapshot": {
+        "asin": "B0DBZS6MHK",
+        "title": "TYMO Rizador Automático Giratorio - TYMO CURLPRO Varilla de Ondas de Playa, Rizador Portátil, 500 Millones de Iónicos, Voltaje Dual y Ligero para Viajar, Recubrimiento Cerámico, 1 Pulgada, Gris",
+        "price_usd": 49.86,
+        "reference_price_usd": 69.99,
+        "discount_pct": 29,
+        "price_cop": 174863,
+        "trm_cop": 3507.07,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0CV7RX6ML",
+    "title": "medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico",
+    "timestamp": "2026-12-14T07:03:48.209772+00:00",
+    "timestamp_colombia": "2026-12-14T02:03:48.209772-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CV7RX6ML",
+      "title": "medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 14.7,
+      "list_price_usd": 20.8,
+      "avg_90d_usd": 20.8,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71zKtEcrq4L._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 20.8,
+      "discount_pct": 29.3,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 29.3,
+      "price_vs_90d_badge": "📉 29.3% más barato que su promedio de 90 días ($20.80 USD)",
+      "trm_cop": 3507.07,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41909,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.909 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 26.65,
+      "price_cop": 51554,
+      "price_cop_formatted": "$51.554 COP",
+      "total_landed_cop": 93463,
+      "total_landed_cop_formatted": "$93.463 COP",
+      "savings_usd": 6.1,
+      "savings_cop": 21393,
+      "savings_cop_formatted": "$21.393 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $20.30 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0CV7RX6ML?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CV7RX6ML",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-14T07:00:25.580734+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.70 USD</b> (<i>~$51.554 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$20.80 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $6.10 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.30 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71zKtEcrq4L._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.70 USD</b> (<i>~$51.554 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$20.80 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $6.10 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.30 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($14.70 USD)",
+                "url": "https://www.amazon.com/dp/B0CV7RX6ML?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CV7RX6ML"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 520,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797231832,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAghrH5TYKt8CyCKDGngC_FGXSkW45wACOA1rG4OK-ERz3cVGKJ7kdgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADOA1rG4OK-ER4",
+              "file_size": 1689,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAghrH5TYKt8CyCKDGngC_FGXSkW45wACOA1rG4OK-ERz3cVGKJ7kdgEAAwIAA20AAz0E",
+              "file_unique_id": "AQADOA1rG4OK-ERy",
+              "file_size": 23195,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAghrH5TYKt8CyCKDGngC_FGXSkW45wACOA1rG4OK-ERz3cVGKJ7kdgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADOA1rG4OK-ER9",
+              "file_size": 93620,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAghrH5TYKt8CyCKDGngC_FGXSkW45wACOA1rG4OK-ERz3cVGKJ7kdgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADOA1rG4OK-ER-",
+              "file_size": 140988,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-29% OFF)\n📦 medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico\n\n💵 Precio Hoy: $14.70 USD (~$51.554 COP · TRM $3.507)\n📉 Más barato que antes: Antes $20.80 USD → Hoy -29% OFF · Ahorras $6.10 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $20.30 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 73,
+              "type": "bold"
+            },
+            {
+              "offset": 123,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 135,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 147,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 177,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 205,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 222,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 233,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 255,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 455,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 541,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 689,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 704,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 717,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($14.70 USD)",
+                  "url": "https://www.amazon.com/dp/B0CV7RX6ML?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CV7RX6ML"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CV7RX6ML",
+        "title": "medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico",
+        "photo_url": "https://m.media-amazon.com/images/I/71zKtEcrq4L._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.70 USD</b> (<i>~$51.554 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$20.80 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $6.10 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.30 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($14.70 USD)",
+                "url": "https://www.amazon.com/dp/B0CV7RX6ML?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CV7RX6ML"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CV7RX6ML?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CV7RX6ML",
+        "deal_snapshot": {
+          "asin": "B0CV7RX6ML",
+          "title": "medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico",
+          "price_usd": 14.7,
+          "reference_price_usd": 20.8,
+          "discount_pct": 29,
+          "price_cop": 51554,
+          "trm_cop": 3507.07,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CV7RX6ML",
+      "title": "medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico",
+      "photo_url": "https://m.media-amazon.com/images/I/71zKtEcrq4L._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.70 USD</b> (<i>~$51.554 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$20.80 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $6.10 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.30 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($14.70 USD)",
+              "url": "https://www.amazon.com/dp/B0CV7RX6ML?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CV7RX6ML"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CV7RX6ML?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CV7RX6ML",
+      "deal_snapshot": {
+        "asin": "B0CV7RX6ML",
+        "title": "medicube Almohadillas de tóner Almohadilla de pantenol de ácido succínico",
+        "price_usd": 14.7,
+        "reference_price_usd": 20.8,
+        "discount_pct": 29,
+        "price_cop": 51554,
+        "trm_cop": 3507.07,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0DPJRS9DS",
+    "title": "medicube - Mascarilla de gel de gelatina con acido kójico iluminador",
+    "timestamp": "2026-12-14T07:03:45.624183+00:00",
+    "timestamp_colombia": "2026-12-14T02:03:45.624183-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0DPJRS9DS",
+      "title": "medicube - Mascarilla de gel de gelatina con acido kójico iluminador",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 14.6,
+      "list_price_usd": 20.9,
+      "avg_90d_usd": 20.9,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61oPB+Ed2ZL._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 20.9,
+      "discount_pct": 30.1,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 30.1,
+      "price_vs_90d_badge": "📉 30.1% más barato que su promedio de 90 días ($20.90 USD)",
+      "trm_cop": 3507.07,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41909,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.909 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 26.55,
+      "price_cop": 51203,
+      "price_cop_formatted": "$51.203 COP",
+      "total_landed_cop": 93113,
+      "total_landed_cop_formatted": "$93.113 COP",
+      "savings_usd": 6.3,
+      "savings_cop": 22095,
+      "savings_cop_formatted": "$22.095 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $20.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0DPJRS9DS?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPJRS9DS",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-14T07:00:25.580734+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-30% OFF)</b>\n📦 <b>medicube - Mascarilla de gel de gelatina con acido kójico iluminador</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.60 USD</b> (<i>~$51.203 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$20.90 USD</s> → Hoy <b>-30% OFF</b> · <b>Ahorras $6.30 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61oPB+Ed2ZL._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-30% OFF)</b>\n📦 <b>medicube - Mascarilla de gel de gelatina con acido kójico iluminador</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.60 USD</b> (<i>~$51.203 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$20.90 USD</s> → Hoy <b>-30% OFF</b> · <b>Ahorras $6.30 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($14.60 USD)",
+                "url": "https://www.amazon.com/dp/B0DPJRS9DS?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPJRS9DS"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 519,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797231827,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAgdrH5TT0HI0TDPPrEbq169JVueb2gACNw1rG4OK-ESy7lRlZtXk3QEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADNw1rG4OK-ER4",
+              "file_size": 1582,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAgdrH5TT0HI0TDPPrEbq169JVueb2gACNw1rG4OK-ESy7lRlZtXk3QEAAwIAA20AAz0E",
+              "file_unique_id": "AQADNw1rG4OK-ERy",
+              "file_size": 22290,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAgdrH5TT0HI0TDPPrEbq169JVueb2gACNw1rG4OK-ESy7lRlZtXk3QEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADNw1rG4OK-ER9",
+              "file_size": 88512,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAgdrH5TT0HI0TDPPrEbq169JVueb2gACNw1rG4OK-ESy7lRlZtXk3QEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADNw1rG4OK-ER-",
+              "file_size": 131703,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-30% OFF)\n📦 medicube - Mascarilla de gel de gelatina con acido kójico iluminador\n\n💵 Precio Hoy: $14.60 USD (~$51.203 COP · TRM $3.507)\n📉 Más barato que antes: Antes $20.90 USD → Hoy -30% OFF · Ahorras $6.30 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $20.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 68,
+              "type": "bold"
+            },
+            {
+              "offset": 118,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 130,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 142,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 172,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 200,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 217,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 228,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 250,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 450,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 536,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 684,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 699,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 712,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($14.60 USD)",
+                  "url": "https://www.amazon.com/dp/B0DPJRS9DS?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPJRS9DS"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0DPJRS9DS",
+        "title": "medicube - Mascarilla de gel de gelatina con acido kójico iluminador",
+        "photo_url": "https://m.media-amazon.com/images/I/61oPB+Ed2ZL._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-30% OFF)</b>\n📦 <b>medicube - Mascarilla de gel de gelatina con acido kójico iluminador</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.60 USD</b> (<i>~$51.203 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$20.90 USD</s> → Hoy <b>-30% OFF</b> · <b>Ahorras $6.30 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($14.60 USD)",
+                "url": "https://www.amazon.com/dp/B0DPJRS9DS?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPJRS9DS"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0DPJRS9DS?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPJRS9DS",
+        "deal_snapshot": {
+          "asin": "B0DPJRS9DS",
+          "title": "medicube - Mascarilla de gel de gelatina con acido kójico iluminador",
+          "price_usd": 14.6,
+          "reference_price_usd": 20.9,
+          "discount_pct": 30,
+          "price_cop": 51203,
+          "trm_cop": 3507.07,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0DPJRS9DS",
+      "title": "medicube - Mascarilla de gel de gelatina con acido kójico iluminador",
+      "photo_url": "https://m.media-amazon.com/images/I/61oPB+Ed2ZL._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-30% OFF)</b>\n📦 <b>medicube - Mascarilla de gel de gelatina con acido kójico iluminador</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.60 USD</b> (<i>~$51.203 COP</i> · TRM $3.507)\n📉 <b>Más barato que antes:</b> Antes <s>$20.90 USD</s> → Hoy <b>-30% OFF</b> · <b>Ahorras $6.30 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.40 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($14.60 USD)",
+              "url": "https://www.amazon.com/dp/B0DPJRS9DS?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPJRS9DS"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0DPJRS9DS?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DPJRS9DS",
+      "deal_snapshot": {
+        "asin": "B0DPJRS9DS",
+        "title": "medicube - Mascarilla de gel de gelatina con acido kójico iluminador",
+        "price_usd": 14.6,
+        "reference_price_usd": 20.9,
+        "discount_pct": 30,
+        "price_cop": 51203,
+        "trm_cop": 3507.07,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0DQY96DM8",
     "title": "Stanley Quencher H2.0 - Vaso de acero inoxidable con asa, pajilla y tapa FlowState giratoria de 3 posiciones; aislamiento térmico, sin BPA; apto para portavaso para viaje; 20 oz, azul (Azure)",
     "timestamp": "2026-12-13T12:43:07.177841+00:00",
