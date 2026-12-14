@@ -1,5 +1,33 @@
 [
   {
+    "asin": "B0DC91H3JK",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0DC93K4NW",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0DV1HTF6K",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0C3HCD34R",
+    "category": "Audio"
+  },
+  {
+    "asin": "B0CRTYZG5C",
+    "category": "Audio"
+  },
+  {
+    "asin": "B0C8PR4W22",
+    "category": "Audio"
+  },
+  {
+    "asin": "B0D2HKCMBP",
+    "category": "Audio"
+  },
+  {
     "asin": "B0D4Z9C562",
     "category": "Tecnología"
   },
@@ -416,6 +444,38 @@
     "category": "Tecnología"
   },
   {
+    "asin": "B0B7535QC3",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B07NSSPV9S",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0HPL7XTW4",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0DCBX86VD",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0F49DHSHJ",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0CPLVLFK2",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0CP4XY9QC",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0FG7RQXJ9",
+    "category": "Hogar"
+  },
+  {
     "asin": "B0GTTTW5XH",
     "category": "Tecnología"
   },
@@ -538,65 +598,5 @@
   {
     "asin": "B0GWB28TPR",
     "category": "Gaming"
-  },
-  {
-    "asin": "B0BB13V163",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0GJ7NCPS8",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0FLQ1C9XW",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0G1MNYR2B",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0FH6YL3XC",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0F5X4FM3Q",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0C5Z8VCHX",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0D46SH7QG",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0FVM7Q6XD",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0DQG2VHKJ",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0D8R9QRWL",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0DZFNQXGL",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0FR3QM75P",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0F1SLYH15",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0G67239QQ",
-    "category": "Hogar"
   }
 ]
