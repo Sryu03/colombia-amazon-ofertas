@@ -1,5 +1,21 @@
 [
   {
+    "asin": "B09FT58QQP",
+    "category": "Audio"
+  },
+  {
+    "asin": "B0CXGXT6W8",
+    "category": "Audio"
+  },
+  {
+    "asin": "B0HFB8JYK3",
+    "category": "Audio"
+  },
+  {
+    "asin": "B0CRM4Q1W1",
+    "category": "Audio"
+  },
+  {
     "asin": "B0DR9PL7Y8",
     "category": "Tecnología"
   },
@@ -432,6 +448,54 @@
     "category": "Audio"
   },
   {
+    "asin": "B0GTTTW5XH",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B09MQWWP87",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0C91MLPNG",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0F663CWT8",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0HJ6XQN94",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B00YXO5UKY",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0F8RBYYNM",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0GWB28TPR",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0BB13V163",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0FH6YL3XC",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0D46SH7QG",
+    "category": "Hogar"
+  },
+  {
+    "asin": "B0CNY1YVDD",
+    "category": "Hogar"
+  },
+  {
     "asin": "B0GMTNSFR3",
     "category": "Tecnología"
   },
@@ -533,70 +597,6 @@
   },
   {
     "asin": "B0F49DHSHJ",
-    "category": "Gaming"
-  },
-  {
-    "asin": "B0F5X4FM3Q",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0113UZJE2",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0CPLVLFK2",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0DG5GKJKB",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0DQG2VHKJ",
-    "category": "Hogar"
-  },
-  {
-    "asin": "B0HF3235QK",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0HCYX8QBJ",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B07CMS5Q6P",
-    "category": "Computadores"
-  },
-  {
-    "asin": "B09ZTXVNVD",
-    "category": "Computadores"
-  },
-  {
-    "asin": "B0BZPKVYW1",
-    "category": "Computadores"
-  },
-  {
-    "asin": "B0DQ71G4G4",
-    "category": "Computadores"
-  },
-  {
-    "asin": "B0BWK8QVZ2",
-    "category": "Computadores"
-  },
-  {
-    "asin": "B0BXGFFSL1",
-    "category": "Computadores"
-  },
-  {
-    "asin": "B081415GCS",
-    "category": "Computadores"
-  },
-  {
-    "asin": "B0CN3F9Y1Z",
-    "category": "Computadores"
-  },
-  {
-    "asin": "B0DDPMQJVH",
     "category": "Gaming"
   }
 ]
