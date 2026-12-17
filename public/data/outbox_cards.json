@@ -1,5 +1,944 @@
 [
   {
+    "asin": "B09BDG5RP3",
+    "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz",
+    "timestamp": "2026-12-17T19:28:48.916071+00:00",
+    "timestamp_colombia": "2026-12-17T14:28:48.916071-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B09BDG5RP3",
+      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 29.99,
+      "list_price_usd": 39.99,
+      "avg_90d_usd": 39.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.64,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71I-a78jkOL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 39.99,
+      "discount_pct": 25.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 25.0,
+      "price_vs_90d_badge": "📉 25.0% más barato que su promedio de 90 días ($39.99 USD)",
+      "trm_cop": 3476.11,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41540,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.540 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 41.94,
+      "price_cop": 104249,
+      "price_cop_formatted": "$104.249 COP",
+      "total_landed_cop": 145788,
+      "total_landed_cop_formatted": "$145.788 COP",
+      "savings_usd": 10.0,
+      "savings_cop": 34761,
+      "savings_cop_formatted": "$34.761 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B09BDG5RP3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09BDG5RP3",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-17T19:25:29.371518+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.99 USD</b> (<i>~$104.249 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71I-a78jkOL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.99 USD</b> (<i>~$104.249 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($29.99 USD)",
+                "url": "https://www.amazon.com/dp/B09BDG5RP3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09BDG5RP3"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 549,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797535733,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiVrJDf1jNdBZzpEBSmNNLh599rQ1wAC-A1rG7eBIUXLQIUC3_rurQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD-A1rG7eBIUV4",
+              "file_size": 1757,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiVrJDf1jNdBZzpEBSmNNLh599rQ1wAC-A1rG7eBIUXLQIUC3_rurQEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD-A1rG7eBIUVy",
+              "file_size": 23596,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiVrJDf1jNdBZzpEBSmNNLh599rQ1wAC-A1rG7eBIUXLQIUC3_rurQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD-A1rG7eBIUV9",
+              "file_size": 93104,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiVrJDf1jNdBZzpEBSmNNLh599rQ1wAC-A1rG7eBIUXLQIUC3_rurQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD-A1rG7eBIUV-",
+              "file_size": 137743,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-25% OFF)\n📦 Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz\n\n💵 Precio Hoy: $29.99 USD (~$104.249 COP · TRM $3.476)\n📉 Más barato que antes: Antes $39.99 USD → Hoy -25% OFF · Ahorras $10.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 69,
+              "type": "bold"
+            },
+            {
+              "offset": 119,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 131,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 143,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 174,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 202,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 219,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 230,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 253,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 453,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 539,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 686,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 701,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 714,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($29.99 USD)",
+                  "url": "https://www.amazon.com/dp/B09BDG5RP3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09BDG5RP3"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B09BDG5RP3",
+        "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz",
+        "photo_url": "https://m.media-amazon.com/images/I/71I-a78jkOL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.99 USD</b> (<i>~$104.249 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($29.99 USD)",
+                "url": "https://www.amazon.com/dp/B09BDG5RP3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09BDG5RP3"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B09BDG5RP3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09BDG5RP3",
+        "deal_snapshot": {
+          "asin": "B09BDG5RP3",
+          "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz",
+          "price_usd": 29.99,
+          "reference_price_usd": 39.99,
+          "discount_pct": 25,
+          "price_cop": 104249,
+          "trm_cop": 3476.11,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B09BDG5RP3",
+      "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz",
+      "photo_url": "https://m.media-amazon.com/images/I/71I-a78jkOL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.99 USD</b> (<i>~$104.249 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($29.99 USD)",
+              "url": "https://www.amazon.com/dp/B09BDG5RP3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09BDG5RP3"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B09BDG5RP3?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09BDG5RP3",
+      "deal_snapshot": {
+        "asin": "B09BDG5RP3",
+        "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz",
+        "price_usd": 29.99,
+        "reference_price_usd": 39.99,
+        "discount_pct": 25,
+        "price_cop": 104249,
+        "trm_cop": 3476.11,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B09J746BHB",
+    "title": "Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de",
+    "timestamp": "2026-12-17T19:28:44.379310+00:00",
+    "timestamp_colombia": "2026-12-17T14:28:44.379310-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B09J746BHB",
+      "title": "Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 9.96,
+      "list_price_usd": 13.98,
+      "avg_90d_usd": 13.98,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/81gqTaYlqYL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 13.98,
+      "discount_pct": 28.8,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 28.8,
+      "price_vs_90d_badge": "📉 28.8% más barato que su promedio de 90 días ($13.98 USD)",
+      "trm_cop": 3476.11,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41540,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.540 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 21.91,
+      "price_cop": 34622,
+      "price_cop_formatted": "$34.622 COP",
+      "total_landed_cop": 76162,
+      "total_landed_cop_formatted": "$76.162 COP",
+      "savings_usd": 4.02,
+      "savings_cop": 13974,
+      "savings_cop_formatted": "$13.974 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $25.04 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B09J746BHB?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09J746BHB",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-17T19:25:29.371518+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.96 USD</b> (<i>~$34.622 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$13.98 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $4.02 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.04 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/81gqTaYlqYL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.96 USD</b> (<i>~$34.622 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$13.98 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $4.02 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.04 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.96 USD)",
+                "url": "https://www.amazon.com/dp/B09J746BHB?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09J746BHB"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 548,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797535728,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiRrJDfwdH_hDngyeESo9UH6VlA5kQAC9w1rG7eBIUVJ9YZVOfxJJgEAAwIAA3MAAz0E",
+              "file_unique_id": "AQAD9w1rG7eBIUV4",
+              "file_size": 1937,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiRrJDfwdH_hDngyeESo9UH6VlA5kQAC9w1rG7eBIUVJ9YZVOfxJJgEAAwIAA20AAz0E",
+              "file_unique_id": "AQAD9w1rG7eBIUVy",
+              "file_size": 26218,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiRrJDfwdH_hDngyeESo9UH6VlA5kQAC9w1rG7eBIUVJ9YZVOfxJJgEAAwIAA3gAAz0E",
+              "file_unique_id": "AQAD9w1rG7eBIUV9",
+              "file_size": 103816,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiRrJDfwdH_hDngyeESo9UH6VlA5kQAC9w1rG7eBIUVJ9YZVOfxJJgEAAwIAA3kAAz0E",
+              "file_unique_id": "AQAD9w1rG7eBIUV-",
+              "file_size": 154304,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-29% OFF)\n📦 Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de\n\n💵 Precio Hoy: $9.96 USD (~$34.622 COP · TRM $3.476)\n📉 Más barato que antes: Antes $13.98 USD → Hoy -29% OFF · Ahorras $4.02 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $25.04 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 74,
+              "type": "bold"
+            },
+            {
+              "offset": 124,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 136,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 147,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 177,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 205,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 222,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 233,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 255,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 455,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 541,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 689,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 704,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 717,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($9.96 USD)",
+                  "url": "https://www.amazon.com/dp/B09J746BHB?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09J746BHB"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B09J746BHB",
+        "title": "Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de",
+        "photo_url": "https://m.media-amazon.com/images/I/81gqTaYlqYL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.96 USD</b> (<i>~$34.622 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$13.98 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $4.02 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.04 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.96 USD)",
+                "url": "https://www.amazon.com/dp/B09J746BHB?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09J746BHB"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B09J746BHB?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09J746BHB",
+        "deal_snapshot": {
+          "asin": "B09J746BHB",
+          "title": "Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de",
+          "price_usd": 9.96,
+          "reference_price_usd": 13.98,
+          "discount_pct": 29,
+          "price_cop": 34622,
+          "trm_cop": 3476.11,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B09J746BHB",
+      "title": "Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de",
+      "photo_url": "https://m.media-amazon.com/images/I/81gqTaYlqYL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.96 USD</b> (<i>~$34.622 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$13.98 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $4.02 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.04 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($9.96 USD)",
+              "url": "https://www.amazon.com/dp/B09J746BHB?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09J746BHB"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B09J746BHB?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09J746BHB",
+      "deal_snapshot": {
+        "asin": "B09J746BHB",
+        "title": "Alpha Grillers Garras trituradoras de carne Barbacoa Tiró garras de oso de",
+        "price_usd": 9.96,
+        "reference_price_usd": 13.98,
+        "discount_pct": 29,
+        "price_cop": 34622,
+        "trm_cop": 3476.11,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B00A128S24",
+    "title": "TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug & Play, diseño de metal sin ventilador, puertos blindados",
+    "timestamp": "2026-12-17T19:28:42.381709+00:00",
+    "timestamp_colombia": "2026-12-17T14:28:42.381709-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B00A128S24",
+      "title": "TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug & Play, diseño de metal sin ventilador, puertos blindados",
+      "category": "Computadores",
+      "brand": "",
+      "price_usd": 12.2,
+      "list_price_usd": 19.79,
+      "avg_90d_usd": 19.79,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51alVG+yVFL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 19.79,
+      "discount_pct": 38.4,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 38.4,
+      "price_vs_90d_badge": "📉 38.4% más barato que su promedio de 90 días ($19.79 USD)",
+      "trm_cop": 3476.11,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41540,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.540 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 24.15,
+      "price_cop": 42409,
+      "price_cop_formatted": "$42.409 COP",
+      "total_landed_cop": 83948,
+      "total_landed_cop_formatted": "$83.948 COP",
+      "savings_usd": 7.59,
+      "savings_cop": 26384,
+      "savings_cop_formatted": "$26.384 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $22.80 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B00A128S24?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B00A128S24",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-17T19:25:29.371518+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)</b>\n📦 <b>TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug &amp; Play, diseño de metal sin ventilador, puertos blindados</b>\n\n💵 <b>Precio Hoy:</b> <b>$12.20 USD</b> (<i>~$42.409 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$19.79 USD</s> → Hoy <b>-38% OFF</b> · <b>Ahorras $7.59 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $22.80 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51alVG+yVFL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)</b>\n📦 <b>TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug &amp; Play, diseño de metal sin ventilador, puertos blindados</b>\n\n💵 <b>Precio Hoy:</b> <b>$12.20 USD</b> (<i>~$42.409 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$19.79 USD</s> → Hoy <b>-38% OFF</b> · <b>Ahorras $7.59 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $22.80 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($12.20 USD)",
+                "url": "https://www.amazon.com/dp/B00A128S24?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B00A128S24"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 547,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797535723,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiNrJDfrhetHOYWmkJcYoW6SAAHrDukAAvYNaxu3gSFF6hwKos__etABAAMCAANzAAM9BA",
+              "file_unique_id": "AQAD9g1rG7eBIUV4",
+              "file_size": 2003,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiNrJDfrhetHOYWmkJcYoW6SAAHrDukAAvYNaxu3gSFF6hwKos__etABAAMCAANtAAM9BA",
+              "file_unique_id": "AQAD9g1rG7eBIUVy",
+              "file_size": 27900,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiNrJDfrhetHOYWmkJcYoW6SAAHrDukAAvYNaxu3gSFF6hwKos__etABAAMCAAN4AAM9BA",
+              "file_unique_id": "AQAD9g1rG7eBIUV9",
+              "file_size": 112109,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiNrJDfrhetHOYWmkJcYoW6SAAHrDukAAvYNaxu3gSFF6hwKos__etABAAMCAAN5AAM9BA",
+              "file_unique_id": "AQAD9g1rG7eBIUV-",
+              "file_size": 169114,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)\n📦 TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug & Play, diseño de metal sin ventilador, puertos blindados\n\n💵 Precio Hoy: $12.20 USD (~$42.409 COP · TRM $3.476)\n📉 Más barato que antes: Antes $19.79 USD → Hoy -38% OFF · Ahorras $7.59 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $22.80 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 177,
+              "type": "bold"
+            },
+            {
+              "offset": 233,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 245,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 257,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 287,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 315,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 332,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 343,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 365,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 565,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 651,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 799,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 814,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 827,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($12.20 USD)",
+                  "url": "https://www.amazon.com/dp/B00A128S24?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B00A128S24"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B00A128S24",
+        "title": "TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug & Play, diseño de metal sin ventilador, puertos blindados",
+        "photo_url": "https://m.media-amazon.com/images/I/51alVG+yVFL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)</b>\n📦 <b>TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug &amp; Play, diseño de metal sin ventilador, puertos blindados</b>\n\n💵 <b>Precio Hoy:</b> <b>$12.20 USD</b> (<i>~$42.409 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$19.79 USD</s> → Hoy <b>-38% OFF</b> · <b>Ahorras $7.59 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $22.80 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($12.20 USD)",
+                "url": "https://www.amazon.com/dp/B00A128S24?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B00A128S24"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B00A128S24?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B00A128S24",
+        "deal_snapshot": {
+          "asin": "B00A128S24",
+          "title": "TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug & Play, diseño de metal sin ventilador, puertos blindados",
+          "price_usd": 12.2,
+          "reference_price_usd": 19.79,
+          "discount_pct": 38,
+          "price_cop": 42409,
+          "trm_cop": 3476.11,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B00A128S24",
+      "title": "TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug & Play, diseño de metal sin ventilador, puertos blindados",
+      "photo_url": "https://m.media-amazon.com/images/I/51alVG+yVFL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-38% OFF)</b>\n📦 <b>TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug &amp; Play, diseño de metal sin ventilador, puertos blindados</b>\n\n💵 <b>Precio Hoy:</b> <b>$12.20 USD</b> (<i>~$42.409 COP</i> · TRM $3.476)\n📉 <b>Más barato que antes:</b> Antes <s>$19.79 USD</s> → Hoy <b>-38% OFF</b> · <b>Ahorras $7.59 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $22.80 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($12.20 USD)",
+              "url": "https://www.amazon.com/dp/B00A128S24?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B00A128S24"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B00A128S24?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B00A128S24",
+      "deal_snapshot": {
+        "asin": "B00A128S24",
+        "title": "TP-Link TL-SG105, conmutador Ethernet Gigabit no administrado de 5 puertos, concentrador de red, divisor Ethernet, Plug & Play, diseño de metal sin ventilador, puertos blindados",
+        "price_usd": 12.2,
+        "reference_price_usd": 19.79,
+        "discount_pct": 38,
+        "price_cop": 42409,
+        "trm_cop": 3476.11,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0F2937DQQ",
     "title": "Astercook Juego de 21 ollas y sartenes antiadherentes, juego de utensilios de cocina de cerámica, mango desmontable, juego de cocina de autocaravana, asas extraíbles, apto para horno, listo para inducción, apilable, negro, regalo del día del padre para hombres",
     "timestamp": "2026-12-17T14:44:05.958106+00:00",
