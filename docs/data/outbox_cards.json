@@ -1,5 +1,944 @@
 [
   {
+    "asin": "B0CXGTGPZQ",
+    "title": "Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de",
+    "timestamp": "2026-12-19T08:45:57.337619+00:00",
+    "timestamp_colombia": "2026-12-19T03:45:57.337619-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CXGTGPZQ",
+      "title": "Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 29.99,
+      "list_price_usd": 49.99,
+      "avg_90d_usd": 49.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71359PHAM1L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 49.99,
+      "discount_pct": 40.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 40.0,
+      "price_vs_90d_badge": "📉 40.0% más barato que su promedio de 90 días ($49.99 USD)",
+      "trm_cop": 3445.69,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41176,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.176 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 41.94,
+      "price_cop": 103336,
+      "price_cop_formatted": "$103.336 COP",
+      "total_landed_cop": 144512,
+      "total_landed_cop_formatted": "$144.512 COP",
+      "savings_usd": 20.0,
+      "savings_cop": 68914,
+      "savings_cop_formatted": "$68.914 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0CXGTGPZQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CXGTGPZQ",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-19T08:42:47.946654+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.99 USD</b> (<i>~$103.336 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$49.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71359PHAM1L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.99 USD</b> (<i>~$103.336 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$49.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($29.99 USD)",
+                "url": "https://www.amazon.com/dp/B0CXGTGPZQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CXGTGPZQ"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 554,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797669961,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiprJkRJh-mhUj-_HGrKY0n69JX2vgACVA1rGym2MEVpQ4Rr4N62ewEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADVA1rGym2MEV4",
+              "file_size": 1856,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiprJkRJh-mhUj-_HGrKY0n69JX2vgACVA1rGym2MEVpQ4Rr4N62ewEAAwIAA20AAz0E",
+              "file_unique_id": "AQADVA1rGym2MEVy",
+              "file_size": 23919,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiprJkRJh-mhUj-_HGrKY0n69JX2vgACVA1rGym2MEVpQ4Rr4N62ewEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADVA1rGym2MEV9",
+              "file_size": 93819,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAiprJkRJh-mhUj-_HGrKY0n69JX2vgACVA1rGym2MEVpQ4Rr4N62ewEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADVA1rGym2MEV-",
+              "file_size": 137945,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)\n📦 Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de\n\n💵 Precio Hoy: $29.99 USD (~$103.336 COP · TRM $3.446)\n📉 Más barato que antes: Antes $49.99 USD → Hoy -40% OFF · Ahorras $20.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 72,
+              "type": "bold"
+            },
+            {
+              "offset": 128,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 140,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 152,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 183,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 211,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 228,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 239,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 262,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 462,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 548,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 695,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 710,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 723,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($29.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0CXGTGPZQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CXGTGPZQ"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CXGTGPZQ",
+        "title": "Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de",
+        "photo_url": "https://m.media-amazon.com/images/I/71359PHAM1L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.99 USD</b> (<i>~$103.336 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$49.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($29.99 USD)",
+                "url": "https://www.amazon.com/dp/B0CXGTGPZQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CXGTGPZQ"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CXGTGPZQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CXGTGPZQ",
+        "deal_snapshot": {
+          "asin": "B0CXGTGPZQ",
+          "title": "Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de",
+          "price_usd": 29.99,
+          "reference_price_usd": 49.99,
+          "discount_pct": 40,
+          "price_cop": 103336,
+          "trm_cop": 3445.69,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CXGTGPZQ",
+      "title": "Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de",
+      "photo_url": "https://m.media-amazon.com/images/I/71359PHAM1L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.99 USD</b> (<i>~$103.336 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$49.99 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $20.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $5.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($29.99 USD)",
+              "url": "https://www.amazon.com/dp/B0CXGTGPZQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CXGTGPZQ"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CXGTGPZQ?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CXGTGPZQ",
+      "deal_snapshot": {
+        "asin": "B0CXGTGPZQ",
+        "title": "Razer BlackShark V2 X Auriculares para juegos Xbox, conector de audio de",
+        "price_usd": 29.99,
+        "reference_price_usd": 49.99,
+        "discount_pct": 40,
+        "price_cop": 103336,
+        "trm_cop": 3445.69,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B09715G57M",
+    "title": "Keurig K-Express - Cafetera compacta de una sola porción, color negro",
+    "timestamp": "2026-12-19T08:45:52.822143+00:00",
+    "timestamp_colombia": "2026-12-19T03:45:52.822143-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B09715G57M",
+      "title": "Keurig K-Express - Cafetera compacta de una sola porción, color negro",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 49.99,
+      "list_price_usd": 109.99,
+      "avg_90d_usd": 109.79,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.34,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71xuVr0CPbL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 109.79,
+      "discount_pct": 54.5,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 54.5,
+      "price_vs_90d_badge": "📉 54.5% más barato que su promedio de 90 días ($109.79 USD)",
+      "trm_cop": 3445.69,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 49.99,
+      "price_cop": 172250,
+      "price_cop_formatted": "$172.250 COP",
+      "total_landed_cop": 172250,
+      "total_landed_cop_formatted": "$172.250 COP",
+      "savings_usd": 59.8,
+      "savings_cop": 206052,
+      "savings_cop_formatted": "$206.052 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B09715G57M?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09715G57M",
+      "is_new_price_drop": true,
+      "previous_price_usd": 59.99,
+      "verified_at": "2026-12-19T08:42:47.946654+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-54% OFF)</b>\n📦 <b>Keurig K-Express - Cafetera compacta de una sola porción, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.99 USD</b> (<i>~$172.250 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$109.79 USD</s> → Hoy <b>-54% OFF</b> · <b>Ahorras $59.80 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71xuVr0CPbL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-54% OFF)</b>\n📦 <b>Keurig K-Express - Cafetera compacta de una sola porción, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.99 USD</b> (<i>~$172.250 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$109.79 USD</s> → Hoy <b>-54% OFF</b> · <b>Ahorras $59.80 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($49.99 USD)",
+                "url": "https://www.amazon.com/dp/B09715G57M?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09715G57M"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 553,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797669957,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAilrJkRE6H4mAl7fkSwkSmVVDBmm9gACUw1rGym2MEXuUwM-M051dwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADUw1rGym2MEV4",
+              "file_size": 1738,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAilrJkRE6H4mAl7fkSwkSmVVDBmm9gACUw1rGym2MEXuUwM-M051dwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADUw1rGym2MEVy",
+              "file_size": 22463,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAilrJkRE6H4mAl7fkSwkSmVVDBmm9gACUw1rGym2MEXuUwM-M051dwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADUw1rGym2MEV9",
+              "file_size": 88264,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAilrJkRE6H4mAl7fkSwkSmVVDBmm9gACUw1rGym2MEXuUwM-M051dwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADUw1rGym2MEV-",
+              "file_size": 129081,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-54% OFF)\n📦 Keurig K-Express - Cafetera compacta de una sola porción, color negro\n\n💵 Precio Hoy: $49.99 USD (~$172.250 COP · TRM $3.446)\n📉 Más barato que antes: Antes $109.79 USD → Hoy -54% OFF · Ahorras $59.80 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 69,
+              "type": "bold"
+            },
+            {
+              "offset": 125,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 137,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 149,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 180,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 208,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 226,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 237,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 260,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 442,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 528,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 722,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 737,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 750,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($49.99 USD)",
+                  "url": "https://www.amazon.com/dp/B09715G57M?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09715G57M"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B09715G57M",
+        "title": "Keurig K-Express - Cafetera compacta de una sola porción, color negro",
+        "photo_url": "https://m.media-amazon.com/images/I/71xuVr0CPbL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-54% OFF)</b>\n📦 <b>Keurig K-Express - Cafetera compacta de una sola porción, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.99 USD</b> (<i>~$172.250 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$109.79 USD</s> → Hoy <b>-54% OFF</b> · <b>Ahorras $59.80 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($49.99 USD)",
+                "url": "https://www.amazon.com/dp/B09715G57M?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09715G57M"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B09715G57M?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09715G57M",
+        "deal_snapshot": {
+          "asin": "B09715G57M",
+          "title": "Keurig K-Express - Cafetera compacta de una sola porción, color negro",
+          "price_usd": 49.99,
+          "reference_price_usd": 109.79,
+          "discount_pct": 54,
+          "price_cop": 172250,
+          "trm_cop": 3445.69,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B09715G57M",
+      "title": "Keurig K-Express - Cafetera compacta de una sola porción, color negro",
+      "photo_url": "https://m.media-amazon.com/images/I/71xuVr0CPbL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-54% OFF)</b>\n📦 <b>Keurig K-Express - Cafetera compacta de una sola porción, color negro</b>\n\n💵 <b>Precio Hoy:</b> <b>$49.99 USD</b> (<i>~$172.250 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$109.79 USD</s> → Hoy <b>-54% OFF</b> · <b>Ahorras $59.80 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($49.99 USD)",
+              "url": "https://www.amazon.com/dp/B09715G57M?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09715G57M"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B09715G57M?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B09715G57M",
+      "deal_snapshot": {
+        "asin": "B09715G57M",
+        "title": "Keurig K-Express - Cafetera compacta de una sola porción, color negro",
+        "price_usd": 49.99,
+        "reference_price_usd": 109.79,
+        "discount_pct": 54,
+        "price_cop": 172250,
+        "trm_cop": 3445.69,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0H7FF64NK",
+    "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
+    "timestamp": "2026-12-19T08:45:50.151792+00:00",
+    "timestamp_colombia": "2026-12-19T03:45:50.151792-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0H7FF64NK",
+      "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 13.99,
+      "list_price_usd": 39.99,
+      "avg_90d_usd": 39.95,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/81FxlUEXpBL._AC_SL1200_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 39.95,
+      "discount_pct": 65.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 65.0,
+      "price_vs_90d_badge": "📉 65.0% más barato que su promedio de 90 días ($39.95 USD)",
+      "trm_cop": 3445.69,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41176,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.176 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 25.94,
+      "price_cop": 48205,
+      "price_cop_formatted": "$48.205 COP",
+      "total_landed_cop": 89381,
+      "total_landed_cop_formatted": "$89.381 COP",
+      "savings_usd": 25.96,
+      "savings_cop": 89450,
+      "savings_cop_formatted": "$89.450 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $21.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK",
+      "is_new_price_drop": true,
+      "previous_price_usd": 14.99,
+      "verified_at": "2026-12-19T08:42:47.946654+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-65% OFF)</b>\n📦 <b>Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box</b>\n\n💵 <b>Precio Hoy:</b> <b>$13.99 USD</b> (<i>~$48.205 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$39.95 USD</s> → Hoy <b>-65% OFF</b> · <b>Ahorras $25.96 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $21.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/81FxlUEXpBL._AC_SL1200_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-65% OFF)</b>\n📦 <b>Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box</b>\n\n💵 <b>Precio Hoy:</b> <b>$13.99 USD</b> (<i>~$48.205 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$39.95 USD</s> → Hoy <b>-65% OFF</b> · <b>Ahorras $25.96 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $21.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($13.99 USD)",
+                "url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 552,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1797669952,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAihrJkRAN5gsehbuR56f5uVoOhrqcQACUg1rGym2MEUHfDpeOpUGnAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADUg1rGym2MEV4",
+              "file_size": 1787,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAihrJkRAN5gsehbuR56f5uVoOhrqcQACUg1rGym2MEUHfDpeOpUGnAEAAwIAA20AAz0E",
+              "file_unique_id": "AQADUg1rGym2MEVy",
+              "file_size": 27245,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAihrJkRAN5gsehbuR56f5uVoOhrqcQACUg1rGym2MEUHfDpeOpUGnAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADUg1rGym2MEV9",
+              "file_size": 112484,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAihrJkRAN5gsehbuR56f5uVoOhrqcQACUg1rGym2MEUHfDpeOpUGnAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADUg1rGym2MEV-",
+              "file_size": 167519,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-65% OFF)\n📦 Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box\n\n💵 Precio Hoy: $13.99 USD (~$48.205 COP · TRM $3.446)\n📉 Más barato que antes: Antes $39.95 USD → Hoy -65% OFF · Ahorras $25.96 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $21.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 74,
+              "type": "bold"
+            },
+            {
+              "offset": 130,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 142,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 154,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 184,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 212,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 229,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 240,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 263,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 463,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 549,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 697,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 712,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 725,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($13.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0H7FF64NK",
+        "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
+        "photo_url": "https://m.media-amazon.com/images/I/81FxlUEXpBL._AC_SL1200_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-65% OFF)</b>\n📦 <b>Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box</b>\n\n💵 <b>Precio Hoy:</b> <b>$13.99 USD</b> (<i>~$48.205 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$39.95 USD</s> → Hoy <b>-65% OFF</b> · <b>Ahorras $25.96 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $21.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($13.99 USD)",
+                "url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK",
+        "deal_snapshot": {
+          "asin": "B0H7FF64NK",
+          "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
+          "price_usd": 13.99,
+          "reference_price_usd": 39.95,
+          "discount_pct": 65,
+          "price_cop": 48205,
+          "trm_cop": 3445.69,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0H7FF64NK",
+      "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
+      "photo_url": "https://m.media-amazon.com/images/I/81FxlUEXpBL._AC_SL1200_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-65% OFF)</b>\n📦 <b>Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box</b>\n\n💵 <b>Precio Hoy:</b> <b>$13.99 USD</b> (<i>~$48.205 COP</i> · TRM $3.446)\n📉 <b>Más barato que antes:</b> Antes <s>$39.95 USD</s> → Hoy <b>-65% OFF</b> · <b>Ahorras $25.96 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $21.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($13.99 USD)",
+              "url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK",
+      "deal_snapshot": {
+        "asin": "B0H7FF64NK",
+        "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
+        "price_usd": 13.99,
+        "reference_price_usd": 39.95,
+        "discount_pct": 65,
+        "price_cop": 48205,
+        "trm_cop": 3445.69,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0GMPN17CC",
     "title": "SILENT HILL: townfall | DAY ONE EDITION - PlayStation 5",
     "timestamp": "2026-12-18T19:55:48.508201+00:00",
@@ -3121,319 +4060,6 @@
         "reference_price_usd": 59.99,
         "discount_pct": 52,
         "price_cop": 99863,
-        "trm_cop": 3505.18,
-        "ships_to_colombia": true,
-        "free_shipping_co": false,
-        "requires_locker": false,
-        "tax_free_colombia": true
-      }
-    }
-  },
-  {
-    "asin": "B0H7FF64NK",
-    "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
-    "timestamp": "2026-12-16T10:13:58.104458+00:00",
-    "timestamp_colombia": "2026-12-16T05:13:58.104458-05:00",
-    "is_colombia_peak_hour": false,
-    "deal": {
-      "asin": "B0H7FF64NK",
-      "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
-      "category": "Gaming",
-      "brand": "",
-      "price_usd": 14.99,
-      "list_price_usd": 39.99,
-      "avg_90d_usd": 39.99,
-      "ships_to_colombia": true,
-      "free_shipping_co": false,
-      "shipping_cost_usd": 11.95,
-      "requires_locker": false,
-      "rating": 4.44,
-      "reviews_count": 100,
-      "image_url": "https://m.media-amazon.com/images/I/81FxlUEXpBL._AC_SL1200_.jpg",
-      "live_verified": true,
-      "detail_verified": true,
-      "has_buybox": true,
-      "delivery_country_confirmed": "CO",
-      "highlights": [
-        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
-        "Elegible para envío internacional AmazonGlobal hacia Colombia",
-        "Garantía de compra directa en Amazon.com"
-      ],
-      "reference_price_usd": 39.99,
-      "discount_pct": 62.5,
-      "cheaper_than_before": true,
-      "vs_avg_90d_pct": 62.5,
-      "price_vs_90d_badge": "📉 62.5% más barato que su promedio de 90 días ($39.99 USD)",
-      "trm_cop": 3505.18,
-      "tax_free_colombia": true,
-      "estimated_import_tax_usd": 0.0,
-      "shipping_cost_cop": 41887,
-      "shipping_cost_formatted": "+$11.95 USD (~$41.887 COP)",
-      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
-      "total_landed_usd": 26.94,
-      "price_cop": 52543,
-      "price_cop_formatted": "$52.543 COP",
-      "total_landed_cop": 94430,
-      "total_landed_cop_formatted": "$94.430 COP",
-      "savings_usd": 25.0,
-      "savings_cop": 87630,
-      "savings_cop_formatted": "$87.630 COP",
-      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
-      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
-      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
-      "approved_for_colombia": true,
-      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
-      "affiliate_url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK",
-      "is_new_price_drop": true,
-      "previous_price_usd": 24.97,
-      "verified_at": "2026-12-16T10:11:10.728558+00:00",
-      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-62% OFF)</b>\n📦 <b>Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.99 USD</b> (<i>~$52.543 COP</i> · TRM $3.505)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-62% OFF</b> · <b>Ahorras $25.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "audited_by": "verificador-colombia-auditor"
-    },
-    "telegram": {
-      "channel": "telegram",
-      "mode": "live",
-      "status": "sent",
-      "token_configured": true,
-      "upload_mode": "rendered_pillepues_card",
-      "http_status": 200,
-      "api_method": "sendPhoto",
-      "payload": {
-        "chat_id": "@pillepues",
-        "photo": "https://m.media-amazon.com/images/I/81FxlUEXpBL._AC_SL1200_.jpg",
-        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-62% OFF)</b>\n📦 <b>Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.99 USD</b> (<i>~$52.543 COP</i> · TRM $3.505)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-62% OFF</b> · <b>Ahorras $25.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($14.99 USD)",
-                "url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK"
-              }
-            ]
-          ]
-        }
-      },
-      "response": {
-        "ok": true,
-        "result": {
-          "message_id": 541,
-          "sender_chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "date": 1797416041,
-          "photo": [
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAh1rImRpyyizEQ8KWTO_hQ_zXxg8YAACOw1rGwuHGEU7MxQLS-3DDgEAAwIAA3MAAz0E",
-              "file_unique_id": "AQADOw1rGwuHGEV4",
-              "file_size": 1792,
-              "width": 90,
-              "height": 90
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAh1rImRpyyizEQ8KWTO_hQ_zXxg8YAACOw1rGwuHGEU7MxQLS-3DDgEAAwIAA20AAz0E",
-              "file_unique_id": "AQADOw1rGwuHGEVy",
-              "file_size": 27233,
-              "width": 320,
-              "height": 320
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAh1rImRpyyizEQ8KWTO_hQ_zXxg8YAACOw1rGwuHGEU7MxQLS-3DDgEAAwIAA3gAAz0E",
-              "file_unique_id": "AQADOw1rGwuHGEV9",
-              "file_size": 112447,
-              "width": 800,
-              "height": 800
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAh1rImRpyyizEQ8KWTO_hQ_zXxg8YAACOw1rGwuHGEU7MxQLS-3DDgEAAwIAA3kAAz0E",
-              "file_unique_id": "AQADOw1rGwuHGEV-",
-              "file_size": 167416,
-              "width": 1080,
-              "height": 1080
-            }
-          ],
-          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-62% OFF)\n📦 Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box\n\n💵 Precio Hoy: $14.99 USD (~$52.543 COP · TRM $3.505)\n📉 Más barato que antes: Antes $39.99 USD → Hoy -62% OFF · Ahorras $25.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
-          "caption_entities": [
-            {
-              "offset": 3,
-              "length": 44,
-              "type": "bold"
-            },
-            {
-              "offset": 51,
-              "length": 74,
-              "type": "bold"
-            },
-            {
-              "offset": 130,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 142,
-              "length": 10,
-              "type": "bold"
-            },
-            {
-              "offset": 154,
-              "length": 12,
-              "type": "italic"
-            },
-            {
-              "offset": 184,
-              "length": 21,
-              "type": "bold"
-            },
-            {
-              "offset": 212,
-              "length": 10,
-              "type": "strikethrough"
-            },
-            {
-              "offset": 229,
-              "length": 8,
-              "type": "bold"
-            },
-            {
-              "offset": 240,
-              "length": 18,
-              "type": "bold"
-            },
-            {
-              "offset": 263,
-              "length": 6,
-              "type": "bold"
-            },
-            {
-              "offset": 463,
-              "length": 10,
-              "type": "url"
-            },
-            {
-              "offset": 549,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 697,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 712,
-              "length": 10,
-              "type": "mention"
-            },
-            {
-              "offset": 725,
-              "length": 94,
-              "type": "italic"
-            }
-          ],
-          "reply_markup": {
-            "inline_keyboard": [
-              [
-                {
-                  "text": "🛒 Comprar en Amazon.com ($14.99 USD)",
-                  "url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-                }
-              ],
-              [
-                {
-                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK"
-                }
-              ]
-            ]
-          }
-        }
-      },
-      "card": {
-        "asin": "B0H7FF64NK",
-        "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
-        "photo_url": "https://m.media-amazon.com/images/I/81FxlUEXpBL._AC_SL1200_.jpg",
-        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-62% OFF)</b>\n📦 <b>Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.99 USD</b> (<i>~$52.543 COP</i> · TRM $3.505)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-62% OFF</b> · <b>Ahorras $25.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($14.99 USD)",
-                "url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK"
-              }
-            ]
-          ]
-        },
-        "affiliate_url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK",
-        "deal_snapshot": {
-          "asin": "B0H7FF64NK",
-          "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
-          "price_usd": 14.99,
-          "reference_price_usd": 39.99,
-          "discount_pct": 62,
-          "price_cop": 52543,
-          "trm_cop": 3505.18,
-          "ships_to_colombia": true,
-          "free_shipping_co": false,
-          "requires_locker": false,
-          "tax_free_colombia": true
-        }
-      }
-    },
-    "telegram_card": {
-      "asin": "B0H7FF64NK",
-      "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
-      "photo_url": "https://m.media-amazon.com/images/I/81FxlUEXpBL._AC_SL1200_.jpg",
-      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-62% OFF)</b>\n📦 <b>Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.99 USD</b> (<i>~$52.543 COP</i> · TRM $3.505)\n📉 <b>Más barato que antes:</b> Antes <s>$39.99 USD</s> → Hoy <b>-62% OFF</b> · <b>Ahorras $25.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "parse_mode": "HTML",
-      "reply_markup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Comprar en Amazon.com ($14.99 USD)",
-              "url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-            }
-          ],
-          [
-            {
-              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK"
-            }
-          ]
-        ]
-      },
-      "affiliate_url": "https://www.amazon.com/dp/B0H7FF64NK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0H7FF64NK",
-      "deal_snapshot": {
-        "asin": "B0H7FF64NK",
-        "title": "Just Dance Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
-        "price_usd": 14.99,
-        "reference_price_usd": 39.99,
-        "discount_pct": 62,
-        "price_cop": 52543,
         "trm_cop": 3505.18,
         "ships_to_colombia": true,
         "free_shipping_co": false,
