@@ -1,5 +1,33 @@
 [
   {
+    "asin": "B0H3ZWK6T7",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0F9YFLVJN",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0H88DCWJL",
+    "category": "Tecnología"
+  },
+  {
+    "asin": "B0BDKJFRX4",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B07CVX3516",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0D7W3R7T9",
+    "category": "Computadores"
+  },
+  {
+    "asin": "B0DS1S2Z7L",
+    "category": "Gaming"
+  },
+  {
     "asin": "B0G77TSHLN",
     "category": "Tecnología"
   },
@@ -480,123 +508,95 @@
     "category": "Tecnología"
   },
   {
-    "asin": "B0GD6R7CFJ",
+    "asin": "B0GYHG5Z97",
     "category": "Tecnología"
   },
   {
-    "asin": "B0DPZLWX8J",
+    "asin": "B0G1PJLWLZ",
     "category": "Tecnología"
   },
   {
-    "asin": "B0D6SX8VLQ",
+    "asin": "B0GMTNSFR3",
     "category": "Tecnología"
   },
   {
-    "asin": "B0D6V1H9PM",
+    "asin": "B0GZLSN6ZR",
     "category": "Tecnología"
   },
   {
-    "asin": "B0CTMS23DZ",
+    "asin": "B0GQJ16BYP",
     "category": "Tecnología"
   },
   {
-    "asin": "B0CFPTK5JG",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B09MDTL3G1",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0HMYBC87T",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0FLYDWQDZ",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0FLYD7G7D",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0FLYL568F",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0HPJ7GTND",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0C9V811L6",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0DDWC93VC",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0F8VZ7QVX",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0F1YGC8KB",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B0GGFG69YQ",
-    "category": "Tecnología"
-  },
-  {
-    "asin": "B088FSHMQ3",
+    "asin": "B07CMS5Q6P",
     "category": "Computadores"
   },
   {
-    "asin": "B0CDWNJW76",
+    "asin": "B079JLY5M5",
     "category": "Computadores"
   },
   {
-    "asin": "B0C2V1512F",
+    "asin": "B0BWK8QVZ2",
     "category": "Computadores"
   },
   {
-    "asin": "B082Z1YYRK",
+    "asin": "B08M9HND4F",
     "category": "Computadores"
   },
   {
-    "asin": "B0GGPBR4YP",
-    "category": "Tecnología"
+    "asin": "B08RHD97QY",
+    "category": "Computadores"
   },
   {
-    "asin": "B0FT995SPF",
-    "category": "Tecnología"
+    "asin": "B0BXGFFSL1",
+    "category": "Computadores"
   },
   {
-    "asin": "B0H1392PFB",
-    "category": "Tecnología"
+    "asin": "B004YAVF8I",
+    "category": "Computadores"
   },
   {
-    "asin": "B0FW34MF6F",
-    "category": "Tecnología"
+    "asin": "B07DDK3W5D",
+    "category": "Computadores"
   },
   {
-    "asin": "B0GWD4NN11",
-    "category": "Tecnología"
+    "asin": "B0FLB3D1M9",
+    "category": "Computadores"
   },
   {
-    "asin": "B0HHLTJQCS",
-    "category": "Tecnología"
+    "asin": "B0B7535QC3",
+    "category": "Gaming"
   },
   {
-    "asin": "B0GH6XYLQK",
-    "category": "Tecnología"
+    "asin": "B0DHYG4B6W",
+    "category": "Gaming"
   },
   {
-    "asin": "B0HFB8N519",
-    "category": "Tecnología"
+    "asin": "B0HPL7XTW4",
+    "category": "Gaming"
   },
   {
-    "asin": "B0GHY4PR3N",
-    "category": "Tecnología"
+    "asin": "B0D92B8QLG",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B07NSSPV9S",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B07L4BM851",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0FLQ1C9XW",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0F8R7QS54",
+    "category": "Gaming"
+  },
+  {
+    "asin": "B0C91MLPNG",
+    "category": "Gaming"
   }
 ]
