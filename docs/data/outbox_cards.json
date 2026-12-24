@@ -1,5 +1,944 @@
 [
   {
+    "asin": "B08DKHYLLV",
+    "title": "Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y más de 450 Sonidos, Banqueta, Auriculares, Baquetas, USB MIDI, Lecciones de Melodics (5",
+    "timestamp": "2026-12-24T09:21:42.147609+00:00",
+    "timestamp_colombia": "2026-12-24T04:21:42.147609-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B08DKHYLLV",
+      "title": "Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y más de 450 Sonidos, Banqueta, Auriculares, Baquetas, USB MIDI, Lecciones de Melodics (5",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 339.99,
+      "list_price_usd": 449.99,
+      "avg_90d_usd": 449.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.54,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71K37XjJ+sL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 449.99,
+      "discount_pct": 24.4,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 24.4,
+      "price_vs_90d_badge": "📉 24.4% más barato que su promedio de 90 días ($449.99 USD)",
+      "trm_cop": 3450.9,
+      "tax_free_colombia": false,
+      "estimated_import_tax_usd": 64.6,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 404.59,
+      "price_cop": 1173271,
+      "price_cop_formatted": "$1.173.271 COP",
+      "total_landed_cop": 1396200,
+      "total_landed_cop_formatted": "$1.396.200 COP",
+      "savings_usd": 110.0,
+      "savings_cop": 379599,
+      "savings_cop_formatted": "$379.599 COP",
+      "tax_badge_co": "⚠️ Paga IVA Importación (> $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.",
+      "affiliate_url": "https://www.amazon.com/dp/B08DKHYLLV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08DKHYLLV",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-24T09:18:27.650922+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-24% OFF)</b>\n📦 <b>Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y...</b>\n\n💵 <b>Precio Hoy:</b> <b>$339.99 USD</b> (<i>~$1.173.271 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$449.99 USD</s> → Hoy <b>-24% OFF</b> · <b>Ahorras $110.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71K37XjJ+sL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-24% OFF)</b>\n📦 <b>Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y...</b>\n\n💵 <b>Precio Hoy:</b> <b>$339.99 USD</b> (<i>~$1.173.271 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$449.99 USD</s> → Hoy <b>-24% OFF</b> · <b>Ahorras $110.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($339.99 USD)",
+                "url": "https://www.amazon.com/dp/B08DKHYLLV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08DKHYLLV"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 567,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1798104106,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjdrLOQqJ5D1xfRqR4ZL8WTRC9rspAACEw1rGzEwaUUgxTKUMp_-8gEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADEw1rGzEwaUV4",
+              "file_size": 2081,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjdrLOQqJ5D1xfRqR4ZL8WTRC9rspAACEw1rGzEwaUUgxTKUMp_-8gEAAwIAA20AAz0E",
+              "file_unique_id": "AQADEw1rGzEwaUVy",
+              "file_size": 28392,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjdrLOQqJ5D1xfRqR4ZL8WTRC9rspAACEw1rGzEwaUUgxTKUMp_-8gEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADEw1rGzEwaUV9",
+              "file_size": 110185,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjdrLOQqJ5D1xfRqR4ZL8WTRC9rspAACEw1rGzEwaUUgxTKUMp_-8gEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADEw1rGzEwaUV-",
+              "file_size": 163303,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-24% OFF)\n📦 Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y...\n\n💵 Precio Hoy: $339.99 USD (~$1.173.271 COP · TRM $3.451)\n📉 Más barato que antes: Antes $449.99 USD → Hoy -24% OFF · Ahorras $110.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (> $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 Tip PillePues: Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 113,
+              "type": "bold"
+            },
+            {
+              "offset": 163,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 175,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 188,
+              "length": 15,
+              "type": "italic"
+            },
+            {
+              "offset": 221,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 249,
+              "length": 11,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 267,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 278,
+              "length": 19,
+              "type": "bold"
+            },
+            {
+              "offset": 302,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 486,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 508,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 673,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 688,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 701,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($339.99 USD)",
+                  "url": "https://www.amazon.com/dp/B08DKHYLLV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08DKHYLLV"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B08DKHYLLV",
+        "title": "Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y más de 450 Sonidos, Banqueta, Auriculares, Baquetas, USB MIDI, Lecciones de Melodics (5",
+        "photo_url": "https://m.media-amazon.com/images/I/71K37XjJ+sL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-24% OFF)</b>\n📦 <b>Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y...</b>\n\n💵 <b>Precio Hoy:</b> <b>$339.99 USD</b> (<i>~$1.173.271 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$449.99 USD</s> → Hoy <b>-24% OFF</b> · <b>Ahorras $110.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($339.99 USD)",
+                "url": "https://www.amazon.com/dp/B08DKHYLLV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08DKHYLLV"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B08DKHYLLV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08DKHYLLV",
+        "deal_snapshot": {
+          "asin": "B08DKHYLLV",
+          "title": "Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y más de 450 Sonidos, Banqueta, Auriculares, Baquetas, USB MIDI, Lecciones de Melodics (5",
+          "price_usd": 339.99,
+          "reference_price_usd": 449.99,
+          "discount_pct": 24,
+          "price_cop": 1173271,
+          "trm_cop": 3450.9,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": false
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B08DKHYLLV",
+      "title": "Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y más de 450 Sonidos, Banqueta, Auriculares, Baquetas, USB MIDI, Lecciones de Melodics (5",
+      "photo_url": "https://m.media-amazon.com/images/I/71K37XjJ+sL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-24% OFF)</b>\n📦 <b>Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y...</b>\n\n💵 <b>Precio Hoy:</b> <b>$339.99 USD</b> (<i>~$1.173.271 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$449.99 USD</s> → Hoy <b>-24% OFF</b> · <b>Ahorras $110.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 ⚠️ Paga IVA Importación (&gt; $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n\n💡 <b>Tip PillePues:</b> Supera el tope de $200 USD de la DIAN (aplica ~19% de IVA de importación). Paga en USD en el checkout de Amazon para ahorrar en la tasa de cambio.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($339.99 USD)",
+              "url": "https://www.amazon.com/dp/B08DKHYLLV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08DKHYLLV"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B08DKHYLLV?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B08DKHYLLV",
+      "deal_snapshot": {
+        "asin": "B08DKHYLLV",
+        "title": "Donner DED-200 - Baterías Eléctricas con Almohadillas de Malla Silenciosa, 2 Platillos con Ahogador, 31 Kits y más de 450 Sonidos, Banqueta, Auriculares, Baquetas, USB MIDI, Lecciones de Melodics (5",
+        "price_usd": 339.99,
+        "reference_price_usd": 449.99,
+        "discount_pct": 24,
+        "price_cop": 1173271,
+        "trm_cop": 3450.9,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": false
+      }
+    }
+  },
+  {
+    "asin": "B0BXGFFSL1",
+    "title": "Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado",
+    "timestamp": "2026-12-24T09:21:37.412813+00:00",
+    "timestamp_colombia": "2026-12-24T04:21:37.412813-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0BXGFFSL1",
+      "title": "Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 29.0,
+      "list_price_usd": 39.99,
+      "avg_90d_usd": 39.3,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71A0Pp767BL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 39.3,
+      "discount_pct": 26.2,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 26.2,
+      "price_vs_90d_badge": "📉 26.2% más barato que su promedio de 90 días ($39.30 USD)",
+      "trm_cop": 3450.9,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41238,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.238 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 40.95,
+      "price_cop": 100076,
+      "price_cop_formatted": "$100.076 COP",
+      "total_landed_cop": 141314,
+      "total_landed_cop_formatted": "$141.314 COP",
+      "savings_usd": 10.3,
+      "savings_cop": 35544,
+      "savings_cop_formatted": "$35.544 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $6.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0BXGFFSL1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BXGFFSL1",
+      "is_new_price_drop": true,
+      "previous_price_usd": 34.9,
+      "verified_at": "2026-12-24T09:18:27.650922+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-26% OFF)</b>\n📦 <b>Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.00 USD</b> (<i>~$100.076 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$39.30 USD</s> → Hoy <b>-26% OFF</b> · <b>Ahorras $10.30 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $6.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71A0Pp767BL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-26% OFF)</b>\n📦 <b>Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.00 USD</b> (<i>~$100.076 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$39.30 USD</s> → Hoy <b>-26% OFF</b> · <b>Ahorras $10.30 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $6.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($29.00 USD)",
+                "url": "https://www.amazon.com/dp/B0BXGFFSL1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BXGFFSL1"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 566,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1798104101,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjZrLOQle9OifJd0fr4WZa1lOr7RawACEg1rGzEwaUVjarBj6cFbFAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADEg1rGzEwaUV4",
+              "file_size": 1740,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjZrLOQle9OifJd0fr4WZa1lOr7RawACEg1rGzEwaUVjarBj6cFbFAEAAwIAA20AAz0E",
+              "file_unique_id": "AQADEg1rGzEwaUVy",
+              "file_size": 22197,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjZrLOQle9OifJd0fr4WZa1lOr7RawACEg1rGzEwaUVjarBj6cFbFAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADEg1rGzEwaUV9",
+              "file_size": 84961,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjZrLOQle9OifJd0fr4WZa1lOr7RawACEg1rGzEwaUVjarBj6cFbFAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADEg1rGzEwaUV-",
+              "file_size": 123805,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-26% OFF)\n📦 Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado\n\n💵 Precio Hoy: $29.00 USD (~$100.076 COP · TRM $3.451)\n📉 Más barato que antes: Antes $39.30 USD → Hoy -26% OFF · Ahorras $10.30 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $6.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 69,
+              "type": "bold"
+            },
+            {
+              "offset": 119,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 131,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 143,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 174,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 202,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 219,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 230,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 253,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 453,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 539,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 686,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 701,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 714,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($29.00 USD)",
+                  "url": "https://www.amazon.com/dp/B0BXGFFSL1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BXGFFSL1"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0BXGFFSL1",
+        "title": "Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado",
+        "photo_url": "https://m.media-amazon.com/images/I/71A0Pp767BL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-26% OFF)</b>\n📦 <b>Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.00 USD</b> (<i>~$100.076 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$39.30 USD</s> → Hoy <b>-26% OFF</b> · <b>Ahorras $10.30 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $6.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($29.00 USD)",
+                "url": "https://www.amazon.com/dp/B0BXGFFSL1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BXGFFSL1"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0BXGFFSL1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BXGFFSL1",
+        "deal_snapshot": {
+          "asin": "B0BXGFFSL1",
+          "title": "Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado",
+          "price_usd": 29.0,
+          "reference_price_usd": 39.3,
+          "discount_pct": 26,
+          "price_cop": 100076,
+          "trm_cop": 3450.9,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0BXGFFSL1",
+      "title": "Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado",
+      "photo_url": "https://m.media-amazon.com/images/I/71A0Pp767BL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-26% OFF)</b>\n📦 <b>Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado</b>\n\n💵 <b>Precio Hoy:</b> <b>$29.00 USD</b> (<i>~$100.076 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$39.30 USD</s> → Hoy <b>-26% OFF</b> · <b>Ahorras $10.30 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $6.00 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($29.00 USD)",
+              "url": "https://www.amazon.com/dp/B0BXGFFSL1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BXGFFSL1"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0BXGFFSL1?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0BXGFFSL1",
+      "deal_snapshot": {
+        "asin": "B0BXGFFSL1",
+        "title": "Logitech Brio 101 Full HD 1080p Webcam para PC, micrófono incorporado",
+        "price_usd": 29.0,
+        "reference_price_usd": 39.3,
+        "discount_pct": 26,
+        "price_cop": 100076,
+        "trm_cop": 3450.9,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B014EUQOGK",
+    "title": "Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora",
+    "timestamp": "2026-12-24T09:21:34.653226+00:00",
+    "timestamp_colombia": "2026-12-24T04:21:34.653226-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B014EUQOGK",
+      "title": "Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora",
+      "category": "Computadores",
+      "brand": "",
+      "price_usd": 24.99,
+      "list_price_usd": 34.99,
+      "avg_90d_usd": 34.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/51yjnWJ5urL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 34.99,
+      "discount_pct": 28.6,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 28.6,
+      "price_vs_90d_badge": "📉 28.6% más barato que su promedio de 90 días ($34.99 USD)",
+      "trm_cop": 3450.9,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41238,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.238 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 36.94,
+      "price_cop": 86238,
+      "price_cop_formatted": "$86.238 COP",
+      "total_landed_cop": 127476,
+      "total_landed_cop_formatted": "$127.476 COP",
+      "savings_usd": 10.0,
+      "savings_cop": 34509,
+      "savings_cop_formatted": "$34.509 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $10.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B014EUQOGK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B014EUQOGK",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-24T09:18:27.650922+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora</b>\n\n💵 <b>Precio Hoy:</b> <b>$24.99 USD</b> (<i>~$86.238 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $10.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/51yjnWJ5urL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora</b>\n\n💵 <b>Precio Hoy:</b> <b>$24.99 USD</b> (<i>~$86.238 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $10.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($24.99 USD)",
+                "url": "https://www.amazon.com/dp/B014EUQOGK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B014EUQOGK"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 565,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1798104097,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjVrLOQgIyRPyDD2CmRd0nPWgpZ2xwACEQ1rGzEwaUX1qyYSQ3GZvQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADEQ1rGzEwaUV4",
+              "file_size": 1848,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjVrLOQgIyRPyDD2CmRd0nPWgpZ2xwACEQ1rGzEwaUX1qyYSQ3GZvQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADEQ1rGzEwaUVy",
+              "file_size": 26985,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjVrLOQgIyRPyDD2CmRd0nPWgpZ2xwACEQ1rGzEwaUX1qyYSQ3GZvQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADEQ1rGzEwaUV9",
+              "file_size": 105708,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjVrLOQgIyRPyDD2CmRd0nPWgpZ2xwACEQ1rGzEwaUX1qyYSQ3GZvQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADEQ1rGzEwaUV-",
+              "file_size": 158293,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-29% OFF)\n📦 Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora\n\n💵 Precio Hoy: $24.99 USD (~$86.238 COP · TRM $3.451)\n📉 Más barato que antes: Antes $34.99 USD → Hoy -29% OFF · Ahorras $10.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $10.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 88,
+              "type": "bold"
+            },
+            {
+              "offset": 138,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 150,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 162,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 192,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 220,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 237,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 248,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 271,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 471,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 557,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 705,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 720,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 733,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($24.99 USD)",
+                  "url": "https://www.amazon.com/dp/B014EUQOGK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B014EUQOGK"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B014EUQOGK",
+        "title": "Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora",
+        "photo_url": "https://m.media-amazon.com/images/I/51yjnWJ5urL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora</b>\n\n💵 <b>Precio Hoy:</b> <b>$24.99 USD</b> (<i>~$86.238 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $10.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($24.99 USD)",
+                "url": "https://www.amazon.com/dp/B014EUQOGK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B014EUQOGK"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B014EUQOGK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B014EUQOGK",
+        "deal_snapshot": {
+          "asin": "B014EUQOGK",
+          "title": "Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora",
+          "price_usd": 24.99,
+          "reference_price_usd": 34.99,
+          "discount_pct": 29,
+          "price_cop": 86238,
+          "trm_cop": 3450.9,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B014EUQOGK",
+      "title": "Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora",
+      "photo_url": "https://m.media-amazon.com/images/I/51yjnWJ5urL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-29% OFF)</b>\n📦 <b>Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora</b>\n\n💵 <b>Precio Hoy:</b> <b>$24.99 USD</b> (<i>~$86.238 COP</i> · TRM $3.451)\n📉 <b>Más barato que antes:</b> Antes <s>$34.99 USD</s> → Hoy <b>-29% OFF</b> · <b>Ahorras $10.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $10.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($24.99 USD)",
+              "url": "https://www.amazon.com/dp/B014EUQOGK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B014EUQOGK"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B014EUQOGK?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B014EUQOGK",
+      "deal_snapshot": {
+        "asin": "B014EUQOGK",
+        "title": "Logitech K400 920-007119 Plus teclado táctil inalámbrico para TV conectado a computadora",
+        "price_usd": 24.99,
+        "reference_price_usd": 34.99,
+        "discount_pct": 29,
+        "price_cop": 86238,
+        "trm_cop": 3450.9,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B08BC88KG1",
     "title": "Body Restore Tabletas para Ducha de Eucalipto, 15 Unidades Aromaterapia",
     "timestamp": "2026-12-23T21:57:29.298009+00:00",
