@@ -1,5 +1,631 @@
 [
   {
+    "asin": "B000JCCT9Y",
+    "title": "Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El",
+    "timestamp": "2026-12-25T16:33:15.227120+00:00",
+    "timestamp_colombia": "2026-12-25T11:33:15.227120-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B000JCCT9Y",
+      "title": "Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 14.99,
+      "list_price_usd": 19.98,
+      "avg_90d_usd": 19.98,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.84,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71ljpL+UNTL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 19.98,
+      "discount_pct": 25.0,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 25.0,
+      "price_vs_90d_badge": "📉 25.0% más barato que su promedio de 90 días ($19.98 USD)",
+      "trm_cop": 3386.6,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 40470,
+      "shipping_cost_formatted": "+$11.95 USD (~$40.470 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 26.94,
+      "price_cop": 50765,
+      "price_cop_formatted": "$50.765 COP",
+      "total_landed_cop": 91235,
+      "total_landed_cop_formatted": "$91.235 COP",
+      "savings_usd": 4.99,
+      "savings_cop": 16899,
+      "savings_cop_formatted": "$16.899 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B000JCCT9Y?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B000JCCT9Y",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-25T16:30:09.403608+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.99 USD</b> (<i>~$50.765 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$19.98 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $4.99 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71ljpL+UNTL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.99 USD</b> (<i>~$50.765 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$19.98 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $4.99 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($14.99 USD)",
+                "url": "https://www.amazon.com/dp/B000JCCT9Y?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B000JCCT9Y"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 574,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1798216399,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAj5rLprP9667VOWbWW_6imxGL0y3JwACXwxrG6AheEUDpm14puqSEwEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADXwxrG6AheEV4",
+              "file_size": 2075,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAj5rLprP9667VOWbWW_6imxGL0y3JwACXwxrG6AheEUDpm14puqSEwEAAwIAA20AAz0E",
+              "file_unique_id": "AQADXwxrG6AheEVy",
+              "file_size": 29462,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAj5rLprP9667VOWbWW_6imxGL0y3JwACXwxrG6AheEUDpm14puqSEwEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADXwxrG6AheEV9",
+              "file_size": 118032,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAj5rLprP9667VOWbWW_6imxGL0y3JwACXwxrG6AheEUDpm14puqSEwEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADXwxrG6AheEV-",
+              "file_size": 178922,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-25% OFF)\n📦 Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El\n\n💵 Precio Hoy: $14.99 USD (~$50.765 COP · TRM $3.387)\n📉 Más barato que antes: Antes $19.98 USD → Hoy -25% OFF · Ahorras $4.99 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 68,
+              "type": "bold"
+            },
+            {
+              "offset": 118,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 130,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 142,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 172,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 200,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 217,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 228,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 250,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 450,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 536,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 684,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 699,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 712,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($14.99 USD)",
+                  "url": "https://www.amazon.com/dp/B000JCCT9Y?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B000JCCT9Y"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B000JCCT9Y",
+        "title": "Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El",
+        "photo_url": "https://m.media-amazon.com/images/I/71ljpL+UNTL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.99 USD</b> (<i>~$50.765 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$19.98 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $4.99 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($14.99 USD)",
+                "url": "https://www.amazon.com/dp/B000JCCT9Y?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B000JCCT9Y"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B000JCCT9Y?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B000JCCT9Y",
+        "deal_snapshot": {
+          "asin": "B000JCCT9Y",
+          "title": "Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El",
+          "price_usd": 14.99,
+          "reference_price_usd": 19.98,
+          "discount_pct": 25,
+          "price_cop": 50765,
+          "trm_cop": 3386.6,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B000JCCT9Y",
+      "title": "Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El",
+      "photo_url": "https://m.media-amazon.com/images/I/71ljpL+UNTL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.99 USD</b> (<i>~$50.765 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$19.98 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $4.99 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($14.99 USD)",
+              "url": "https://www.amazon.com/dp/B000JCCT9Y?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B000JCCT9Y"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B000JCCT9Y?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B000JCCT9Y",
+      "deal_snapshot": {
+        "asin": "B000JCCT9Y",
+        "title": "Baterías Energizer Max D, pilas alcalinas D prémium (8 baterías). El",
+        "price_usd": 14.99,
+        "reference_price_usd": 19.98,
+        "discount_pct": 25,
+        "price_cop": 50765,
+        "trm_cop": 3386.6,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0CLQTTVWD",
+    "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
+    "timestamp": "2026-12-25T16:33:13.262953+00:00",
+    "timestamp_colombia": "2026-12-25T11:33:13.262953-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0CLQTTVWD",
+      "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 50.0,
+      "list_price_usd": 100.0,
+      "avg_90d_usd": 99.87,
+      "ships_to_colombia": true,
+      "free_shipping_co": true,
+      "shipping_cost_usd": 0.0,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61+Goq1+g1L._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 99.87,
+      "discount_pct": 49.9,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 49.9,
+      "price_vs_90d_badge": "📉 49.9% más barato que su promedio de 90 días ($99.87 USD)",
+      "trm_cop": 3386.6,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 0,
+      "shipping_cost_formatted": "GRATIS ($0 USD)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 50.0,
+      "price_cop": 169330,
+      "price_cop_formatted": "$169.330 COP",
+      "total_landed_cop": 169330,
+      "total_landed_cop_formatted": "$169.330 COP",
+      "savings_usd": 49.87,
+      "savings_cop": 168890,
+      "savings_cop_formatted": "$168.890 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
+      "affiliate_url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD",
+      "is_new_price_drop": true,
+      "previous_price_usd": 60.0,
+      "verified_at": "2026-12-25T16:30:09.403608+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Columbia Watertight II Chaqueta impermeable, para hombre</b>\n\n💵 <b>Precio Hoy:</b> <b>$50.00 USD</b> (<i>~$169.330 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$99.87 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $49.87 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61+Goq1+g1L._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Columbia Watertight II Chaqueta impermeable, para hombre</b>\n\n💵 <b>Precio Hoy:</b> <b>$50.00 USD</b> (<i>~$169.330 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$99.87 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $49.87 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($50.00 USD)",
+                "url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 573,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1798216394,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAj1rLprKmHPrjwzyLjDpXAABNjJjFyYAAl4MaxugIXhFMgK6C03rXIUBAAMCAANzAAM9BA",
+              "file_unique_id": "AQADXgxrG6AheEV4",
+              "file_size": 1640,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAj1rLprKmHPrjwzyLjDpXAABNjJjFyYAAl4MaxugIXhFMgK6C03rXIUBAAMCAANtAAM9BA",
+              "file_unique_id": "AQADXgxrG6AheEVy",
+              "file_size": 22071,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAj1rLprKmHPrjwzyLjDpXAABNjJjFyYAAl4MaxugIXhFMgK6C03rXIUBAAMCAAN4AAM9BA",
+              "file_unique_id": "AQADXgxrG6AheEV9",
+              "file_size": 87454,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAj1rLprKmHPrjwzyLjDpXAABNjJjFyYAAl4MaxugIXhFMgK6C03rXIUBAAMCAAN5AAM9BA",
+              "file_unique_id": "AQADXgxrG6AheEV-",
+              "file_size": 128046,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)\n📦 Columbia Watertight II Chaqueta impermeable, para hombre\n\n💵 Precio Hoy: $50.00 USD (~$169.330 COP · TRM $3.387)\n📉 Más barato que antes: Antes $99.87 USD → Hoy -50% OFF · Ahorras $49.87 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 56,
+              "type": "bold"
+            },
+            {
+              "offset": 112,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 124,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 136,
+              "length": 13,
+              "type": "italic"
+            },
+            {
+              "offset": 167,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 195,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 212,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 223,
+              "length": 18,
+              "type": "bold"
+            },
+            {
+              "offset": 246,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 428,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 514,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 708,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 723,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 736,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($50.00 USD)",
+                  "url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0CLQTTVWD",
+        "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
+        "photo_url": "https://m.media-amazon.com/images/I/61+Goq1+g1L._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Columbia Watertight II Chaqueta impermeable, para hombre</b>\n\n💵 <b>Precio Hoy:</b> <b>$50.00 USD</b> (<i>~$169.330 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$99.87 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $49.87 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($50.00 USD)",
+                "url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD",
+        "deal_snapshot": {
+          "asin": "B0CLQTTVWD",
+          "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
+          "price_usd": 50.0,
+          "reference_price_usd": 99.87,
+          "discount_pct": 50,
+          "price_cop": 169330,
+          "trm_cop": 3386.6,
+          "ships_to_colombia": true,
+          "free_shipping_co": true,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0CLQTTVWD",
+      "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
+      "photo_url": "https://m.media-amazon.com/images/I/61+Goq1+g1L._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-50% OFF)</b>\n📦 <b>Columbia Watertight II Chaqueta impermeable, para hombre</b>\n\n💵 <b>Precio Hoy:</b> <b>$50.00 USD</b> (<i>~$169.330 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$99.87 USD</s> → Hoy <b>-50% OFF</b> · <b>Ahorras $49.87 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($50.00 USD)",
+              "url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD",
+      "deal_snapshot": {
+        "asin": "B0CLQTTVWD",
+        "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
+        "price_usd": 50.0,
+        "reference_price_usd": 99.87,
+        "discount_pct": 50,
+        "price_cop": 169330,
+        "trm_cop": 3386.6,
+        "ships_to_colombia": true,
+        "free_shipping_co": true,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0BQLLB61B",
     "title": "Anker 332 USB-C Hub, 5 en 1, HDMI 4K, USB-C de 5 Gbps y 2 USB-A, Negro",
     "timestamp": "2026-12-25T08:58:42.770720+00:00",
@@ -620,319 +1246,6 @@
         "trm_cop": 3386.6,
         "ships_to_colombia": true,
         "free_shipping_co": false,
-        "requires_locker": false,
-        "tax_free_colombia": true
-      }
-    }
-  },
-  {
-    "asin": "B0CLQTTVWD",
-    "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
-    "timestamp": "2026-12-24T21:44:51.648344+00:00",
-    "timestamp_colombia": "2026-12-24T16:44:51.648344-05:00",
-    "is_colombia_peak_hour": false,
-    "deal": {
-      "asin": "B0CLQTTVWD",
-      "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
-      "category": "Tecnología",
-      "brand": "",
-      "price_usd": 60.0,
-      "list_price_usd": 100.0,
-      "avg_90d_usd": 100.0,
-      "ships_to_colombia": true,
-      "free_shipping_co": true,
-      "shipping_cost_usd": 0.0,
-      "requires_locker": false,
-      "rating": 4.74,
-      "reviews_count": 100,
-      "image_url": "https://m.media-amazon.com/images/I/61+Goq1+g1L._AC_SL1500_.jpg",
-      "live_verified": true,
-      "detail_verified": true,
-      "has_buybox": true,
-      "delivery_country_confirmed": "CO",
-      "highlights": [
-        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
-        "Elegible para envío internacional AmazonGlobal hacia Colombia",
-        "Garantía de compra directa en Amazon.com"
-      ],
-      "reference_price_usd": 100.0,
-      "discount_pct": 40.0,
-      "cheaper_than_before": true,
-      "vs_avg_90d_pct": 40.0,
-      "price_vs_90d_badge": "📉 40.0% más barato que su promedio de 90 días ($100.00 USD)",
-      "trm_cop": 3386.6,
-      "tax_free_colombia": true,
-      "estimated_import_tax_usd": 0.0,
-      "shipping_cost_cop": 0,
-      "shipping_cost_formatted": "GRATIS ($0 USD)",
-      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
-      "total_landed_usd": 60.0,
-      "price_cop": 203196,
-      "price_cop_formatted": "$203.196 COP",
-      "total_landed_cop": 203196,
-      "total_landed_cop_formatted": "$203.196 COP",
-      "savings_usd": 40.0,
-      "savings_cop": 135464,
-      "savings_cop_formatted": "$135.464 COP",
-      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
-      "shipping_badge_co": "🇨🇴 Envío GRATIS directo a Colombia ($0)",
-      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
-      "approved_for_colombia": true,
-      "colombia_tip": "Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).",
-      "affiliate_url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD",
-      "is_new_price_drop": true,
-      "previous_price_usd": null,
-      "verified_at": "2026-12-24T21:41:56.567425+00:00",
-      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Columbia Watertight II Chaqueta impermeable, para hombre</b>\n\n💵 <b>Precio Hoy:</b> <b>$60.00 USD</b> (<i>~$203.196 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$100.00 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $40.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "audited_by": "verificador-colombia-auditor"
-    },
-    "telegram": {
-      "channel": "telegram",
-      "mode": "live",
-      "status": "sent",
-      "token_configured": true,
-      "upload_mode": "rendered_pillepues_card",
-      "http_status": 200,
-      "api_method": "sendPhoto",
-      "payload": {
-        "chat_id": "@pillepues",
-        "photo": "https://m.media-amazon.com/images/I/61+Goq1+g1L._AC_SL1500_.jpg",
-        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Columbia Watertight II Chaqueta impermeable, para hombre</b>\n\n💵 <b>Precio Hoy:</b> <b>$60.00 USD</b> (<i>~$203.196 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$100.00 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $40.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($60.00 USD)",
-                "url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD"
-              }
-            ]
-          ]
-        }
-      },
-      "response": {
-        "ok": true,
-        "result": {
-          "message_id": 570,
-          "sender_chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "date": 1798148695,
-          "photo": [
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjprLZJXGYTHKBLCrZHdYuW_tB7-qAACRA5rGzEwcUXU2Ev77V4lTQEAAwIAA3MAAz0E",
-              "file_unique_id": "AQADRA5rGzEwcUV4",
-              "file_size": 1634,
-              "width": 90,
-              "height": 90
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjprLZJXGYTHKBLCrZHdYuW_tB7-qAACRA5rGzEwcUXU2Ev77V4lTQEAAwIAA20AAz0E",
-              "file_unique_id": "AQADRA5rGzEwcUVy",
-              "file_size": 22120,
-              "width": 320,
-              "height": 320
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjprLZJXGYTHKBLCrZHdYuW_tB7-qAACRA5rGzEwcUXU2Ev77V4lTQEAAwIAA3gAAz0E",
-              "file_unique_id": "AQADRA5rGzEwcUV9",
-              "file_size": 87591,
-              "width": 800,
-              "height": 800
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAjprLZJXGYTHKBLCrZHdYuW_tB7-qAACRA5rGzEwcUXU2Ev77V4lTQEAAwIAA3kAAz0E",
-              "file_unique_id": "AQADRA5rGzEwcUV-",
-              "file_size": 128238,
-              "width": 1080,
-              "height": 1080
-            }
-          ],
-          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)\n📦 Columbia Watertight II Chaqueta impermeable, para hombre\n\n💵 Precio Hoy: $60.00 USD (~$203.196 COP · TRM $3.387)\n📉 Más barato que antes: Antes $100.00 USD → Hoy -40% OFF · Ahorras $40.00 USD\n\n🚚 Envío: 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
-          "caption_entities": [
-            {
-              "offset": 3,
-              "length": 44,
-              "type": "bold"
-            },
-            {
-              "offset": 51,
-              "length": 56,
-              "type": "bold"
-            },
-            {
-              "offset": 112,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 124,
-              "length": 10,
-              "type": "bold"
-            },
-            {
-              "offset": 136,
-              "length": 13,
-              "type": "italic"
-            },
-            {
-              "offset": 167,
-              "length": 21,
-              "type": "bold"
-            },
-            {
-              "offset": 195,
-              "length": 11,
-              "type": "strikethrough"
-            },
-            {
-              "offset": 213,
-              "length": 8,
-              "type": "bold"
-            },
-            {
-              "offset": 224,
-              "length": 18,
-              "type": "bold"
-            },
-            {
-              "offset": 247,
-              "length": 6,
-              "type": "bold"
-            },
-            {
-              "offset": 429,
-              "length": 10,
-              "type": "url"
-            },
-            {
-              "offset": 515,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 709,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 724,
-              "length": 10,
-              "type": "mention"
-            },
-            {
-              "offset": 737,
-              "length": 94,
-              "type": "italic"
-            }
-          ],
-          "reply_markup": {
-            "inline_keyboard": [
-              [
-                {
-                  "text": "🛒 Comprar en Amazon.com ($60.00 USD)",
-                  "url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-                }
-              ],
-              [
-                {
-                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD"
-                }
-              ]
-            ]
-          }
-        }
-      },
-      "card": {
-        "asin": "B0CLQTTVWD",
-        "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
-        "photo_url": "https://m.media-amazon.com/images/I/61+Goq1+g1L._AC_SL1500_.jpg",
-        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Columbia Watertight II Chaqueta impermeable, para hombre</b>\n\n💵 <b>Precio Hoy:</b> <b>$60.00 USD</b> (<i>~$203.196 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$100.00 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $40.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($60.00 USD)",
-                "url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD"
-              }
-            ]
-          ]
-        },
-        "affiliate_url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD",
-        "deal_snapshot": {
-          "asin": "B0CLQTTVWD",
-          "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
-          "price_usd": 60.0,
-          "reference_price_usd": 100.0,
-          "discount_pct": 40,
-          "price_cop": 203196,
-          "trm_cop": 3386.6,
-          "ships_to_colombia": true,
-          "free_shipping_co": true,
-          "requires_locker": false,
-          "tax_free_colombia": true
-        }
-      }
-    },
-    "telegram_card": {
-      "asin": "B0CLQTTVWD",
-      "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
-      "photo_url": "https://m.media-amazon.com/images/I/61+Goq1+g1L._AC_SL1500_.jpg",
-      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-40% OFF)</b>\n📦 <b>Columbia Watertight II Chaqueta impermeable, para hombre</b>\n\n💵 <b>Precio Hoy:</b> <b>$60.00 USD</b> (<i>~$203.196 COP</i> · TRM $3.387)\n📉 <b>Más barato que antes:</b> Antes <s>$100.00 USD</s> → Hoy <b>-40% OFF</b> · <b>Ahorras $40.00 USD</b>\n\n🚚 <b>Envío:</b> 🇨🇴 Envío GRATIS directo a Colombia ($0)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Paga en USD con tu tarjeta en Amazon para evitar el recargo del conversor de moneda y aprovecha envío GRATIS directo a Colombia sin casillero y $0 de arancel/IVA (≤ $200 USD).\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "parse_mode": "HTML",
-      "reply_markup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Comprar en Amazon.com ($60.00 USD)",
-              "url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-            }
-          ],
-          [
-            {
-              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD"
-            }
-          ]
-        ]
-      },
-      "affiliate_url": "https://www.amazon.com/dp/B0CLQTTVWD?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0CLQTTVWD",
-      "deal_snapshot": {
-        "asin": "B0CLQTTVWD",
-        "title": "Columbia Watertight II Chaqueta impermeable, para hombre",
-        "price_usd": 60.0,
-        "reference_price_usd": 100.0,
-        "discount_pct": 40,
-        "price_cop": 203196,
-        "trm_cop": 3386.6,
-        "ships_to_colombia": true,
-        "free_shipping_co": true,
         "requires_locker": false,
         "tax_free_colombia": true
       }
