@@ -1,5 +1,631 @@
 [
   {
+    "asin": "B0DSDV4QXW",
+    "title": "Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable",
+    "timestamp": "2026-12-31T14:30:11.602255+00:00",
+    "timestamp_colombia": "2026-12-31T09:30:11.602255-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0DSDV4QXW",
+      "title": "Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable",
+      "category": "Gaming",
+      "brand": "",
+      "price_usd": 14.35,
+      "list_price_usd": 19.99,
+      "avg_90d_usd": 19.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.44,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/61oxc1EEbPL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 19.99,
+      "discount_pct": 28.2,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 28.2,
+      "price_vs_90d_badge": "📉 28.2% más barato que su promedio de 90 días ($19.99 USD)",
+      "trm_cop": 3466.66,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41427,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.427 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 26.3,
+      "price_cop": 49747,
+      "price_cop_formatted": "$49.747 COP",
+      "total_landed_cop": 91173,
+      "total_landed_cop_formatted": "$91.173 COP",
+      "savings_usd": 5.64,
+      "savings_cop": 19552,
+      "savings_cop_formatted": "$19.552 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $20.65 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0DSDV4QXW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DSDV4QXW",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2026-12-31T14:26:47.087129+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.35 USD</b> (<i>~$49.747 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$19.99 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $5.64 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.65 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/61oxc1EEbPL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.35 USD</b> (<i>~$49.747 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$19.99 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $5.64 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.65 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($14.35 USD)",
+                "url": "https://www.amazon.com/dp/B0DSDV4QXW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DSDV4QXW"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 584,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1798727416,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAkhrNmb3qx7AHs1TkPr2IBehBK68zAACxQxrG-UHsEW9FV-cuJlOYAEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADxQxrG-UHsEV4",
+              "file_size": 2052,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAkhrNmb3qx7AHs1TkPr2IBehBK68zAACxQxrG-UHsEW9FV-cuJlOYAEAAwIAA20AAz0E",
+              "file_unique_id": "AQADxQxrG-UHsEVy",
+              "file_size": 27557,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAkhrNmb3qx7AHs1TkPr2IBehBK68zAACxQxrG-UHsEW9FV-cuJlOYAEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADxQxrG-UHsEV9",
+              "file_size": 111373,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAkhrNmb3qx7AHs1TkPr2IBehBK68zAACxQxrG-UHsEW9FV-cuJlOYAEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADxQxrG-UHsEV-",
+              "file_size": 171269,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-28% OFF)\n📦 Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable\n\n💵 Precio Hoy: $14.35 USD (~$49.747 COP · TRM $3.467)\n📉 Más barato que antes: Antes $19.99 USD → Hoy -28% OFF · Ahorras $5.64 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $20.65 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 197,
+              "type": "bold"
+            },
+            {
+              "offset": 247,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 259,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 271,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 301,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 329,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 346,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 357,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 379,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 579,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 665,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 813,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 828,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 841,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($14.35 USD)",
+                  "url": "https://www.amazon.com/dp/B0DSDV4QXW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DSDV4QXW"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0DSDV4QXW",
+        "title": "Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable",
+        "photo_url": "https://m.media-amazon.com/images/I/61oxc1EEbPL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.35 USD</b> (<i>~$49.747 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$19.99 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $5.64 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.65 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($14.35 USD)",
+                "url": "https://www.amazon.com/dp/B0DSDV4QXW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DSDV4QXW"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0DSDV4QXW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DSDV4QXW",
+        "deal_snapshot": {
+          "asin": "B0DSDV4QXW",
+          "title": "Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable",
+          "price_usd": 14.35,
+          "reference_price_usd": 19.99,
+          "discount_pct": 28,
+          "price_cop": 49747,
+          "trm_cop": 3466.66,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0DSDV4QXW",
+      "title": "Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable",
+      "photo_url": "https://m.media-amazon.com/images/I/61oxc1EEbPL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-28% OFF)</b>\n📦 <b>Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable</b>\n\n💵 <b>Precio Hoy:</b> <b>$14.35 USD</b> (<i>~$49.747 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$19.99 USD</s> → Hoy <b>-28% OFF</b> · <b>Ahorras $5.64 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $20.65 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($14.35 USD)",
+              "url": "https://www.amazon.com/dp/B0DSDV4QXW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DSDV4QXW"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0DSDV4QXW?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DSDV4QXW",
+      "deal_snapshot": {
+        "asin": "B0DSDV4QXW",
+        "title": "Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable",
+        "price_usd": 14.35,
+        "reference_price_usd": 19.99,
+        "discount_pct": 28,
+        "price_cop": 49747,
+        "trm_cop": 3466.66,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
+    "asin": "B0DZ254SSR",
+    "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
+    "timestamp": "2026-12-31T14:30:08.752849+00:00",
+    "timestamp_colombia": "2026-12-31T09:30:08.752849-05:00",
+    "is_colombia_peak_hour": false,
+    "deal": {
+      "asin": "B0DZ254SSR",
+      "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
+      "category": "Tecnología",
+      "brand": "",
+      "price_usd": 9.99,
+      "list_price_usd": 15.99,
+      "avg_90d_usd": 15.83,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.74,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/612NrGLfOqL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 15.83,
+      "discount_pct": 36.9,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 36.9,
+      "price_vs_90d_badge": "📉 36.9% más barato que su promedio de 90 días ($15.83 USD)",
+      "trm_cop": 3466.66,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41427,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.427 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 21.94,
+      "price_cop": 34632,
+      "price_cop_formatted": "$34.632 COP",
+      "total_landed_cop": 76059,
+      "total_landed_cop_formatted": "$76.059 COP",
+      "savings_usd": 5.84,
+      "savings_cop": 20245,
+      "savings_cop_formatted": "$20.245 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "🔥 MÍNIMO HISTÓRICO",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR",
+      "is_new_price_drop": true,
+      "previous_price_usd": 11.69,
+      "verified_at": "2026-12-31T14:26:47.087129+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-37% OFF)</b>\n📦 <b>SUPERDANNY Cable de extensión, regleta de alimentación con protector de</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$34.632 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$15.83 USD</s> → Hoy <b>-37% OFF</b> · <b>Ahorras $5.84 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/612NrGLfOqL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-37% OFF)</b>\n📦 <b>SUPERDANNY Cable de extensión, regleta de alimentación con protector de</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$34.632 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$15.83 USD</s> → Hoy <b>-37% OFF</b> · <b>Ahorras $5.84 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                "url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 583,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1798727411,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAkdrNmbySPqAj68Q928eNVPGPZu00wACxAxrG-UHsEURamvVDDNT-AEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADxAxrG-UHsEV4",
+              "file_size": 1518,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAkdrNmbySPqAj68Q928eNVPGPZu00wACxAxrG-UHsEURamvVDDNT-AEAAwIAA20AAz0E",
+              "file_unique_id": "AQADxAxrG-UHsEVy",
+              "file_size": 21364,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAkdrNmbySPqAj68Q928eNVPGPZu00wACxAxrG-UHsEURamvVDDNT-AEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADxAxrG-UHsEV9",
+              "file_size": 83775,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAkdrNmbySPqAj68Q928eNVPGPZu00wACxAxrG-UHsEURamvVDDNT-AEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADxAxrG-UHsEV-",
+              "file_size": 122159,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [🔥 MÍNIMO HISTÓRICO] (-37% OFF)\n📦 SUPERDANNY Cable de extensión, regleta de alimentación con protector de\n\n💵 Precio Hoy: $9.99 USD (~$34.632 COP · TRM $3.467)\n📉 Más barato que antes: Antes $15.83 USD → Hoy -37% OFF · Ahorras $5.84 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 44,
+              "type": "bold"
+            },
+            {
+              "offset": 51,
+              "length": 71,
+              "type": "bold"
+            },
+            {
+              "offset": 127,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 139,
+              "length": 9,
+              "type": "bold"
+            },
+            {
+              "offset": 150,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 180,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 208,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 225,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 236,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 258,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 458,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 544,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 692,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 707,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 720,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                  "url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B0DZ254SSR",
+        "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
+        "photo_url": "https://m.media-amazon.com/images/I/612NrGLfOqL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-37% OFF)</b>\n📦 <b>SUPERDANNY Cable de extensión, regleta de alimentación con protector de</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$34.632 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$15.83 USD</s> → Hoy <b>-37% OFF</b> · <b>Ahorras $5.84 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+                "url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR",
+        "deal_snapshot": {
+          "asin": "B0DZ254SSR",
+          "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
+          "price_usd": 9.99,
+          "reference_price_usd": 15.83,
+          "discount_pct": 37,
+          "price_cop": 34632,
+          "trm_cop": 3466.66,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B0DZ254SSR",
+      "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
+      "photo_url": "https://m.media-amazon.com/images/I/612NrGLfOqL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [🔥 MÍNIMO HISTÓRICO] (-37% OFF)</b>\n📦 <b>SUPERDANNY Cable de extensión, regleta de alimentación con protector de</b>\n\n💵 <b>Precio Hoy:</b> <b>$9.99 USD</b> (<i>~$34.632 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$15.83 USD</s> → Hoy <b>-37% OFF</b> · <b>Ahorras $5.84 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $25.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($9.99 USD)",
+              "url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR",
+      "deal_snapshot": {
+        "asin": "B0DZ254SSR",
+        "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
+        "price_usd": 9.99,
+        "reference_price_usd": 15.83,
+        "discount_pct": 37,
+        "price_cop": 34632,
+        "trm_cop": 3466.66,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0GNNTYQGH",
     "title": "KontrolFreek Action Adventure Thumbsticks - Heist Edition - Azul/Rosa",
     "timestamp": "2026-12-30T18:38:25.242618+00:00",
@@ -143902,319 +144528,6 @@
         "reference_price_usd": 12.99,
         "discount_pct": 23,
         "price_cop": 33067,
-        "trm_cop": 3316.7,
-        "ships_to_colombia": true,
-        "free_shipping_co": false,
-        "requires_locker": false,
-        "tax_free_colombia": true
-      }
-    }
-  },
-  {
-    "asin": "B0DZ254SSR",
-    "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
-    "timestamp": "2026-11-14T18:57:26.604797+00:00",
-    "timestamp_colombia": "2026-11-14T13:57:26.604797-05:00",
-    "is_colombia_peak_hour": true,
-    "deal": {
-      "asin": "B0DZ254SSR",
-      "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
-      "category": "Tecnología",
-      "brand": "",
-      "price_usd": 11.99,
-      "list_price_usd": 15.99,
-      "avg_90d_usd": 15.99,
-      "ships_to_colombia": true,
-      "free_shipping_co": false,
-      "shipping_cost_usd": 11.95,
-      "requires_locker": false,
-      "rating": 4.74,
-      "reviews_count": 100,
-      "image_url": "https://m.media-amazon.com/images/I/612NrGLfOqL._AC_SL1500_.jpg",
-      "live_verified": true,
-      "detail_verified": true,
-      "has_buybox": true,
-      "delivery_country_confirmed": "CO",
-      "highlights": [
-        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
-        "Elegible para envío internacional AmazonGlobal hacia Colombia",
-        "Garantía de compra directa en Amazon.com"
-      ],
-      "reference_price_usd": 15.99,
-      "discount_pct": 25.0,
-      "cheaper_than_before": true,
-      "vs_avg_90d_pct": 25.0,
-      "price_vs_90d_badge": "📉 25.0% más barato que su promedio de 90 días ($15.99 USD)",
-      "trm_cop": 3316.7,
-      "tax_free_colombia": true,
-      "estimated_import_tax_usd": 0.0,
-      "shipping_cost_cop": 39635,
-      "shipping_cost_formatted": "+$11.95 USD (~$39.635 COP)",
-      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
-      "total_landed_usd": 23.94,
-      "price_cop": 39767,
-      "price_cop_formatted": "$39.767 COP",
-      "total_landed_cop": 79402,
-      "total_landed_cop_formatted": "$79.402 COP",
-      "savings_usd": 4.0,
-      "savings_cop": 13267,
-      "savings_cop_formatted": "$13.267 COP",
-      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
-      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
-      "deal_tier": "⚡ GRAN OFERTA",
-      "approved_for_colombia": true,
-      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
-      "affiliate_url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR",
-      "is_new_price_drop": true,
-      "previous_price_usd": 11.99,
-      "verified_at": "2026-11-14T18:54:06.602502+00:00",
-      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>SUPERDANNY Cable de extensión, regleta de alimentación con protector de</b>\n\n💵 <b>Precio Hoy:</b> <b>$11.99 USD</b> (<i>~$39.767 COP</i> · TRM $3.317)\n📉 <b>Más barato que antes:</b> Antes <s>$15.99 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $4.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "audited_by": "verificador-colombia-auditor"
-    },
-    "telegram": {
-      "channel": "telegram",
-      "mode": "live",
-      "status": "sent",
-      "token_configured": true,
-      "upload_mode": "rendered_pillepues_card",
-      "http_status": 200,
-      "api_method": "sendPhoto",
-      "payload": {
-        "chat_id": "@pillepues",
-        "photo": "https://m.media-amazon.com/images/I/612NrGLfOqL._AC_SL1500_.jpg",
-        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>SUPERDANNY Cable de extensión, regleta de alimentación con protector de</b>\n\n💵 <b>Precio Hoy:</b> <b>$11.99 USD</b> (<i>~$39.767 COP</i> · TRM $3.317)\n📉 <b>Más barato que antes:</b> Antes <s>$15.99 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $4.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($11.99 USD)",
-                "url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR"
-              }
-            ]
-          ]
-        }
-      },
-      "response": {
-        "ok": true,
-        "result": {
-          "message_id": 64,
-          "sender_chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "chat": {
-            "id": -1004493953277,
-            "title": "Pillepues",
-            "username": "pillepues",
-            "type": "channel"
-          },
-          "date": 1794682647,
-          "photo": [
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADNGr4kYAL0ztU3NwYJJYoy3tZj2WiAAKcDGsbXhPIRzGsvtunzdkWAQADAgADcwADPQQ",
-              "file_unique_id": "AQADnAxrG14TyEd4",
-              "file_size": 1521,
-              "width": 90,
-              "height": 90
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADNGr4kYAL0ztU3NwYJJYoy3tZj2WiAAKcDGsbXhPIRzGsvtunzdkWAQADAgADbQADPQQ",
-              "file_unique_id": "AQADnAxrG14TyEdy",
-              "file_size": 21495,
-              "width": 320,
-              "height": 320
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADNGr4kYAL0ztU3NwYJJYoy3tZj2WiAAKcDGsbXhPIRzGsvtunzdkWAQADAgADeAADPQQ",
-              "file_unique_id": "AQADnAxrG14TyEd9",
-              "file_size": 83750,
-              "width": 800,
-              "height": 800
-            },
-            {
-              "file_id": "AgACAgEAAyEGAAMBC9xI_QADNGr4kYAL0ztU3NwYJJYoy3tZj2WiAAKcDGsbXhPIRzGsvtunzdkWAQADAgADeQADPQQ",
-              "file_unique_id": "AQADnAxrG14TyEd-",
-              "file_size": 122281,
-              "width": 1080,
-              "height": 1080
-            }
-          ],
-          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-25% OFF)\n📦 SUPERDANNY Cable de extensión, regleta de alimentación con protector de\n\n💵 Precio Hoy: $11.99 USD (~$39.767 COP · TRM $3.317)\n📉 Más barato que antes: Antes $15.99 USD → Hoy -25% OFF · Ahorras $4.00 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
-          "caption_entities": [
-            {
-              "offset": 3,
-              "length": 38,
-              "type": "bold"
-            },
-            {
-              "offset": 45,
-              "length": 71,
-              "type": "bold"
-            },
-            {
-              "offset": 121,
-              "length": 11,
-              "type": "bold"
-            },
-            {
-              "offset": 133,
-              "length": 10,
-              "type": "bold"
-            },
-            {
-              "offset": 145,
-              "length": 12,
-              "type": "italic"
-            },
-            {
-              "offset": 175,
-              "length": 21,
-              "type": "bold"
-            },
-            {
-              "offset": 203,
-              "length": 10,
-              "type": "strikethrough"
-            },
-            {
-              "offset": 220,
-              "length": 8,
-              "type": "bold"
-            },
-            {
-              "offset": 231,
-              "length": 17,
-              "type": "bold"
-            },
-            {
-              "offset": 253,
-              "length": 6,
-              "type": "bold"
-            },
-            {
-              "offset": 453,
-              "length": 10,
-              "type": "url"
-            },
-            {
-              "offset": 539,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 687,
-              "length": 14,
-              "type": "bold"
-            },
-            {
-              "offset": 702,
-              "length": 10,
-              "type": "mention"
-            },
-            {
-              "offset": 715,
-              "length": 94,
-              "type": "italic"
-            }
-          ],
-          "reply_markup": {
-            "inline_keyboard": [
-              [
-                {
-                  "text": "🛒 Comprar en Amazon.com ($11.99 USD)",
-                  "url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-                }
-              ],
-              [
-                {
-                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR"
-                }
-              ]
-            ]
-          }
-        }
-      },
-      "card": {
-        "asin": "B0DZ254SSR",
-        "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
-        "photo_url": "https://m.media-amazon.com/images/I/612NrGLfOqL._AC_SL1500_.jpg",
-        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>SUPERDANNY Cable de extensión, regleta de alimentación con protector de</b>\n\n💵 <b>Precio Hoy:</b> <b>$11.99 USD</b> (<i>~$39.767 COP</i> · TRM $3.317)\n📉 <b>Más barato que antes:</b> Antes <s>$15.99 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $4.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-        "parse_mode": "HTML",
-        "reply_markup": {
-          "inline_keyboard": [
-            [
-              {
-                "text": "🛒 Comprar en Amazon.com ($11.99 USD)",
-                "url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-              }
-            ],
-            [
-              {
-                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR"
-              }
-            ]
-          ]
-        },
-        "affiliate_url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR",
-        "deal_snapshot": {
-          "asin": "B0DZ254SSR",
-          "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
-          "price_usd": 11.99,
-          "reference_price_usd": 15.99,
-          "discount_pct": 25,
-          "price_cop": 39767,
-          "trm_cop": 3316.7,
-          "ships_to_colombia": true,
-          "free_shipping_co": false,
-          "requires_locker": false,
-          "tax_free_colombia": true
-        }
-      }
-    },
-    "telegram_card": {
-      "asin": "B0DZ254SSR",
-      "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
-      "photo_url": "https://m.media-amazon.com/images/I/612NrGLfOqL._AC_SL1500_.jpg",
-      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-25% OFF)</b>\n📦 <b>SUPERDANNY Cable de extensión, regleta de alimentación con protector de</b>\n\n💵 <b>Precio Hoy:</b> <b>$11.99 USD</b> (<i>~$39.767 COP</i> · TRM $3.317)\n📉 <b>Más barato que antes:</b> Antes <s>$15.99 USD</s> → Hoy <b>-25% OFF</b> · <b>Ahorras $4.00 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $23.01 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
-      "parse_mode": "HTML",
-      "reply_markup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Comprar en Amazon.com ($11.99 USD)",
-              "url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
-            }
-          ],
-          [
-            {
-              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
-              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR"
-            }
-          ]
-        ]
-      },
-      "affiliate_url": "https://www.amazon.com/dp/B0DZ254SSR?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
-      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B0DZ254SSR",
-      "deal_snapshot": {
-        "asin": "B0DZ254SSR",
-        "title": "SUPERDANNY Cable de extensión, regleta de alimentación con protector de",
-        "price_usd": 11.99,
-        "reference_price_usd": 15.99,
-        "discount_pct": 25,
-        "price_cop": 39767,
         "trm_cop": 3316.7,
         "ships_to_colombia": true,
         "free_shipping_co": false,
