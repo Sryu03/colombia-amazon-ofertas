@@ -1,5 +1,318 @@
 [
   {
+    "asin": "B091JXDLDX",
+    "title": "Juego de tazas y cucharas medidoras de acero inoxidable",
+    "timestamp": "2027-01-01T01:55:53.410498+00:00",
+    "timestamp_colombia": "2026-12-31T20:55:53.410498-05:00",
+    "is_colombia_peak_hour": true,
+    "deal": {
+      "asin": "B091JXDLDX",
+      "title": "Juego de tazas y cucharas medidoras de acero inoxidable",
+      "category": "Hogar",
+      "brand": "",
+      "price_usd": 15.98,
+      "list_price_usd": 19.99,
+      "avg_90d_usd": 19.99,
+      "ships_to_colombia": true,
+      "free_shipping_co": false,
+      "shipping_cost_usd": 11.95,
+      "requires_locker": false,
+      "rating": 4.84,
+      "reviews_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71PYwRCwAIL._AC_SL1500_.jpg",
+      "live_verified": true,
+      "detail_verified": true,
+      "has_buybox": true,
+      "delivery_country_confirmed": "CO",
+      "highlights": [
+        "Precio verificado en el Buy Box de Amazon.com (/dp/)",
+        "Elegible para envío internacional AmazonGlobal hacia Colombia",
+        "Garantía de compra directa en Amazon.com"
+      ],
+      "reference_price_usd": 19.99,
+      "discount_pct": 20.1,
+      "cheaper_than_before": true,
+      "vs_avg_90d_pct": 20.1,
+      "price_vs_90d_badge": "📉 20.1% más barato que su promedio de 90 días ($19.99 USD)",
+      "trm_cop": 3466.66,
+      "tax_free_colombia": true,
+      "estimated_import_tax_usd": 0.0,
+      "shipping_cost_cop": 41427,
+      "shipping_cost_formatted": "+$11.95 USD (~$41.427 COP)",
+      "locker_badge_co": "✅ Necesita casillero: No (Envío directo a Colombia)",
+      "total_landed_usd": 27.93,
+      "price_cop": 55397,
+      "price_cop_formatted": "$55.397 COP",
+      "total_landed_cop": 96824,
+      "total_landed_cop_formatted": "$96.824 COP",
+      "savings_usd": 4.01,
+      "savings_cop": 13901,
+      "savings_cop_formatted": "$13.901 COP",
+      "tax_badge_co": "🟢 Sin Impuestos DIAN (≤ $200 USD)",
+      "shipping_badge_co": "✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)",
+      "deal_tier": "⚡ GRAN OFERTA",
+      "approved_for_colombia": true,
+      "colombia_tip": "Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.",
+      "affiliate_url": "https://www.amazon.com/dp/B091JXDLDX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B091JXDLDX",
+      "is_new_price_drop": true,
+      "previous_price_usd": null,
+      "verified_at": "2027-01-01T01:52:47.192386+00:00",
+      "telegram_copy": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Juego de tazas y cucharas medidoras de acero inoxidable</b>\n\n💵 <b>Precio Hoy:</b> <b>$15.98 USD</b> (<i>~$55.397 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$19.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $4.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "audited_by": "verificador-colombia-auditor"
+    },
+    "telegram": {
+      "channel": "telegram",
+      "mode": "live",
+      "status": "sent",
+      "token_configured": true,
+      "upload_mode": "rendered_pillepues_card",
+      "http_status": 200,
+      "api_method": "sendPhoto",
+      "payload": {
+        "chat_id": "@pillepues",
+        "photo": "https://m.media-amazon.com/images/I/71PYwRCwAIL._AC_SL1500_.jpg",
+        "caption": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Juego de tazas y cucharas medidoras de acero inoxidable</b>\n\n💵 <b>Precio Hoy:</b> <b>$15.98 USD</b> (<i>~$55.397 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$19.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $4.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($15.98 USD)",
+                "url": "https://www.amazon.com/dp/B091JXDLDX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B091JXDLDX"
+              }
+            ]
+          ]
+        }
+      },
+      "response": {
+        "ok": true,
+        "result": {
+          "message_id": 585,
+          "sender_chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "chat": {
+            "id": -1004493953277,
+            "title": "Pillepues",
+            "username": "pillepues",
+            "type": "channel"
+          },
+          "date": 1798768555,
+          "photo": [
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAklrNwer53d92r_mjWHnnRIBshdkiwACdAxrG-UHuEVoMyCpkBJ6QQEAAwIAA3MAAz0E",
+              "file_unique_id": "AQADdAxrG-UHuEV4",
+              "file_size": 1895,
+              "width": 90,
+              "height": 90
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAklrNwer53d92r_mjWHnnRIBshdkiwACdAxrG-UHuEVoMyCpkBJ6QQEAAwIAA20AAz0E",
+              "file_unique_id": "AQADdAxrG-UHuEVy",
+              "file_size": 25644,
+              "width": 320,
+              "height": 320
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAklrNwer53d92r_mjWHnnRIBshdkiwACdAxrG-UHuEVoMyCpkBJ6QQEAAwIAA3gAAz0E",
+              "file_unique_id": "AQADdAxrG-UHuEV9",
+              "file_size": 104198,
+              "width": 800,
+              "height": 800
+            },
+            {
+              "file_id": "AgACAgEAAyEGAAMBC9xI_QACAklrNwer53d92r_mjWHnnRIBshdkiwACdAxrG-UHuEVoMyCpkBJ6QQEAAwIAA3kAAz0E",
+              "file_unique_id": "AQADdAxrG-UHuEV-",
+              "file_size": 155930,
+              "width": 1080,
+              "height": 1080
+            }
+          ],
+          "caption": "🔥 PillePues · [⚡ GRAN OFERTA] (-20% OFF)\n📦 Juego de tazas y cucharas medidoras de acero inoxidable\n\n💵 Precio Hoy: $15.98 USD (~$55.397 COP · TRM $3.467)\n📉 Más barato que antes: Antes $19.99 USD → Hoy -20% OFF · Ahorras $4.01 USD\n\n🚚 Envío: ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 Tip PillePues: Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 Canal oficial: @pillepues · ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.",
+          "caption_entities": [
+            {
+              "offset": 3,
+              "length": 38,
+              "type": "bold"
+            },
+            {
+              "offset": 45,
+              "length": 55,
+              "type": "bold"
+            },
+            {
+              "offset": 105,
+              "length": 11,
+              "type": "bold"
+            },
+            {
+              "offset": 117,
+              "length": 10,
+              "type": "bold"
+            },
+            {
+              "offset": 129,
+              "length": 12,
+              "type": "italic"
+            },
+            {
+              "offset": 159,
+              "length": 21,
+              "type": "bold"
+            },
+            {
+              "offset": 187,
+              "length": 10,
+              "type": "strikethrough"
+            },
+            {
+              "offset": 204,
+              "length": 8,
+              "type": "bold"
+            },
+            {
+              "offset": 215,
+              "length": 17,
+              "type": "bold"
+            },
+            {
+              "offset": 237,
+              "length": 6,
+              "type": "bold"
+            },
+            {
+              "offset": 437,
+              "length": 10,
+              "type": "url"
+            },
+            {
+              "offset": 523,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 671,
+              "length": 14,
+              "type": "bold"
+            },
+            {
+              "offset": 686,
+              "length": 10,
+              "type": "mention"
+            },
+            {
+              "offset": 699,
+              "length": 94,
+              "type": "italic"
+            }
+          ],
+          "reply_markup": {
+            "inline_keyboard": [
+              [
+                {
+                  "text": "🛒 Comprar en Amazon.com ($15.98 USD)",
+                  "url": "https://www.amazon.com/dp/B091JXDLDX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+                }
+              ],
+              [
+                {
+                  "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                  "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B091JXDLDX"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "card": {
+        "asin": "B091JXDLDX",
+        "title": "Juego de tazas y cucharas medidoras de acero inoxidable",
+        "photo_url": "https://m.media-amazon.com/images/I/71PYwRCwAIL._AC_SL1500_.jpg",
+        "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Juego de tazas y cucharas medidoras de acero inoxidable</b>\n\n💵 <b>Precio Hoy:</b> <b>$15.98 USD</b> (<i>~$55.397 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$19.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $4.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+        "parse_mode": "HTML",
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "🛒 Comprar en Amazon.com ($15.98 USD)",
+                "url": "https://www.amazon.com/dp/B091JXDLDX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+              }
+            ],
+            [
+              {
+                "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+                "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B091JXDLDX"
+              }
+            ]
+          ]
+        },
+        "affiliate_url": "https://www.amazon.com/dp/B091JXDLDX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+        "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B091JXDLDX",
+        "deal_snapshot": {
+          "asin": "B091JXDLDX",
+          "title": "Juego de tazas y cucharas medidoras de acero inoxidable",
+          "price_usd": 15.98,
+          "reference_price_usd": 19.99,
+          "discount_pct": 20,
+          "price_cop": 55397,
+          "trm_cop": 3466.66,
+          "ships_to_colombia": true,
+          "free_shipping_co": false,
+          "requires_locker": false,
+          "tax_free_colombia": true
+        }
+      }
+    },
+    "telegram_card": {
+      "asin": "B091JXDLDX",
+      "title": "Juego de tazas y cucharas medidoras de acero inoxidable",
+      "photo_url": "https://m.media-amazon.com/images/I/71PYwRCwAIL._AC_SL1500_.jpg",
+      "caption_html": "🔥 <b>PillePues · [⚡ GRAN OFERTA] (-20% OFF)</b>\n📦 <b>Juego de tazas y cucharas medidoras de acero inoxidable</b>\n\n💵 <b>Precio Hoy:</b> <b>$15.98 USD</b> (<i>~$55.397 COP</i> · TRM $3.467)\n📉 <b>Más barato que antes:</b> Antes <s>$19.99 USD</s> → Hoy <b>-20% OFF</b> · <b>Ahorras $4.01 USD</b>\n\n🚚 <b>Envío:</b> ✈️ Envío directo a Colombia: +$11.95 USD (Gratis desde $35)\n📬 ✅ Necesita casillero: No (Envío directo a Colombia)\n🇨🇴 🟢 Sin Impuestos DIAN (≤ $200 USD)\n\n• Precio verificado en el Buy Box de Amazon.com (/dp/)\n• Elegible para envío internacional AmazonGlobal hacia Colombia\n\n💡 <b>Tip PillePues:</b> Envío directo sin casillero (+$11.95 USD). Agrega $19.02 USD más en productos elegibles para desbloquear Envío GRATIS a Colombia.\n📣 <b>Canal oficial:</b> @pillepues · <i>ℹ️ Enlace de afiliado de Amazon. El precio y disponibilidad pueden variar tras su publicación.</i>",
+      "parse_mode": "HTML",
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Comprar en Amazon.com ($15.98 USD)",
+              "url": "https://www.amazon.com/dp/B091JXDLDX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl"
+            }
+          ],
+          [
+            {
+              "text": "🇨🇴 Ver Análisis y TRM en PillePues",
+              "url": "https://colombia-amazon-ofertas.vercel.app/?asin=B091JXDLDX"
+            }
+          ]
+        ]
+      },
+      "affiliate_url": "https://www.amazon.com/dp/B091JXDLDX?linkCode=ll1&tag=pillepues-20&language=es_US&ref_=as_li_ss_tl",
+      "web_url": "https://colombia-amazon-ofertas.vercel.app/?asin=B091JXDLDX",
+      "deal_snapshot": {
+        "asin": "B091JXDLDX",
+        "title": "Juego de tazas y cucharas medidoras de acero inoxidable",
+        "price_usd": 15.98,
+        "reference_price_usd": 19.99,
+        "discount_pct": 20,
+        "price_cop": 55397,
+        "trm_cop": 3466.66,
+        "ships_to_colombia": true,
+        "free_shipping_co": false,
+        "requires_locker": false,
+        "tax_free_colombia": true
+      }
+    }
+  },
+  {
     "asin": "B0DSDV4QXW",
     "title": "Almohadilla facial para Meta/Oculus Quest 3S, interfaz facial de piel sintética a prueba de sudor, almohadilla suave para la cara, accesorios de realidad virtual Meta Quest 3S, ligero, transpirable",
     "timestamp": "2026-12-31T14:30:11.602255+00:00",
